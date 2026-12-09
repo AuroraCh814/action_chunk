@@ -1,0 +1,44 @@
+{
+  "step": "18A.2",
+  "date": "2026-11-09",
+  "status": "frozen before new evaluation outcomes",
+  "purpose": "Fresh trajectory experiments of archived learned controllers. Replace summary-only primary figures with cost against physical time and paired calibration comparisons.",
+  "system": {
+    "a": 0.6666666666666666,
+    "c": 10,
+    "beta": 1,
+    "e": [
+      0,
+      0.3333333333333333
+    ],
+    "W": "I2",
+    "V": 1,
+    "H": 10
+  },
+  "training": "Reuse all200 Step17B.3 fitted predictor pairs per endpoint at65536transitions, plantindices1 and3. No seed selection, refitting, or new training claim.",
+  "source_fits_sha256": "55ea7cab1b11585eccc1eb249b164dc1037bf4fea7afa1af27b02cdf3aa65fcc",
+  "selected_fits_sha256": "03ebbcaeb6377e25be9efd1d8726fbd334c65e12d6e672decdd8817ab46d4d22",
+  "n_fits_per_case": 200,
+  "evaluation_rollouts_per_fit": 64,
+  "physical_steps": 2000,
+  "evaluation_rng": {
+    "base": 2026110902,
+    "type": "numpy PCG64",
+    "seed_sequence": "[base, endpoint_index]",
+    "draw_order": "At each physical step draw standard_normal((200,64,3)). Last dimension is [w0,w1,v]. Identical draws across all5controllers."
+  },
+  "controllers": [
+    "original h1",
+    "prescribed chunk h2",
+    "half original gain h1",
+    "learned p2 history h1",
+    "oracle best stable static gain"
+  ],
+  "initialization": "x0=0 for every controller and rollout. y_previous=u_previous=0 for history. Chunk starts with phase0. No warmup discarded.",
+  "stage_cost": "y_t^2+u_t^2 charged before state transition. Every controller uses its own y_t. Common process and sensor noise across controllers.",
+  "reported_cost": "Running mean from time0 to t-1. Save/plot t=2,4,...,2000 only, complete chunks. No smoothing.",
+  "uncertainty": "Average64 evaluation replicates within each of200training clusters. Approximate pointwise95% Student t mean intervals across200clusters. Paired differences computed within each matched trial before aggregation. Not simultaneous bands, not trajectory prediction intervals.",
+  "oracle": "Static gain from existing exact global certificate, same for all fits. True system knowledge used only for benchmark. A simulated comparison against this gain does not itself certify the whole static class.",
+  "validation": "Recompute planner from archived G. Independent input audit. Simulate actual states and controls. Compare Monte Carlo means to exact finite-time covariance recursion with same zero initialization, plus stationary checks. Archive all training-cluster curves and final per-rollout costs.",
+  "stop": "Exactly2endpoint systems,400archivedfitcases,25600fresh evaluation scenarios,128000controller rollouts. No outcome-dependent parameter or seed changes."
+}

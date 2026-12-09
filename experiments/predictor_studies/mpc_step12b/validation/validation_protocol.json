@@ -1,0 +1,13 @@
+{
+  "scope": "Independent Step12B validation, frozen before certificate outcome audit",
+  "primary": "All9600 existing Step11 p4 learned fits",
+  "supplement": "Noisy a=.85,V10; p4/p5 matched original raw budget, N-1 windows, all800 pairs",
+  "planner": "Independent augmented least squares, coefficient Jacobian by complex-step, 13 population cases and full feature directions",
+  "random_seed": 2026102712,
+  "perturbation_radii": [1e-7,1e-4,0.001,0.01,0.05,0.2,1],
+  "random_directions_per_radius": 10,
+  "statistics": "Direct raw Gaussian lag sums at N3,base+1,base+8,64; includes tail beyond finite window overlap",
+  "physical": "Prior independent newest-first physical coordinate evaluator",
+  "high_precision_selection": "Closest positive and closest negative directional certification margins in each of the two focal settings; additional p5 tight case; fixed selection rules, no retuning",
+  "claim_limit": "Numerical audit of exact theorems, not formal interval arithmetic"
+}

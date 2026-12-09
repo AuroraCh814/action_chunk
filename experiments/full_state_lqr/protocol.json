@@ -1,0 +1,21 @@
+{
+  "status": "Frozen before numerical outcomes",
+  "purpose": "Bounded deterministic sensitivity investigation of full-state model-rollout action chunking under prescribed parameter error",
+  "plants": {
+    "scalar_unstable": {"A": [[1.2]], "B": [[1.0]]},
+    "coupled_unstable": {"A": [[1.1, 0.5], [0.0, 0.9]], "B": [[0.0], [1.0]]},
+    "coupled_stable": {"A": [[0.8, 0.4], [0.0, 0.7]], "B": [[0.0], [1.0]]}
+  },
+  "cost_and_noise": "Q = W = identity(state dimension), R = identity(input dimension)",
+  "delta": [-0.2, -0.1, 0.0, 0.1, 0.2],
+  "beta": [-0.4, -0.2, 0.0, 0.2, 0.4],
+  "parameter_errors": "Ahat = A + delta*I, Bhat = (1+beta)*B",
+  "nominal_controller": "Nominal infinite-horizon discrete LQR F; Rhat=Ahat+Bhat*F; committed action u_(kh+j)=F*Rhat^j*x_(kh)",
+  "execution_horizons": [1, 2, 3, 4, 5, 6, 7, 8],
+  "cells": 600,
+  "evaluation": "Exact stationary physical-time-average quadratic cost and state energy; record every stable and unstable outcome",
+  "audits": ["Independent phase-augmented covariance", "True-LQR Bellman residual identity", "Exact-model comparison", "h=1 direct Lyapunov comparison"],
+  "oracle_calibration_diagnostic": "One-step alpha*F with alpha in [0.05,2] in increments 0.005, including alpha=1. Select by exact true-plant cost. This is an oracle diagnostic, not a learned or deployable correction.",
+  "plot_selection": "Fixed exact-model scalar reference; largest stable state-energy benefit and largest stable cost benefit versus a stable h=1 baseline selected from this frozen grid, explicitly exploratory",
+  "scope": "Prescribed perturbations, not sampled model fitting and not a finite-data guarantee. No uncertainty set is claimed exhaustive. No post-outcome perturbations permitted."
+}

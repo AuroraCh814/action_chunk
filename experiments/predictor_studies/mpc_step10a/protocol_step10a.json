@@ -1,0 +1,21 @@
+{
+  "step": "10A",
+  "goal": "Select between two actual learned controllers using only input-output training data and an honest uncertainty set.",
+  "scope": "Known delayed-observation two-state structural family; unknown persistence, input-output scale, process noise and combined observation noise. Independent stationary input-output windows. No hidden-state labels or population quantities enter the selector.",
+  "H": 10,
+  "execution_lengths": [1, 2],
+  "fit_sizes": [128, 8192],
+  "identification_sizes": [512, 8192, 131072],
+  "replicates_per_plant": 100,
+  "plants": ["beneficial", "harmful", "near_tie"],
+  "features": ["current_observation", "current_observation_and_previous_input"],
+  "delta_per_fixed_identification_size": 0.05,
+  "seed_base": 20261021,
+  "seed_namespace": 101,
+  "math_seed": 2026102110,
+  "maximum_interval_leaves": 16,
+  "sampling": "Exact Gaussian sufficient statistics using independent Wishart increments; mathematically equivalent to raw independent-window Gaussian samples. Raw sufficient statistics and seed entropy are retained.",
+  "primary_metrics": ["confidence-set coverage", "robust stability availability", "certification rate", "incorrect certificates", "absolute controller costs", "gap interval coverage", "point-estimate decisions", "learned-versus-population preference changes"],
+  "stopping_rule": "Fixed replication count and interval budget. No protocol tuning using coverage or selection outcomes.",
+  "inference_scope": "Conditional on the fitted controller, marginal over independent identification data; not conditional on issuing a decision; not simultaneous over inspected identification sizes."
+}

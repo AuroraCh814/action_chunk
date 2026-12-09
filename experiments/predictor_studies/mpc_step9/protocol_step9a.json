@@ -1,0 +1,24 @@
+{
+  "date": "2026-10-21",
+  "scope": "Step 9A: direct paired cost-gap bound and initial validation",
+  "question": "Does keeping the signed first-order change of the shared fitted controller yield a sharper sufficient sign certificate?",
+  "development_cases": "The three unchanged controlled Step 7 cases; no new parameter search",
+  "scalar_perturbation_grid": {"points_per_case": 401, "range": "plus/minus twice the new certificate boundary, restricted to the proven stable metric ball"},
+  "safe_radius": "0.9 times the numerical root of paired_bound(epsilon)=abs(population_gap)",
+  "held_out_training": {
+    "base_seed": 20261023,
+    "replicates_per_case_per_mode": 1000,
+    "cases": ["beneficial", "harmful", "near_tie"],
+    "modes": ["independent", "trajectory"],
+    "sample_sizes": [32,128,512,2048,8192],
+    "features": "observation-only scalar slope, corrected planner frozen",
+    "initialization": "stationary",
+    "nesting": "prefixes within each seed, independent seeds across replications; modes have separate seeds",
+    "seed_rule": "base xor uint32((ci+1)*0x9E3779B9) xor uint32((rep+1)*0x85EBCA6B) xor uint32((mi+1)*0xC2B2AE35); mi=0 trajectory, mi=1 independent",
+    "retention": "retain all fitted slopes, stability indicators, and exact costs; no gain clipping or removing failures",
+    "checks": ["seed separation from Step 7", "fixed-N confidence coverage", "deterministic gap-bound coverage at actual fitting error", "ranking preservation when certified"],
+    "important_limit": "The validation knows the plant and population slope. An oracle tolerance diagnostic is not a data-only deployment certificate. Sample sizes are not independent repetitions."
+  },
+  "general_history_validation": {"seed": 20261024,"histories": [1,2,4],"H":5,"h":[1,2,4],"directions_per_history":25},
+  "reporting": ["Compare Step 8, individual first-order bounds, and paired first-order bound separately", "Quantify actual cancellation rather than assuming it dominates", "Report inconclusive stability/confidence cases", "No claim that generic gradient or perturbation tools are new"]
+}

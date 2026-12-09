@@ -1,0 +1,14 @@
+{
+  "stage": "Step12D independent response-direction audit",
+  "frozen_before_new_results": true,
+  "cases": "All 11,200 saved Step12B full predictor fits, all 27 unstable fits retained; focused controlled perturbations and probability calculations for coupled_a0.85_v1 p4 and coupled_a0.85_v10 p5.",
+  "checks": [
+    "Independent normal-equation/augmented least-squares first-action map and weighted forcing/impulse projections",
+    "Forcing covariance factor and exact covariance norm, with raw eigenvalue/reconstruction diagnostics",
+    "Strictly proper nominal response impulse coefficients and justified infinite tail",
+    "New fixed Gaussian score selectors checked pointwise and through direct temporal variance sums",
+    "Independent reconstruction of final sufficient sample counts using binary matrix sums",
+    "All actual learned fitting errors and instability retained; no retraining or altered population margin"
+  ],
+  "interpretation": "Exact-arithmetic proof review and numerical implementation checks, not formal interval verification or a probability coverage experiment."
+}

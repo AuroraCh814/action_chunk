@@ -1,0 +1,114 @@
+{
+  "stage": "Step 12F independent validation",
+  "created_utc": "2026-10-28T07:53:07.638265+00:00",
+  "scope": "Fixed known-population benchmark; existing saved fits only; no new training",
+  "cases": [
+    {
+      "plant": "coupled_a0.85_v1",
+      "p": 4
+    },
+    {
+      "plant": "coupled_a0.85_v10",
+      "p": 5
+    }
+  ],
+  "prediction_horizon": 10,
+  "repair_execution": 1,
+  "comparison_margin": "Unchanged B2 minus U",
+  "source_records": 1600,
+  "unstable_retained": 6,
+  "budget_labels": [
+    64,
+    256,
+    1024,
+    8192
+  ],
+  "window_definition": "Strong p4 windows equal budget label; noisy p5 windows are one fewer.",
+  "saved_covariance_subset": "Replicates 0,1,2,3,17,63,127,199; every unstable fit; each group minimum and maximum stable penalty and nearest comparison threshold. Duplicates removed: 91.",
+  "saved_composition_subset": "Replicates 0,1,17,63,127,199 for both cases and all four budgets: 48.",
+  "controlled_perturbations": {
+    "count": 444,
+    "seed": 2026102831,
+    "basis_radius": 0.03,
+    "random_radii": [
+      1e-05,
+      0.001,
+      0.01,
+      0.05,
+      0.2,
+      0.5,
+      1.0
+    ],
+    "random_directions_per_radius_per_case": 6,
+    "normalization": "Full normalized predictor coordinates, including both history and future input blocks."
+  },
+  "statistics": {
+    "pointwise_seed": 2026102832,
+    "new_cost_selectors": 42,
+    "finite_lag_sample_sizes": [
+      5,
+      17,
+      64
+    ],
+    "finite_lag_variances": 126,
+    "dense_stack_sample_sizes": [
+      5,
+      17
+    ],
+    "dense_selector_indices": [
+      0,
+      9,
+      10,
+      19,
+      20
+    ],
+    "dense_variances": 20,
+    "complete_reconstructions": 10,
+    "delta": 0.05,
+    "joint_counts": [
+      2157,
+      3642
+    ],
+    "checked_sufficient_window_counts": [
+      370000,
+      1200000
+    ],
+    "candidate_counts": [
+      367301,
+      1193815
+    ],
+    "candidate_interpretation": "First passing integer from the supplied sufficient-bound search; not a necessary data requirement."
+  },
+  "gates": [
+    "Gram radius strictly below one before inverse-Gram correction.",
+    "Response loop radius strictly below one before finite cost remainder.",
+    "Actual unstable saved fits retained and no stationary cost assigned."
+  ],
+  "proof_review": "Reviewed exact signed advantage identity, storage-energy identity, both chi branches, finite planner inverse remainder, complete joint event and zero-gradient qualification.",
+  "reuse": "Fixed plant definitions, previously audited response inputs and independent prior covariance/variance routines are reused. New cost maps, covariance identity and complete confidence composition are independently reconstructed.",
+  "tolerances": "Most comparisons use 1e-8 times max(1, absolute reference); all measured errors preserved in result JSON.",
+  "runtime": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "scripts": [
+    "audit_cost_remainder.py",
+    "audit_statistics.py",
+    "audit_saved_composition.py"
+  ],
+  "result_files": [
+    "cost_remainder_checks.json",
+    "statistical_checks.json",
+    "saved_composition_checks.json"
+  ],
+  "overall_pass": true,
+  "limitations": [
+    "No new empirical training or coverage study.",
+    "No claim that sufficient counts are necessary.",
+    "No simultaneous confidence across adaptive case or sample-size selection.",
+    "No conditional coverage among selected certificates.",
+    "Known plant and population quantities remain necessary.",
+    "No publication novelty conclusion."
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "system": {
+    "a": 0.6666666666666666,
+    "c": 10,
+    "beta": 1,
+    "e": [
+      0,
+      0.3333333333333333
+    ],
+    "W": "I2",
+    "V": 1,
+    "H": 10
+  },
+  "selected_fits_sha256": "03ebbcaeb6377e25be9efd1d8726fbd334c65e12d6e672decdd8817ab46d4d22",
+  "n_fits_per_case": 200,
+  "evaluation_rollouts_per_fit": 64,
+  "physical_steps": 2000,
+  "evaluation_rng": {
+    "base": 2026110902,
+    "type": "numpy PCG64",
+    "seed_sequence": "[base, endpoint_index]",
+    "draw_order": "At each physical step draw standard_normal((200,64,3)). Last dimension is [w0,w1,v]. Identical draws across all5controllers."
+  }
+}

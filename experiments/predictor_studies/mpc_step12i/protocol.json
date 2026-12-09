@@ -1,0 +1,64 @@
+{
+  "stage": "Step12I: population prediction and finite paired history condition",
+  "goal": "Test whether the cost of learning a longer history predicts the best execution or replanning strategy.",
+  "prior_archive_sha256": "d60916cc1e21346d73781365fe3a58e8c997bf00f7c5e5fbc9f140452fe69127",
+  "plants": [
+    "coupled_a0.85_v1",
+    "coupled_a0.85_v10"
+  ],
+  "H": 10,
+  "histories": [
+    1,
+    6,
+    8
+  ],
+  "repair_histories": [
+    6,
+    8
+  ],
+  "repair_execution": 1,
+  "baseline_execution_lengths": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "budget_labels": [
+    4096,
+    16384,
+    32768,
+    65536,
+    131072
+  ],
+  "raw_prefix": "T=B+H+3",
+  "usable_windows": "N_p=B+4-p; t=p-1,...,B+2",
+  "replications_per_plant": 200,
+  "master_seed": 20261029012,
+  "seed_rule": "SeedSequence([master_seed,plant_index,rep]), plant_index0,1, rep0..199; shared trajectory across histories and budget prefixes",
+  "training": "Same stationary Gaussian exploration, complete unregularized direct multistep OLS including future input block, no terminal correction, no changed information or objective",
+  "evaluation": "Known plant used only by auditor; exact physical stationary cost, all unstable fits/failures retained. No finite unconditional true-cost expectation presumed.",
+  "prediction_freeze": "Compute and save population-only finite-N quadratic surrogate means and paired linear variances before generating fresh held-out training outcomes. Release file records immutable prediction hash and protocol hash.",
+  "theory": "Second-order full sample-moment expansion retains OLS inverse-Gram, planner curvature, covariance response and quadratic action effects; exact stable finite remainder gives per-realization signed interval using known nominal quantities. Separate surrogate mean from actual cost expectation and deterministic finite interval.",
+  "primary_pair": "Jhat(p8,h1)-Jhat(p6,h1) for each fixed plant/budget",
+  "inference": "Pointwise empirical means/SE/quantiles descriptive. Exact binomial win intervals alpha=.005 each cover ten prespecified paired win probabilities jointly at least95%. Win requires stable and smaller cost versus stable rival or stable versus unstable; ties/bothunstable are nonwins; tol1e-10*max(1,abs(Ja),abs(Jb)). Win probability is distinct from mean preference.",
+  "tests": [
+    "Compare frozen surrogate mean signs and magnitudes with empirical paired gaps, without fitting constants to these outcomes.",
+    "Check finite-remainder containment and stability before issuing per-fit sign certificates; retain abstentions and gate failures.",
+    "Compare exact paired linear variance with sum of marginal variances, accounting for unequal windows and shared-data correlation.",
+    "Retain p1h1..10 baseline comparisons as secondary descriptive evidence so a history result is not misrepresented as execution superiority."
+  ],
+  "decision_rules": [
+    "A useful population surrogate without useful per-fit certificates is reported as partial success, not selection guarantee.",
+    "If only retrospective exact cost predicts the gap, report failure of the proposed prediction.",
+    "No additional bound-tuning loop or expanded plant/history sweep is authorized within this step; a weak certificate motivates a strategic decision, not automatic refinement.",
+    "Generic task-weighted curvature/covariance and history-data tradeoffs are credited to literature, not claimed novel."
+  ],
+  "stopping": "Exactly200 repetitions perplant; no outcome-dependent seeds, budgets, histories, stopping or coefficient tuning. Implementation audits use separate tiny seeds or preserved data only before release.",
+  "scope": "Known-population benchmark for two specified plants and a fixed pair of history lengths."
+}

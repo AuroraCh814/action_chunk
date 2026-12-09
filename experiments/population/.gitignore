@@ -1,0 +1,9 @@
+*.csv
+*.log
+*.npz
+*.json
+!protocol.json
+!population_results.json
+*.pdf
+*.png
+*.svg

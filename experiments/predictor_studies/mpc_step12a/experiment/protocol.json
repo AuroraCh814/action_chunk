@@ -1,0 +1,22 @@
+{
+  "name": "Step 12A population memory certificate validation",
+  "frozen_before_main_evaluation": true,
+  "design_transparency": "Exploratory calculations on a subset of history lengths, followed by a p=5 diagnostic, preceded this frozen all-12-plant, p=1..12 deterministic validation. This is not blind preregistration.",
+  "scope": "All 12 pre-existing Step 11 plants, without selection or retuning",
+  "plant_source": "../baseline/mpc_step11/experiment/step11_core.py:plants",
+  "primary_family": "9 reciprocal_coupled plants",
+  "reference_family": "3 delayed_reference plants",
+  "prediction_horizon": 10,
+  "history_lengths": [1,2,3,4,5,6,7,8,9,10,11,12],
+  "execution_length_for_repaired_controller": 1,
+  "comparison_floor": "B2 = tr(S K D K^T)/2; any stable block-execution controller with h=2 has J >= Jstar+B2 under the common information timing",
+  "planner_modes": ["standard_H10_primary", "riccati_corrected_secondary"],
+  "certificate_inputs": "Plant matrices, stationary independent unit-variance exploration prior, finite-window filter gains, full recursive Kalman innovation covariance, reference planner and Riccati gains",
+  "excluded_certificate_inputs": "Actual finite-window deployed stationary covariance, actual deployed controller costs, learned models, fitted coefficients, finite training sizes",
+  "primary_norm_method": "Two-state SISO unit-circle rational extrema at endpoints and all real critical roots; outward inflation checked by 80-digit quadratic majorization",
+  "norm_outward_inflation": "gamma = nextafter((1+1e-12)*raw_gamma + 1e-14, +infinity)",
+  "secondary_norm_method": "64-term impulse l1 sum and a weighted-Lyapunov contraction tail, plus the same outward inflation",
+  "validation_evaluator": "Independent pre-existing Step 11 physical/history augmented Lyapunov evaluator",
+  "outputs": "Separate population_results.json, numerical_checks.json, summary.json and source_manifest.json",
+  "interpretation": "Exact-arithmetic theorem with reproducible floating-point numerical validation; no formal verified-numerics claim and no finite-data guarantee"
+}

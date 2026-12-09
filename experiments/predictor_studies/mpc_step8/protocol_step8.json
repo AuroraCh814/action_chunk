@@ -1,0 +1,48 @@
+{
+  "date": "2026-10-21",
+  "goal": "Sufficient finite-data preservation of execution stability and population cost ranking",
+  "delta": 0.05,
+  "history": "Same finite feature set and fitted predictor held fixed across execution lengths",
+  "metric": "P - M.T P M = I",
+  "safe_radius": "90 percent of the root of U1(epsilon)+U2(epsilon)=abs(population_gap)",
+  "scalar_cases": "The three prespecified Step 7 cases; no parameter search in Step 8",
+  "scalar_grid": "401 signed perturbations between -2 and +2 times the certificate-boundary radius per case",
+  "general_validation": {
+    "seed": 20261021,
+    "dimensions": [
+      2,
+      3,
+      5
+    ],
+    "replicates_per_dimension": 100
+  },
+  "pipeline_validation": {
+    "seed": 20261022,
+    "histories": [
+      1,
+      2,
+      4
+    ],
+    "H": 5,
+    "execution_lengths": [
+      1,
+      2,
+      4
+    ],
+    "predictor_perturbations_per_history": 20
+  },
+  "training_bound": "Fixed-N Gaussian; correlated trajectory windows bounded through stacked covariance; no independent-row assumption",
+  "limitations": [
+    "Sufficient upper bounds, not lower bounds or necessary data counts",
+    "Population and true plant quantities used",
+    "Full predictor finite-N theorem proved, but numerical N counts instantiate controlled scalar fitting only",
+    "No sequential or adaptive multiple-testing confidence claim",
+    "Step 7 arrays are fresh deterministic reruns of the recorded protocol"
+  ],
+  "runtime": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8"
+  }
+}

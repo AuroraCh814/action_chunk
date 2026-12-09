@@ -1,0 +1,6 @@
+{
+  "population_prediction_file": "statistics/population_pair_predictions.json",
+  "population_prediction_sha256": "dba29fe9256890c5e5f5bb16769793a3e0afa99dd0f5d5d7661bd59c98a2fab9",
+  "protocol_sha256": "43329ace97361f3dca8b05171d17c969354ed42825edef21f3355677ccf6d553",
+  "theory_module_sha256": "5b9404ff593c3ec4235917627e2ece12e985f572a4891896de902d13a1765af2"
+}

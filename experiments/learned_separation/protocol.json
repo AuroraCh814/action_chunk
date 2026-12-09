@@ -1,0 +1,52 @@
+{
+  "title": "Full direct-predictor learning at the certified persistence plant",
+  "date": "2026-10-30",
+  "timezone": "America/New_York",
+  "status": "frozen before stochastic fitting",
+  "goal": "Test whether a learned two-action chunk crosses the certified floor for every stable static linear current-observation gain, and whether learned retained-information repair improves further.",
+  "plant": {"a": 0.5, "e": 0.5, "c": 10.0, "process_variances": [1.0, 1.0], "measurement_variance": 1.0},
+  "prediction_horizon": 10,
+  "terminal_correction": false,
+  "objective": "sum of H future predicted squared outputs plus H squared inputs",
+  "training": {
+    "raw_transition_budgets": [256, 1024, 8192, 65536],
+    "replications": 200,
+    "master_seed": 2026103001,
+    "seed_construction": "numpy.random.SeedSequence([master_seed, replication_index]); separate Generator per replication",
+    "initial_state": "stationary training covariance under iid unit-variance exploratory inputs",
+    "inputs": "iid standard Gaussian",
+    "data_reuse": "nested prefixes within each replication; common raw observations and inputs across all fitted controllers",
+    "regression_centers": "t=1,...,N-H inclusive; N-H common rows for both predictor histories",
+    "targets": "[y_(t+1),...,y_(t+H)]",
+    "current_history": "[y_t]",
+    "repaired_history": "[y_t,y_(t-1),u_(t-1)]",
+    "future_input_regressors": "[u_t,...,u_(t+H-1)] for both fits",
+    "fit": "full unrestricted zero-intercept ordinary least squares; no ridge, sparsity, causal coefficient masking, true-plant projection, or stability filtering",
+    "numerics": "column scaling and positive-definite Gram solve; log conditioning; independent least-squares audit",
+    "parameter_dimensions": {"current_predictor": [10, 11], "repaired_predictor": [10, 13]}
+  },
+  "controllers": [
+    {"name": "current_h1", "fit": "current", "execution": 1},
+    {"name": "current_h2", "fit": "current", "execution": 2},
+    {"name": "current_half_h1", "fit": "current", "execution": 1, "post_planner_multiplier": 0.5, "role": "prespecified diagnostic"},
+    {"name": "memory_h1", "fit": "repaired", "execution": 1}
+  ],
+  "evaluation": {
+    "cost": "true-plant stationary average E[y^2+u^2] per physical time step, phase averaged for h2",
+    "method": "augmented linear closed-loop covariance equations; true plant used only by data generator and evaluator, not fitter/planner",
+    "static_class_floor": 237.5,
+    "stability": "internal Schur stability for each implemented controller; unstable or failed fit counts as a primary-event failure",
+    "unresolved": "mark numerically unresolved when spectral radius lies within 1e-12 of one or covariance checks fail; do not count as a win"
+  },
+  "primary_events": [
+    "current_h2 is stable and its cost is strictly below 237.5",
+    "memory_h1 and current_h2 are both stable and memory_h1 has strictly lower cost"
+  ],
+  "statistical_summary": {
+    "denominator": "all 200 independent training datasets at each budget",
+    "intervals": "eight Bonferroni-adjusted two-sided Clopper-Pearson intervals; family coverage at least 95%; each tail probability 0.05/16",
+    "conditional_costs": "stable-fit quantiles explicitly labeled conditional; no claim of a finite unconditional mean when instability occurs"
+  },
+  "stopping_rule": "Run all four frozen budgets and all 200 replications once; preserve failures. No adaptive plant, gain, history, horizon, or budget selection. Independent validation may repair implementation errors, with any such changes recorded.",
+  "scope": "one certified finite plant; empirical reliability over fitting randomness, not a data-only selector or new finite-sample control theorem; periodic optimization remains stopped"
+}

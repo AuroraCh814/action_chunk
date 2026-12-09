@@ -1,0 +1,10 @@
+{
+  "stage": "Step 12E independent conservatism audit",
+  "scope": "Strong coupled_a0.85_v1 p4 primary saved fits and noisy coupled_a0.85_v10 p5 matched supplemental fits; four original budgets and 200 replications each.",
+  "metadata": "All 1600 selected original records; instability and actual-window distinctions retained.",
+  "covariance_selection": "Replication indices 0,1,2,3,17,63,127,199, every unstable fit, stable minimum and maximum cost and closest-to-threshold fit in each case/budget. Set union yields 91 fits.",
+  "covariance_method": "Independent nominal and learned Lyapunov equations and column-major vectorized cross-Sylvester equation; distinct from production nominal/difference block lift.",
+  "scatter_selection": "Replications 0,1,17,63,127,199 across all eight case/budget groups, yielding 48 direct scatter recoveries.",
+  "statistical_methods": "Independent coefficientwise scalar map, explicit finite-lag sums at all saved budgets, dense Gaussian stacks at N=1,5,17, scalar-selector pointwise identities.",
+  "interpretation": "Exact-arithmetic identities evaluated numerically. No new training seeds or learning datasets, empirical coverage guarantee, data-only selector or novelty claim. Confidence-level nesting is conditional on the complete event."
+}

@@ -1,0 +1,24 @@
+{
+  "recorded_before_evaluation": "2026-10-19T19:00:00Z",
+  "goal": "Separate window resetting from gain initialization and locate beneficial/harmful execution regimes.",
+  "scope": "Population linear Gaussian controllers; corrected planner; no finite-data or parameter-only theorem claim.",
+  "H": 10,
+  "p": [1, 2, 4, 8],
+  "h": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+  "estimators": ["population", "steady_gain_reset", "recursive_kf"],
+  "common": "W=I, R_u=I, training and deployment V match; all observations/inputs recorded each physical step; same estimator frozen across h.",
+  "primary_family": {
+    "A": "[[0.5,c],[0,a]]",
+    "B": "[[0.25],[1]]",
+    "C": "[[1,0]]",
+    "coupling": [0, 0.1, 0.25, 0.5, 1, 2],
+    "persistence": [0.3, 0.5, 0.75, 0.9],
+    "measurement_variance": [0.1, 1, 10]
+  },
+  "transition_slice": {"p": 1, "h": [1,2], "a": 0.75, "V": 1, "coupling": "0 to 1.5 inclusive in increments of 0.025", "refinement": "All detected stable sign-changing intervals, bisection to width <=1e-7; numerical brackets, not exact certificates."},
+  "additional_cases": ["original pilot plant in population limit"],
+  "four_state_check": {"seed": 2026101906, "count": 12, "n": 4, "m": 1, "d": 1, "A": "iid normal entries scaled to spectral radius 0.4,0.7,0.9 cyclically", "B": "iid normal entries", "C": "[1,0,0,0]", "W": "I4", "V": "0.1,1,10 cyclically in blocks of three", "purpose": "Prespecified additional family, not statistical generalization or a validated predictor of sign."},
+  "classification": "Report stability first; compare stable h against stable h=1; numerical cost ties use 1e-9*max(1,|J1|).",
+  "validation": ["Independent literal physical-buffer covariance costs", "Pathwise window-error identity using common applied controls", "Periodic covariance split and Step5 cost identities", "High-precision costs for representative cases and transition bracket endpoints"],
+  "selection_policy": "Retain all planned grid points and all unstable candidates; no cherry-picked favorable systems."
+}

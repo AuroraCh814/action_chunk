@@ -1,0 +1,10 @@
+*.csv
+*.log
+*.npz
+*.json
+!protocol.json
+!summary.json
+*.pdf
+*.png
+*.svg
+raw_data/

@@ -1,0 +1,482 @@
+[
+  {
+    "plant": "coupled_a0.85_v1",
+    "p": 6,
+    "B": 4096,
+    "N": 4094,
+    "D0": 0.00031963187996208027,
+    "exact_surrogate_mean": 0.004487530849784103,
+    "linear_mean": 0.0,
+    "quadratic_mean_components": {
+      "gram": -2.473251549657434e-05,
+      "planner": -9.42124099625223e-06,
+      "covariance": -2.900317059806605e-06,
+      "energy": 0.004204953043374656,
+      "quadratic": 0.004167898969822023
+    },
+    "linear_variance": 6.095282012975393e-07,
+    "covariance_factor": {
+      "min_eigenvalue": 1.556951607810834e-08,
+      "max_eigenvalue": 101.45949066745425,
+      "negative_eigenvalue_count": 0,
+      "clipped_negative_mass": -0.0,
+      "factor_residual": 1.2805503926104581e-13
+    }
+  },
+  {
+    "plant": "coupled_a0.85_v1",
+    "p": 6,
+    "B": 16384,
+    "N": 16382,
+    "D0": 0.00031963187996208027,
+    "exact_surrogate_mean": 0.0013612117145005323,
+    "linear_mean": 0.0,
+    "quadratic_mean_components": {
+      "gram": -6.189560333637235e-06,
+      "planner": -2.353959149569229e-06,
+      "covariance": -7.249079377884955e-07,
+      "energy": 0.0010508482619594468,
+      "quadratic": 0.001041579834538452
+    },
+    "linear_variance": 1.5234765259252466e-07,
+    "covariance_factor": {
+      "min_eigenvalue": 9.723826205287773e-10,
+      "max_eigenvalue": 25.390659046153523,
+      "negative_eigenvalue_count": 0,
+      "clipped_negative_mass": -0.0,
+      "factor_residual": 3.556366497235596e-14
+    }
+  },
+  {
+    "plant": "coupled_a0.85_v1",
+    "p": 6,
+    "B": 32768,
+    "N": 32766,
+    "D0": 0.00031963187996208027,
+    "exact_surrogate_mean": 0.0008403889027717008,
+    "linear_mean": 0.0,
+    "quadratic_mean_components": {
+      "gram": -3.0953155831574458e-06,
+      "planner": -1.1768670486593379e-06,
+      "covariance": -3.6243969436855596e-07,
+      "energy": 0.0005253916451358058,
+      "quadratic": 0.0005207570228096205
+    },
+    "linear_variance": 7.617096028098625e-08,
+    "covariance_factor": {
+      "min_eigenvalue": 2.43066001873552e-10,
+      "max_eigenvalue": 12.69747625210812,
+      "negative_eigenvalue_count": 0,
+      "clipped_negative_mass": -0.0,
+      "factor_residual": 2.1700093076099535e-14
+    }
+  },
+  {
+    "plant": "coupled_a0.85_v1",
+    "p": 6,
+    "B": 65536,
+    "N": 65534,
+    "D0": 0.00031963187996208027,
+    "exact_surrogate_mean": 0.0005800021685309343,
+    "linear_mean": 0.0,
+    "quadratic_mean_components": {
+      "gram": -1.547791616838499e-06,
+      "planner": -5.884053963031838e-07,
+      "covariance": -1.8121627870388285e-07,
+      "energy": 0.00026268770186069955,
+      "quadratic": 0.000260370288568854
+    },
+    "linear_variance": 3.808476366145192e-08,
+    "covariance_factor": {
+      "min_eigenvalue": 6.07627927340348e-11,
+      "max_eigenvalue": 6.349274693966736,
+      "negative_eigenvalue_count": 0,
+      "clipped_negative_mass": -0.0,
+      "factor_residual": 2.2282902203265627e-14
+    }
+  },
+  {
+    "plant": "coupled_a0.85_v1",
+    "p": 6,
+    "B": 131072,
+    "N": 131070,
+    "D0": 0.00031963187996208027,
+    "exact_surrogate_mean": 0.000449814968634467,
+    "linear_mean": 0.0,
+    "quadratic_mean_components": {
+      "gram": -7.739292611286129e-07,
+      "planner": -2.941956665840192e-07,
+      "covariance": -9.060724724704066e-08,
+      "energy": 0.00013134182084734644,
+      "quadratic": 0.00013018308867238676
+    },
+    "linear_variance": 1.9042202714063026e-08,
+    "covariance_factor": {
+      "min_eigenvalue": 1.5190235008635166e-11,
+      "max_eigenvalue": 3.1747714746706857,
+      "negative_eigenvalue_count": 0,
+      "clipped_negative_mass": -0.0,
+      "factor_residual": 6.3072962941787394e-15
+    }
+  },
+  {
+    "plant": "coupled_a0.85_v1",
+    "p": 8,
+    "B": 4096,
+    "N": 4092,
+    "D0": 1.3301742362260198e-05,
+    "exact_surrogate_mean": 0.005851182919615027,
+    "linear_mean": 0.0,
+    "quadratic_mean_components": {
+      "gram": -4.7416901329319235e-06,
+      "planner": -2.467775588716833e-07,
+      "covariance": 4.0485775421690215e-07,
+      "energy": 0.005842464787190353,
+      "quadratic": 0.005837881177252767
+    },
+    "linear_variance": 2.365156415428502e-08,
+    "covariance_factor": {
+      "min_eigenvalue": 1.5279655433750555e-08,
+      "max_eigenvalue": 123.89220125988957,
+      "negative_eigenvalue_count": 0,
+      "clipped_negative_mass": -0.0,
+      "factor_residual": 2.131701888653861e-13
+    }
+  },
+  {
+    "plant": "coupled_a0.85_v1",
+    "p": 8,
+    "B": 16384,
+    "N": 16380,
+    "D0": 1.3301742362260198e-05,
+    "exact_surrogate_mean": 0.001471706300308548,
+    "linear_mean": 0.0,
+    "quadratic_mean_components": {
+      "gram": -1.1864576188311297e-06,
+      "planner": -6.162838557645151e-08,
+      "covariance": 1.0114251941979956e-07,
+      "energy": 0.0014595515014312755,
+      "quadratic": 0.0014584045579462876
+    },
+    "linear_variance": 5.909409160643096e-09,
+    "covariance_factor": {
+      "min_eigenvalue": 9.535801140109215e-10,
+      "max_eigenvalue": 30.995344430602632,
+      "negative_eigenvalue_count": 0,
+      "clipped_negative_mass": -0.0,
+      "factor_residual": 7.977608362861046e-14
+    }
+  },
+  {
+    "plant": "coupled_a0.85_v1",
+    "p": 8,
+    "B": 32768,
+    "N": 32764,
+    "D0": 1.3301742362260198e-05,
+    "exact_surrogate_mean": 0.0007424152856225164,
+    "linear_mean": 0.0,
+    "quadratic_mean_components": {
+      "gram": -5.933148572870407e-07,
+      "planner": -3.08086986254482e-08,
+      "covariance": 5.056527141109512e-08,
+      "energy": 0.0007296871015447577,
+      "quadratic": 0.0007291135432602562
+    },
+    "linear_variance": 2.954414611274119e-09,
+    "covariance_factor": {
+      "min_eigenvalue": 2.383368385354713e-10,
+      "max_eigenvalue": 15.499525321589068,
+      "negative_eigenvalue_count": 0,
+      "clipped_negative_mass": -0.0,
+      "factor_residual": 3.018937280117116e-14
+    }
+  },
+  {
+    "plant": "coupled_a0.85_v1",
+    "p": 8,
+    "B": 65536,
+    "N": 65532,
+    "D0": 1.3301742362260198e-05,
+    "exact_surrogate_mean": 0.00037783633411291425,
+    "linear_mean": 0.0,
+    "quadratic_mean_components": {
+      "gram": -2.9667892941884187e-07,
+      "planner": -1.5402976102969237e-08,
+      "covariance": 2.5281138895835344e-08,
+      "energy": 0.00036482139251728,
+      "quadratic": 0.00036453459175065403
+    },
+    "linear_variance": 1.4771348234107608e-09,
+    "covariance_factor": {
+      "min_eigenvalue": 5.957693790344248e-11,
+      "max_eigenvalue": 7.750225683994443,
+      "negative_eigenvalue_count": 0,
+      "clipped_negative_mass": -0.0,
+      "factor_residual": 2.2026224446721745e-14
+    }
+  },
+  {
+    "plant": "coupled_a0.85_v1",
+    "p": 8,
+    "B": 131072,
+    "N": 131068,
+    "D0": 1.3301742362260198e-05,
+    "exact_surrogate_mean": 0.000195563493774312,
+    "linear_mean": 0.0,
+    "quadratic_mean_components": {
+      "gram": -1.4834483850369036e-07,
+      "planner": -7.70114479032232e-09,
+      "covariance": 1.2640195279467538e-08,
+      "energy": 0.00018240515720006635,
+      "quadratic": 0.0001822617514120518
+    },
+    "linear_variance": 7.385492924030701e-10,
+    "covariance_factor": {
+      "min_eigenvalue": 1.489332563605706e-11,
+      "max_eigenvalue": 3.87522856613673,
+      "negative_eigenvalue_count": 0,
+      "clipped_negative_mass": -0.0,
+      "factor_residual": 1.0498054060466322e-14
+    }
+  },
+  {
+    "plant": "coupled_a0.85_v10",
+    "p": 6,
+    "B": 4096,
+    "N": 4094,
+    "D0": 0.04580203068708638,
+    "exact_surrogate_mean": 0.053846458518153256,
+    "linear_mean": 0.0,
+    "quadratic_mean_components": {
+      "gram": -0.0008512986715628487,
+      "planner": -0.0013966016831728839,
+      "covariance": -0.0001437538305761097,
+      "energy": 0.010436082016378714,
+      "quadratic": 0.008044427831066871
+    },
+    "linear_variance": 0.0006282742887523153,
+    "covariance_factor": {
+      "min_eigenvalue": 1.855716216499863e-08,
+      "max_eigenvalue": 110.68734357156427,
+      "negative_eigenvalue_count": 0,
+      "clipped_negative_mass": -0.0,
+      "factor_residual": 1.5077941794229419e-13
+    }
+  },
+  {
+    "plant": "coupled_a0.85_v10",
+    "p": 6,
+    "B": 16384,
+    "N": 16382,
+    "D0": 0.04580203068708638,
+    "exact_surrogate_mean": 0.047812075568856284,
+    "linear_mean": 0.0,
+    "quadratic_mean_components": {
+      "gram": -0.00021304261179959556,
+      "planner": -0.00034897948196379257,
+      "covariance": -3.59138533268424e-05,
+      "energy": 0.0026079808288601326,
+      "quadratic": 0.002010044881769902
+    },
+    "linear_variance": 0.00015703113241327234,
+    "covariance_factor": {
+      "min_eigenvalue": 1.1589745388446832e-09,
+      "max_eigenvalue": 27.698814552057943,
+      "negative_eigenvalue_count": 0,
+      "clipped_negative_mass": -0.0,
+      "factor_residual": 7.227531102682294e-14
+    }
+  },
+  {
+    "plant": "coupled_a0.85_v10",
+    "p": 6,
+    "B": 32768,
+    "N": 32766,
+    "D0": 0.04580203068708638,
+    "exact_surrogate_mean": 0.04680696467104335,
+    "linear_mean": 0.0,
+    "quadratic_mean_components": {
+      "gram": -0.00010653944959731105,
+      "planner": -0.00017447550369904504,
+      "covariance": -1.7954877587093142e-05,
+      "energy": 0.0013039038148404216,
+      "quadratic": 0.0010049339839569725
+    },
+    "linear_variance": 7.851244684329217e-05,
+    "covariance_factor": {
+      "min_eigenvalue": 2.897083199309355e-10,
+      "max_eigenvalue": 13.85165325218072,
+      "negative_eigenvalue_count": 0,
+      "clipped_negative_mass": -0.0,
+      "factor_residual": 2.1513104291672946e-14
+    }
+  },
+  {
+    "plant": "coupled_a0.85_v10",
+    "p": 6,
+    "B": 65536,
+    "N": 65534,
+    "D0": 0.04580203068708638,
+    "exact_surrogate_mean": 0.046304475567478014,
+    "linear_mean": 0.0,
+    "quadratic_mean_components": {
+      "gram": -5.327425974366497e-05,
+      "planner": -8.7234192936763e-05,
+      "covariance": -8.97692659316524e-06,
+      "energy": 0.0006519302596652227,
+      "quadratic": 0.0005024448803916295
+    },
+    "linear_variance": 3.9255443613913706e-05,
+    "covariance_factor": {
+      "min_eigenvalue": 7.242266623425651e-11,
+      "max_eigenvalue": 6.926387999918922,
+      "negative_eigenvalue_count": 0,
+      "clipped_negative_mass": -0.0,
+      "factor_residual": 1.1953033173058875e-14
+    }
+  },
+  {
+    "plant": "coupled_a0.85_v10",
+    "p": 6,
+    "B": 131072,
+    "N": 131070,
+    "D0": 0.04580203068708638,
+    "exact_surrogate_mean": 0.0460532475997162,
+    "linear_mean": 0.0,
+    "quadratic_mean_components": {
+      "gram": -2.663826348565638e-05,
+      "planner": -4.361620679118819e-05,
+      "covariance": -4.488335255078563e-06,
+      "energy": 0.0003259597181617427,
+      "quadratic": 0.00025121691262981955
+    },
+    "linear_variance": 1.962752685916177e-05,
+    "covariance_factor": {
+      "min_eigenvalue": 1.8105114877424206e-11,
+      "max_eigenvalue": 3.463334328392831,
+      "negative_eigenvalue_count": 0,
+      "clipped_negative_mass": -0.0,
+      "factor_residual": 6.579778500877781e-15
+    }
+  },
+  {
+    "plant": "coupled_a0.85_v10",
+    "p": 8,
+    "B": 4096,
+    "N": 4092,
+    "D0": 0.011796760749066715,
+    "exact_surrogate_mean": 0.024712316806114867,
+    "linear_mean": 0.0,
+    "quadratic_mean_components": {
+      "gram": -0.0004323335653426937,
+      "planner": -0.00034368568909611317,
+      "covariance": -1.8382675791916264e-05,
+      "energy": 0.013709957987278873,
+      "quadratic": 0.01291555605704815
+    },
+    "linear_variance": 0.0001529307324253474,
+    "covariance_factor": {
+      "min_eigenvalue": 1.783544571091077e-08,
+      "max_eigenvalue": 134.87005738406611,
+      "negative_eigenvalue_count": 0,
+      "clipped_negative_mass": -0.0,
+      "factor_residual": 2.507404387745827e-13
+    }
+  },
+  {
+    "plant": "coupled_a0.85_v10",
+    "p": 8,
+    "B": 16384,
+    "N": 16380,
+    "D0": 0.011796760749066715,
+    "exact_surrogate_mean": 0.01502305893068389,
+    "linear_mean": 0.0,
+    "quadratic_mean_components": {
+      "gram": -0.00010817273841383543,
+      "planner": -8.584897656009574e-05,
+      "covariance": -4.589184759513395e-06,
+      "energy": 0.003424909081350619,
+      "quadratic": 0.0032262981816171743
+    },
+    "linear_variance": 3.821047075512629e-05,
+    "covariance_factor": {
+      "min_eigenvalue": 1.113083630638628e-09,
+      "max_eigenvalue": 33.74050905911066,
+      "negative_eigenvalue_count": 0,
+      "clipped_negative_mass": -0.0,
+      "factor_residual": 6.836671595355462e-14
+    }
+  },
+  {
+    "plant": "coupled_a0.85_v10",
+    "p": 8,
+    "B": 32768,
+    "N": 32764,
+    "D0": 0.011796760749066715,
+    "exact_surrogate_mean": 0.013409694137711228,
+    "linear_mean": 0.0,
+    "quadratic_mean_components": {
+      "gram": -5.409379643326942e-05,
+      "planner": -4.291845697297269e-05,
+      "covariance": -2.2940527144920177e-06,
+      "energy": 0.0017122396947652475,
+      "quadratic": 0.0016129333886445133
+    },
+    "linear_variance": 1.9103385517392054e-05,
+    "covariance_factor": {
+      "min_eigenvalue": 2.7820300611838864e-10,
+      "max_eigenvalue": 16.872165784608917,
+      "negative_eigenvalue_count": 0,
+      "clipped_negative_mass": -0.0,
+      "factor_residual": 3.585659627175778e-14
+    }
+  },
+  {
+    "plant": "coupled_a0.85_v10",
+    "p": 8,
+    "B": 65536,
+    "N": 65532,
+    "D0": 0.011796760749066715,
+    "exact_surrogate_mean": 0.012603173528581224,
+    "linear_mean": 0.0,
+    "quadratic_mean_components": {
+      "gram": -2.7048754040912557e-05,
+      "planner": -2.145772097203516e-05,
+      "covariance": -1.1468914775034623e-06,
+      "energy": 0.0008560661460049606,
+      "quadratic": 0.0008064127795145094
+    },
+    "linear_variance": 9.55123035624633e-06,
+    "covariance_factor": {
+      "min_eigenvalue": 6.954226616423802e-11,
+      "max_eigenvalue": 8.436560440160429,
+      "negative_eigenvalue_count": 0,
+      "clipped_negative_mass": -0.0,
+      "factor_residual": 1.675800034957979e-14
+    }
+  },
+  {
+    "plant": "coupled_a0.85_v10",
+    "p": 8,
+    "B": 131072,
+    "N": 131068,
+    "D0": 0.011796760749066715,
+    "exact_surrogate_mean": 0.012199953661463559,
+    "linear_mean": 0.0,
+    "quadratic_mean_components": {
+      "gram": -1.3524840853752554e-05,
+      "planner": -1.07284836464385e-05,
+      "covariance": -5.734120234021225e-07,
+      "energy": 0.0004280196489204368,
+      "quadratic": 0.0004031929123968436
+    },
+    "linear_variance": 4.775499585333789e-06,
+    "covariance_factor": {
+      "min_eigenvalue": 1.7384506014547602e-11,
+      "max_eigenvalue": 4.218399573817379,
+      "negative_eigenvalue_count": 0,
+      "clipped_negative_mass": -0.0,
+      "factor_residual": 1.0510995666390518e-14
+    }
+  }
+]

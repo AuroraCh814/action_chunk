@@ -1,0 +1,16 @@
+{
+  "stage": "Step 12G population history anatomy",
+  "plants": ["coupled_a0.85_v1", "coupled_a0.85_v10"],
+  "histories": [1, 2, 3, 4, 5, 6, 7, 8],
+  "prediction_horizon": 10,
+  "repair_execution": 1,
+  "planner": "Unchanged standard finite-H quadratic planner; no Riccati terminal correction introduced.",
+  "training_law": "Unchanged stationary exploration with independent unit-variance Gaussian input; overlapping histories and future targets.",
+  "raw_budget_labels": [8192, 380000, 1620000],
+  "raw_prefix_convention": "T=B+H+3 samples, indices0..T-1; eligible origins t=p-1..B+2, hence N_p=B+4-p maximal usable windows.",
+  "legacy_matched_supplement": "The previous p4/p5 matched supplement intentionally used origins t=4..B+2 for both, giving B-1 windows; that is separate from this maximal-window fixed-prefix convention.",
+  "construction": "Step12A certificate constructed before actual deployed population cost. Step12B response constants reconstructed without learned outcomes. Every p retained, including nonpositive population margins.",
+  "training": "No new trajectories, training fits, seeds, or simulation outcomes generated.",
+  "comparisons": "Primary margin remains B2-U_H(p); exactD0 used only for sensitivity and diagnostic comparison, never replacing U in the primary margin.",
+  "scope": "Population observations over this fixed history set do not prove universal monotonicity in history, noise, or data. Covariance conditioning alone is not an explanation of normalized statistical cost uncertainty."
+}

@@ -1,0 +1,20 @@
+{
+  "date": "2026-10-21",
+  "goal": "Directional statistical uncertainty for the full learned multistep predictor, with honest finite-sample and asymptotic scopes",
+  "cases": "Unchanged four full-predictor Step 7 plants: beneficial, harmful, near_tie, original",
+  "H": 10,
+  "execution_pair": [1, 2],
+  "features": ["observation_only", "previous_input"],
+  "training": ["stationary_trajectory", "independent_stationary_windows"],
+  "sample_sizes": [32, 128, 512, 2048, 8192],
+  "replicates_per_case_per_design": 300,
+  "seed_base": 20261029,
+  "seeds": "NumPy SeedSequence([seed_base, case_index, design_index, replication]); disjoint entropy namespaces from all earlier protocols",
+  "pairing": "Both feature choices use the same observations and inputs; both execution lengths use the identical fitted full predictor. Sample sizes are nested within each seed.",
+  "planner": "Full unconstrained least-squares H-step predictor Gz and Gu fitted jointly, including all future-input coefficients; unit output/input cost and no terminal term, as in Step 7 full-predictor experiments",
+  "validation": ["exact Gaussian window covariance versus independent construction", "directional variance including lag covariance versus dense small-N formula", "predictor-to-planner derivative and finite-perturbation remainder", "exact population costs versus independent physical-state evaluator", "confidence coverage, instability, gap changes, and abstention for every fit"],
+  "confidence": {"delta": 0.05, "finite_sample": "Proved Gaussian quadratic-form bound with explicit Gram, planner, and stationary-cost remainders", "asymptotic": "Normal intervals using the exact population directional variance; clearly labeled approximate at finite N, not promoted to finite-sample guarantees"},
+  "retention": "Keep unstable fits and all raw predictor matrices, gain matrices, costs, influence values, and interval diagnostics; no clipping or selecting seeds",
+  "scope": "Population-dependent uncertainty characterization; no claim of a usable data-only execution selector or broad nonlinear generality",
+  "development_rule": "Population constants may be inspected to verify the derivation. Do not tune plants, sample sizes, or seeds based on validation outcomes."
+}

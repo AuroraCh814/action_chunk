@@ -1,0 +1,20 @@
+{
+  "stage": "Step 12E deterministic paired-cost conservatism audit",
+  "goal": "Locate loss in the existing response condition while preserving the history-repair versus execution comparison.",
+  "scope": "Two fixed primary cases from Step 12D, four saved budgets, 200 fits each; no new training or plant sweep.",
+  "cases": [
+    {"plant": "coupled_a0.85_v1", "p": 4, "scope": "primary_saved_p4"},
+    {"plant": "coupled_a0.85_v10", "p": 5, "scope": "supplement_matched_p5"}
+  ],
+  "H": 10,
+  "execution": 1,
+  "budget_labels": [64, 256, 1024, 8192],
+  "noisy_windows": "One fewer than the raw shared budget label.",
+  "unstable_policy": "Retain original metadata and reconstructed spectral radius; no stationary cost or finite covariance for unstable controllers.",
+  "loop_gate_policy": "Record unavailable bounds when loop upper bound is at least one; never evaluate an invalid small-gain denominator.",
+  "paired_identity": "Dhat-D0=2 E[S e0 de]+E[S de^2] under common noise.",
+  "independent_identity": "Dhat-D0=2 w Sigmahat ell'+r ell Sigmahat ell', using the nominal adjoint Lyapunov equation.",
+  "aggregation": "Mean losses telescope only on the same complete finite subset. Quantiles are separate summaries and need not add.",
+  "interpretation": "Population-dependent deterministic diagnostics, not probability coverage or a data-only selector.",
+  "numerical_tolerance": 1e-8
+}

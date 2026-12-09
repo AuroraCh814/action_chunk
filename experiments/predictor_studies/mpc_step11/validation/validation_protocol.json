@@ -1,0 +1,17 @@
+{
+  "step": "11",
+  "frozen_before_primary_results": true,
+  "independent_double_checks": "all population costs and every learned fitted cost using a separately assembled newest-first physical history state",
+  "high_precision_digits": 80,
+  "high_precision_subset": "each of 12 plants: population and replicate0,N8192, short p1 h2 and repaired p4 h1; plus all stable paired gaps with absolute value below 1e-7",
+  "fit_reconstruction": "all saved sufficient statistics, G, and F; population covariance prediction factorization separately",
+  "monte_carlo": {
+    "controllers": "one population controller per plant; even plant index p1,h2; odd index p4,h1",
+    "stationary_initialization": true,
+    "independent_trajectories_per_controller": 64,
+    "physical_steps_per_trajectory": 4096,
+    "random_seed": 110026501,
+    "diagnostic_standard_error_threshold": 6
+  },
+  "notes": "High precision checks are numerical validations, not interval or formally verified software certificates. Monte Carlo checks use independent trajectory means for standard errors; no fitted controller is selected based on outcomes. Instabilities remain recorded."
+}

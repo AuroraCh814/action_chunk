@@ -1,0 +1,68 @@
+{
+  "step": "13",
+  "goal": "Isolate whether retaining a learned estimator state changes execution preference at a fixed learned model and planner.",
+  "H": 10,
+  "execution_lengths": [
+    1,
+    2
+  ],
+  "memory_modes": [
+    "reset",
+    "carry"
+  ],
+  "reset_definition": "Prior xi=0 at every decision boundary; same learned gain and dynamics as carry; not a Bayes-optimal one-window estimator.",
+  "carry_definition": "Recursively assimilate all physical-time observations and executed inputs; update committed actions only at decision boundaries.",
+  "identification": {
+    "method": "q-lag ARX plus unweighted rank-two Hankel realization",
+    "q": 20,
+    "known_state_order": 2,
+    "hankel_rows": 10,
+    "hankel_columns": 10,
+    "intercept": false,
+    "regularization": null,
+    "stability_projection": false,
+    "learner_inputs": [
+      "observed input trajectory",
+      "observed output trajectory"
+    ],
+    "population_limit_diagnostic": true
+  },
+  "plants": "all twelve existing Step11 plants without selection",
+  "budgets": [
+    64,
+    256,
+    1024,
+    8192,
+    65536
+  ],
+  "raw_prefix_length": "B+13",
+  "ARX_rows": "B-7",
+  "direct_p1_rows": "B+3",
+  "direct_p4_rows": "B",
+  "replicates_per_plant": 200,
+  "master_seed": 20261029013,
+  "implementation_seed": 202610290130,
+  "pairing": "Nested raw prefixes within each plant/replicate; all arms use the same raw prefix; independent replicates.",
+  "primary_objective": "sum_{j=1}^H predicted y_{t+j}^2 + sum_{j=0}^{H-1}u_{t+j}^2; no terminal correction",
+  "population_diagnostics": [
+    "exact innovations model",
+    "fixed-q population ARX realization",
+    "exact model with Riccati terminal correction P-C^T C"
+  ],
+  "external_bridge": [
+    "direct multistep OLS p1h1",
+    "direct multistep OLS p1h2",
+    "direct multistep OLS p4h1",
+    "direct multistep OLS p4h2"
+  ],
+  "evaluation": "Known-plant exact stationary per-physical-time output plus input cost; true plant is auditor-only.",
+  "failures": "All fit failures, numerical failures, and internally unstable closed loops retained. Stable-only cost summaries explicitly labeled. Win events count inability to deploy as failure; no averaging infinite costs into finite means.",
+  "primary_contrasts": [
+    "reset h2 minus reset h1",
+    "carry h2 minus carry h1",
+    "carry h1 minus reset h2",
+    "difference of the two execution contrasts"
+  ],
+  "primary_joint_event": "reset h2 beats reset h1 and carry h1; all competing controllers stable, with numerical tie tolerance 1e-9*max(1,costs)",
+  "summary": "Per cell stability and paired strict win counts; stable-only paired medians and empirical cost means labeled; exact binomial intervals for independent replicate events with Bonferroni adjustment across 60 plant-budget cells when used. No expected finite-cost guarantee for unrestricted fits."
+}

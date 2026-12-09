@@ -1,0 +1,36 @@
+{
+  "stage": "Step 12E: locate conservatism using exact paired costs and saved training scatters",
+  "goal": "Determine which proof losses impede a useful history-repair versus execution comparison; no novelty or publication-readiness claim.",
+  "fixed_cases": [
+    {
+      "plant": "coupled_a0.85_v1",
+      "p": 4
+    },
+    {
+      "plant": "coupled_a0.85_v10",
+      "p": 5
+    }
+  ],
+  "H": 10,
+  "repair_execution": 1,
+  "budget_labels": [
+    64,
+    256,
+    1024,
+    8192
+  ],
+  "fitted_windows": "strong p4 N; noisy supplemental p5 N-1",
+  "replicates_per_case_budget": 200,
+  "data": "Only original saved predictors and scatter matrices; no new training simulations or plant sweeps.",
+  "stages": [
+    "exact common-noise paired decision cost",
+    "signed cross term and Cauchy loss",
+    "response transfer and small-gain losses",
+    "population upper-bound slack",
+    "realized projected planner bound",
+    "statistical score and sample Gram uncertainty"
+  ],
+  "validity": "Stable exact moments; finite response bounds only where their gain conditions hold; statistical comparisons require their simultaneous event and are not assumed for every saved fit.",
+  "reporting": "Preserve unstable fits, invalid bounds, numerical residuals and all group denominators. Fixed-case empirical diagnostics do not establish probability coverage. No quantile additivity.",
+  "success_criterion": "A mathematically justified additive cost-loss decomposition and reproducible evidence locating the dominant losses, sufficient to choose one next refinement rather than assuming a new bound will help."
+}

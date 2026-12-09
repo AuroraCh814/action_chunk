@@ -1,0 +1,26 @@
+{
+  "stage": "Step 12F: complete signed repair cost difference bound",
+  "goal": "Connect the signed paired-cost expansion to a full finite-sample guarantee including stability, random Gram correction, full nonlinear planning and cost curvature.",
+  "fixed_cases": [
+    {
+      "plant": "coupled_a0.85_v1",
+      "p": 4
+    },
+    {
+      "plant": "coupled_a0.85_v10",
+      "p": 5
+    }
+  ],
+  "H": 10,
+  "repair_execution": 1,
+  "comparison_margin": "Unchanged m=B2-U from Steps12A-12D; exactD0 may enter known-population derivative/constants but does not replace U in the primary margin.",
+  "data": "No new training; same 1600 saved fits/scatters, including6unstable, withnoisy p5 N-1windows.",
+  "cost_remainder": "Rcost=2 chi eta a/(1-eta)+kappa^2(a/(1-eta))^2; chi=min{sqrt(w Sigma0 wT),kappa sqrt(D0)}. Two exact stationarity/paired-output arguments justify the same bound.",
+  "learning_corrections": "Scalar signed score + random inverse-Gram correction + scalar right-projected finite planner remainder + full cost remainder.",
+  "confidence_event": "One enlarged simultaneous Gaussian event adding cost:q,cost:x,cost:linear to Step12D; counts2157/3642. No substitution of Step12E standalone marginal95 bound.",
+  "gates": "Gram radius<1 and loop radius<1; establish stability before learned stationarycost.",
+  "comparison": "Fullcost bound vs unchanged margin; retain oldStep12D counts and same-expanded-event response comparison. All sufficient counts checked, no global minimality/necessity or new training claim.",
+  "design_record": "Primary coefficient and proof design chosen before final numerical counts; do not tune plants, history, margins or exploration using outcomes.",
+  "validation": "Independent proof, finite nonlinear remainder checks, alternative paired costs, map and joint event reconstruction, all metadata/unstable outcomes preserved.",
+  "scope": "Known-population theorem and diagnostics, not yet a data-only selector, completecross-familycharacterization or establishedpublicationnovelty."
+}

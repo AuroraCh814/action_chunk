@@ -1,0 +1,37 @@
+{
+  "stage": "Step12G: history and finite-data tradeoff",
+  "goal": "Determine how retaining more history changes the population repair benefit and complete learning uncertainty, without equating certificate ordering with performance ordering.",
+  "fixed_plants": [
+    "coupled_a0.85_v1",
+    "coupled_a0.85_v10"
+  ],
+  "H": 10,
+  "repair_execution": 1,
+  "histories": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "raw_budget_labels": [
+    8192,
+    380000,
+    1620000
+  ],
+  "trajectory_length": "T=B+H+3",
+  "usable_windows": "N_p=B+4-p",
+  "training": "Same stationary Gaussian exploration law; no new training trajectories. Population and confidence evaluations only.",
+  "confidence": "Per fixed plant and fixed raw budget, joint probability at least .95 over the prespecified 8 histories by delta_p=.05/8. Distinct budgets/plants not automatically joint.",
+  "comparison": "Unchanged U_H(p) and B2. Preserve nonpositive population margins and failed stability/Gram/loop gates as unavailable, not bad actual performance.",
+  "structural_target": "Explicit memory-decay and normalized cost-sensitivity dependence versus finite data and full second-order corrections; not merely restating E_p,N<m_p.",
+  "hypotheses": "No automatic monotonicity of U, gradients, conditioning, or learning allowance with p. Retain finite-H planning floor.",
+  "diagnostics": "Optional population budget-search candidates after fixed comparisons, no necessary or globally minimal sample-size claims.",
+  "validation": "Independent geometry, paired sensitivity, covariance/score, all confidence corrections and allocation, raw-budget arithmetic; retain all failed cases.",
+  "prior_archive_sha256": "0c74a34b65ea1431dff14e16c8b448ea3da93206c19b48e16898926de3cbe01c",
+  "prior_members": 570,
+  "scope": "Known-population sufficient theoretical comparison and numerical audit; no data-only selector or distinct publication novelty presumed."
+}

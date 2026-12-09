@@ -1,0 +1,28 @@
+{
+  "step": "10B",
+  "task": "Opposite-sign point witnesses for fixed confidence sets",
+  "cohort": "All 300 observation-only fits, N_fit=8192, N_id=131072, cases beneficial/harmful/near_tie, 100 saved replications each",
+  "scopes": {
+    "C": "Original five-pivot set, preserving ca and both variance-sum/difference constraints, intersected with positive physical parameters",
+    "B": "Original rectangular outer cover intersected with positive physical parameters"
+  },
+  "search": {
+    "grid_per_axis": 17,
+    "grid_parameterization_C": "c and ca",
+    "grid_parameterization_B": "a and c",
+    "noise_moments": "Affine objective on clipped 2D feasible polygon",
+    "inward_fraction": 1e-06,
+    "local_refinement": "Powell from grid minimum and maximum",
+    "maxfev_per_direction": 240,
+    "maxiter": 30,
+    "workers": 3
+  },
+  "verification": "Existing outward-rounded interval operations prove strict membership, positive noise, Schur stability, and gap sign at each returned point; numerical quantile evaluation follows Step10A and is not a formal special-function proof",
+  "interpretation": "Opposite verified points establish ambiguity of that represented set only. Failure to find them proves nothing about uniform sign or statistical sufficiency. Optima are exploratory, not global range bounds.",
+  "true_plant_access": false,
+  "source_hashes": {
+    "step10a_raw.json": "53947efe2f1f35ae5ba9a46d6c00f59932b09786aefcaefd11ca69b1a2462af4",
+    "step10a_sufficient_statistics.npz": "50b11e02909bc56a2ac6054600f7b80f30036beb43805e5e1f556f5532cbcbf9",
+    "step10a_selector.py": "d8ba4e3f4d9aff5b9d5378eda4ffa274dc6cd523b6587688affcc384fba00f87"
+  }
+}

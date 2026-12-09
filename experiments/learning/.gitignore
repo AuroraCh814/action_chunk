@@ -1,0 +1,11 @@
+*.csv
+*.log
+*.npz
+*.json
+!protocol.json
+!population_anchors.json
+!summary.json
+*.pdf
+*.png
+*.svg
+raw_data/

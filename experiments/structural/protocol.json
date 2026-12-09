@@ -1,0 +1,107 @@
+{
+  "step": "17B.3",
+  "date": "2026-11-04",
+  "frozen_before_new_outcomes": true,
+  "goal": "Test whether opposite calibration outcomes persist when the zero one-step input-output Markov coefficient CB=0 is removed",
+  "family": {
+    "A": "[[e,10],[0,2/3]]",
+    "B": "[beta,1]^T",
+    "C": "[1,0]",
+    "W": "I2",
+    "V": 1,
+    "exploration_input_variance": 1,
+    "H": 10
+  },
+  "structural_axis": {
+    "population_e": [
+      0,
+      0.3333333333333333
+    ],
+    "population_e_exact": [
+      "0",
+      "1/3"
+    ],
+    "population_beta": [
+      -1,
+      -0.5,
+      0,
+      0.5,
+      1
+    ],
+    "population_beta_exact": [
+      "-1",
+      "-1/2",
+      "0",
+      "1/2",
+      "1"
+    ],
+    "interpretation": "CB=beta is the first Markov coefficient, not instantaneous output feedthrough. |beta|=1 is 100% of norm(B0) and 10% of baseline CAB=10; no claim of uniformly small relative B perturbation."
+  },
+  "learning_plants": [
+    {
+      "name": "zero_persistence_beta_minus1",
+      "e": 0,
+      "e_exact": "0",
+      "beta": -1
+    },
+    {
+      "name": "zero_persistence_beta_plus1",
+      "e": 0,
+      "e_exact": "0",
+      "beta": 1
+    },
+    {
+      "name": "persistence_beta_minus1",
+      "e": 0.3333333333333333,
+      "e_exact": "1/3",
+      "beta": -1
+    },
+    {
+      "name": "persistence_beta_plus1",
+      "e": 0.3333333333333333,
+      "e_exact": "1/3",
+      "beta": 1
+    }
+  ],
+  "N_transitions": [
+    8192,
+    65536
+  ],
+  "independent_replicates_per_plant": 200,
+  "seeds": {
+    "base": 2026110403,
+    "bit_generator": "PCG64",
+    "seed_sequence": "[base,learning_plant_index,replicate_index], zero-based",
+    "draw_order": "stationary x0 standard_normal(2); u standard_normal(65536); w standard_normal((65536,2)); v standard_normal(65537)"
+  },
+  "initial_state": "Stationary exploration covariance solves Sigma=A Sigma A^T+I+B B^T; Cholesky times independent standard Gaussian",
+  "training": "Fresh independent trajectory for each plant and replicate; budgets nested within each trajectory; identical raw data and fitting windows within all comparisons. No reuse or pooling of17B.2 training trials.",
+  "windows": "t=1,...,N-H; M=N-H; targets[y_(t+1),...,y_(t+H)], future inputs[u_t,...,u_(t+H-1)]",
+  "current_features": "[y_t,future inputs]",
+  "memory_features": "[y_t,y_(t-1),u_(t-1),future inputs]",
+  "fitting": "Full unrestricted direct OLS, no intercept, no centering, no mask, no regularizer, no projection and no stability filtering. Invertible RMS scaling allowed for numerical conditioning.",
+  "population_fit": "Exact joint Gaussian regression under stationary exploration; explicitly retain Cov(y_t,u_(t-1))=CB=beta.",
+  "planner": "F=-(I+Gu^T Gu)^(-1)Gu^T Gz; original uncorrected H10 quadratic output/input planner",
+  "controllers": [
+    "original first action h1",
+    "first two actions h2 chunk",
+    "half original first gain h1",
+    "learned history predictor first action h1"
+  ],
+  "cost": "stationary E[y\u00b2+u\u00b2] per physical time; h2 phase average with reused planning observation noise; true plant used only evaluation and oracle comparisons",
+  "static_class": "all constant real gains k with A+B k C Schur. Compute full stable interval from affine Jury conditions. Exact rational static cost and Sturm isolation of every derivative root with rational interval cost enclosure give global infimum bounds. Old CB0 floor is not reused.",
+  "static_bound_tolerance": "target rational global cost bracket width <=1e-10; bound failure remains unresolved and fails any primary event requiring lower bound; never substitute grid or local optimizer. Use outward float conversion when comparing floating costs.",
+  "population_primary": "Report Delta=Joriginal-Jchunk, full-class Gamma bracket=[Jstatic_lower-Jchunk,Jstatic_upper-Jchunk], all four costs/stability, fixed-half comparison and memory comparison at all10cells; classifications apply to sampled points only.",
+  "learning_primary_events": {
+    "e0": "allfourstable and Jmemory<Jhalf<Jchunk<Joriginal",
+    "e1/3": "original,chunk,memory stable and Jmemory<Jchunk<Jstatic_lower; halfstability reported separately"
+  },
+  "learning_secondary": "All counts/200 descriptive: stable chunk beats original; stable half beats chunk; stable memory beats chunk; chunk below global static lower; chunk above global static upper; Gamma-unresolved. Keep Delta/Gamma classes separate from strict half-gain recipe.",
+  "stability": "spectral radius<1 of appropriate static/block/history realization; unstable cost+infinity and neverdiscarded; abs(rho-1)<=1e-10 is unresolved and fails requiredstability",
+  "strict_gap_tolerance": "gap>1e-9*max(1,abs(relevantfinitecosts/bounds)); near ties unresolved, never change tolerance after outcomes",
+  "uncertainty": "Eight prespecified primary events:4learningplants x2budgets. Denominator200. Simultaneous95% two-sided Clopper-Pearson Bonferroni alpha=.05/8, tail=.003125. No extra coverage claim on secondary counts. Not a data-only or conditional selection guarantee.",
+  "summaries": "allrawcosts retained; stable-only medians/IQR and both-stable paired-gap summaries explicitly conditional; no finite unconditional mean if unstable",
+  "preserve": "800rawfloat64trajectories,x0,seed/hashmanifest;all3200predictors/planmaps,6400controlleroutcomes,OLSsufficientmoments,ranks/conditioning;protocol,code,staticrationalcertificates,audits,figures,records",
+  "validation": "Independent physical-time realization all6400learned+40population controllercosts;all3200learnedplanners, sampledindependentrawOLS/simulation;independent exactpolynomial/staticcertificate check;beta0reproduction of17B.1. Inspect generalized history covariance.",
+  "stop": "Exactly10populationcells and4predeclaredlearnedplants at2budgets; no postoutcome betachanges or favorableplantsearch, no periodicoptimization, noextra structuralaxes. Report unfavorable evidence and conclude scope. Manuscript unchanged."
+}

@@ -1,0 +1,11 @@
+{
+  "stage": "Step 12D: statistical uncertainty in the response directions",
+  "goal": "Connect full predictor learning directly to the Step12B forcing and feedback condition for history repair, avoiding the final uniform action radius where possible.",
+  "fixed_settings": "H=10, h=1 repair, original stationary Gaussian trajectory law, objective and full OLS predictor; coupled_a0.85_v1 p4 and coupled_a0.85_v10 p5.",
+  "unchanged_premises": "Step12A U, Step12B B2 and kappa, original learned fits and raw data.",
+  "primary_target": "One simultaneous fixed-N probability event bounds a=||Delta f Sigma_z^(1/2)|| and eta=||Delta f T_z||_infinity; kappa*a+gamma*eta<gamma implies internal stability and repair preference.",
+  "tail_requirement": "Finite nominal response coefficients plus a justified analytic infinite tail; no bare truncation or sampled-frequency maximum as a global norm bound.",
+  "validation": "Exact projected planner identities, all saved controller outcomes including instability, independent Gaussian covariance/selector checks and independent sufficient-count reconstruction.",
+  "interpretation": "Computed sufficient counts are not training runs, necessary sample sizes, or data-only decisions. Each fixed case has its own probability guarantee.",
+  "design_disclosure": "Scope recorded during mathematical design before final statistical counts; refinements remain documented and no plants or population margins are selected by outcomes."
+}

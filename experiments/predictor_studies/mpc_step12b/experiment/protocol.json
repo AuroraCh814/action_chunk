@@ -1,0 +1,35 @@
+{
+  "stage": "Step12B finite-predictor-error repair validation",
+  "status": "Design frozen before main certificate counts; proof/norm implementation still under method design",
+  "prediction_horizon": 10,
+  "execution_length": 1,
+  "primary_history": 4,
+  "primary_plant": "coupled_a0.85_v1",
+  "retained_primary": "All 12 existing Step11 plants, all 200 repetitions, N=64,256,1024,8192; saved p4 fits unchanged",
+  "primary_rows": 9600,
+  "supplemental_plant": "coupled_a0.85_v10",
+  "supplemental_histories": [
+    4,
+    5
+  ],
+  "supplemental_training": "Same original Step11 raw trajectories and seeds. Both fits use t=4,...,N+2, hence N\u22121 windows and unchanged raw trajectory budget. Matched p4 refit is separate from saved primary p4 fit.",
+  "supplemental_rows": 800,
+  "supplemental_controller_fits": 1600,
+  "comparison_target": "D_learned_repair < B2, implying every stable fixed block commitment h>=2 is worse, under the theorem assumptions.",
+  "certificate_inputs": "Population predictor and plant; Step12A U; nominal repaired response and stationary feature covariance; learned predictor coefficients. Actual learned covariance/cost never enters certificate construction.",
+  "levels": [
+    "direction-specific first-action gain discrepancy",
+    "uniform training-history-weighted gain radius",
+    "full whitened predictor-error ball translated through planner"
+  ],
+  "normalization": "Population stationary exploration history covariance \u0393 (positive definite); future-input covariance identity independent of history.",
+  "numerics": "Impulse response absolute/operator sums with explicit Lyapunov geometric tails; adapt until weighted response and decision response tail <1e-10, retain any failures; no frequency grid maximum as certificate.",
+  "instability": "Retain all original and new unstable learned controllers. Certificate failure is inconclusive.",
+  "interpretation": "Known-population deterministic diagnostic, not a data-only rule or a probabilistic guarantee. Empirical frequencies are not asserted theorem coverage.",
+  "method_design_disclosure": "Norm and planner bound derivation precedes counts. No plant, history, repetition, or training-size selection based on certificate success.",
+  "original_sources": {
+    "step11_core.py": "4ca7376212695dc38b1c3bef49bdf5d773e5374d0b700a1ebc84f491d16cea05",
+    "step11_fits_statistics.npz": "7186b6b1437b73287561e108979f5e55b24dcbc34137737c60a5216f4942edbb",
+    "step11_raw.jsonl": "d155dc29275d07c2c80d42b415d46344222f35af8b2d4cad21057de43658c5a5"
+  }
+}

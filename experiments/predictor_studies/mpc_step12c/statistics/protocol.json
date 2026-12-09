@@ -1,0 +1,35 @@
+{
+  "step": "12C",
+  "goal": "Sharpen the Step12B finite-sample planner remainder using its specific linear contractions while preserving the fixed training law and population repair margin.",
+  "fixed_cases": [
+    {
+      "plant": "coupled_a0.85_v1",
+      "p": 4,
+      "H": 10,
+      "saved_windows": 8192
+    },
+    {
+      "plant": "coupled_a0.85_v10",
+      "p": 5,
+      "H": 10,
+      "saved_windows": 8191
+    }
+  ],
+  "failure_probability": 0.05,
+  "training": "Stationary Gaussian exploration trajectory, independent unit Gaussian inputs, overlapping windows, unchanged full unconstrained OLS predictor.",
+  "primary_method": "One simultaneous event for original sample Gram and full score plus seven fixed planner contraction maps b,q,x,s,l,a,linear; deterministic SVD output rotations; all output coordinates retained. Map-specific score bounds plus explicit inverse-Gram correction.",
+  "primary_sample_checks": [
+    8191,
+    8192,
+    16384,
+    65536,
+    262144,
+    1048576,
+    7000000,
+    31000000
+  ],
+  "sufficient_count": "Exponential bracket and bisection as candidate finder only, then independently evaluate rounded-up fixed count; no necessity or globally monotone claim.",
+  "retained_baseline": "Step12B 7m/31m checks and all source files immutable.",
+  "acceptance": "Correct finite-error and probability argument with strict checked gain margin; compare sufficient counts and identify unresolved bottleneck even if no useful improvement.",
+  "no_new_training_runs": true
+}

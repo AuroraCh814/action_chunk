@@ -1,0 +1,44 @@
+{
+  "status": "frozen_before_step12c_results",
+  "goal": "Independently audit the exact contracted planner remainder and its dependent Gaussian probability event without changing controllers, raw data, or population margin.",
+  "primary_cases": [
+    {
+      "plant": "coupled_a0.85_v1",
+      "p": 4
+    },
+    {
+      "plant": "coupled_a0.85_v10",
+      "p": 5
+    }
+  ],
+  "H": 10,
+  "delta": 0.05,
+  "saved_fit_checks": "All 11200 Step12B diagnostic rows, same full fitted G, independent augmented least-squares planner. Compare exact first-row error, exact linear derivative, exact row-resolvent remainder, all component maps and realized bounds; keep unstable fits.",
+  "perturbation_checks": {
+    "seed": 2026102812,
+    "cases": "two fixed primary cases; all normalized predictor basis directions plus prespecified random directions",
+    "normalized_radii": [
+      1e-06,
+      0.001,
+      0.01,
+      0.05,
+      0.2,
+      0.5,
+      1.0
+    ],
+    "random_directions_per_radius": 16,
+    "basis_directions_radii": [
+      0.01,
+      0.2
+    ]
+  },
+  "gaussian_checks": "Every new fixed linear-map selector: pointwise quadratic score identity, finite-N variance from direct lag sum including lags beyond overlap. Selected dense stacked Gaussian covariance checks at N=5 and17. No empirical success-rate interpretation as proof of probability coverage.",
+  "sample_count_checks": "Independently reconstruct final event from source formulas and compare checked sufficient counts against frozen Step12B gain radius. Confirm endpoint failure/success margins at saved budgets and proposed sufficient counts. Counts are computations, not experiments or necessary training requirements.",
+  "failure_policy": "Retain all failures and inconclusive conditions; report discrepancy before finalizing. Numerical tests support exact-arithmetic derivations, not formal interval certification.",
+  "baseline_hashes": {
+    "experiment/population_constants.json": "3986317c8c3d22a8ece8d663ec17f17d266245193e829789c38c9129dc4fccc2",
+    "experiment/fitting_diagnostics.jsonl": "4cfdf13193599f74caf743102ff6772d126785891f57cd2e79bff10784a5c9f3",
+    "experiment/supplemental_fits.npz": "492eb78d478e993b672b5535fa38f14903b9db31e07e7bb4a502b5737ed6f3a1",
+    "statistics/task_confidence_results.json": "61de036c0a269148463d6447e057b3e4b1579e54fa124664621fc56658a6d099"
+  }
+}

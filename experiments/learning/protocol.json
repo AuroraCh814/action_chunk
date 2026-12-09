@@ -1,0 +1,76 @@
+{
+  "step": "17B.2",
+  "date": "2026-11-04",
+  "purpose": "Test preservation under full predictor fitting of the two fixed finite-parameter calibration outcomes established in17B.1",
+  "frozen_before_new_outcomes": true,
+  "plants": [
+    {
+      "name": "pure_delay",
+      "a": 0.6666666666666666,
+      "e": 0.0,
+      "c": 10.0
+    },
+    {
+      "name": "observed_persistence",
+      "a": 0.6666666666666666,
+      "e": 0.3333333333333333,
+      "c": 10.0
+    }
+  ],
+  "plant_model": {
+    "A": "[[e,c],[0,a]]",
+    "B": [
+      0,
+      1
+    ],
+    "C": [
+      1,
+      0
+    ],
+    "W": "I2",
+    "V": 1,
+    "exploration_input_variance": 1
+  },
+  "H": 10,
+  "N_transitions": [
+    256,
+    1024,
+    8192,
+    65536
+  ],
+  "independent_replicates_per_plant": 200,
+  "seeds": {
+    "base": 2026110402,
+    "bit_generator": "PCG64",
+    "seed_sequence": "[base,plant_index,replicate_index] with both indices zero-based",
+    "draw_order": "stationary x0 standard_normal(2); u standard_normal(65536); w standard_normal((65536,2)); v standard_normal(65537)"
+  },
+  "initial_state": "Cholesky of stationary exploration covariance solving Sigma=A Sigma A' + I + B B', times independent standard Gaussian",
+  "training": "One independent trajectory per plant and replicate; all four N use nested prefixes. Each controller comparison uses the same raw input/output data and identical fitting windows.",
+  "fitting_windows": "t=1,...,N-H inclusive, M=N-H; target[y_(t+1),...,y_(t+H)]; future-input regressors[u_t,...,u_(t+H-1)]",
+  "current_regressors": "[y_t, future inputs] (11 columns)",
+  "repair_regressors": "[y_t,y_(t-1),u_(t-1),future inputs] (13 columns)",
+  "fit": "Unrestricted direct ordinary least squares with no intercept (known zero-mean model), no causal mask, no ridge, no model projection, no fit/stability filtering; column RMS scaling allowed solely as invertible numerical preconditioning",
+  "planner": "F=-(I+Gu'Gu)^(-1)Gu'Gz, same H10 quadratic output/input objective, no terminal correction",
+  "controllers": [
+    "original h1 from first fitted row",
+    "prescribed h2 from first two fitted rows",
+    "half original first gain, h1",
+    "first row of separately fitted history predictor, h1"
+  ],
+  "evaluation": "Known true plant used only for stationary-cost/stability evaluation and static oracle benchmarks, never to choose fitted controller gains; exact covariance solves per physical time step",
+  "static_benchmark": "Existing analytic all-static lower bound c^2*gstar(a+e); previous population feasible static gain is a labeled upper witness only, not a claimed global optimum",
+  "stability": "Schur spectral radius <1 for appropriate static, two-step block, or augmented history realization; nonstable cost=+infinity, no discarded fits; flag radii within1e-10 of1 for numerical review",
+  "primary_events": {
+    "pure_delay": "All four stable and J_memory<J_half<J_chunk<J_original",
+    "observed_persistence": "Original, chunk and memory stable, J_memory<J_chunk<analytic_static_floor; half stability is reported separately"
+  },
+  "comparison_tolerance": "strict differences must exceed1e-9*max(1, relevant finite costs or floor)",
+  "primary_uncertainty": "Eight primary joint-event proportions (2plants x4budgets), denominator200; simultaneous95% Clopper-Pearson intervals with Bonferroni alpha=.05/8, two tails alpha/2; dependence across nested budgets allowed by union bound",
+  "secondary_outcomes": "Stable chunk beats stable original; stable half beats stable chunk; stable chunk below analytic floor; stable history repair beats stable chunk. Report counts/200 descriptively, no extra probability-coverage claim.",
+  "cost_reporting": "All raw costs and instability retained. Stable-only medians/quartiles and both-stable paired-gap summaries explicitly labeled conditional descriptive statistics; no finite unconditional mean when unstable outcomes occur.",
+  "preservation": "All raw y/u trajectories, initial states, seeds, hashes, full fitted predictors/planner gains, Gram/cross moments, costs/radii, protocol, code and independent audit; no reuse of old14E trials",
+  "validation": "Independent physical-time covariance realization for all6400controller outcomes; all3200planner maps and sampled direct-OLS refits with independent solver; raw simulation/index checks; population endpoint reproduction",
+  "scope_and_stop": "Exactly two endpoints,200replicates,fourbudgets. No new plants, parameter sweeps, periodic optimization, stability projection, data-only selector, or structural test. Report unfavorable results without changing protocol. Step17B.3 remains separate.",
+  "numerical_ambiguity": "Radii within1e-10 of1 are flagged as unresolved and fail required stability in strict primary events; cost gaps within comparison tolerance likewise fail strict inequality. Retain raw values and all200 denominators. No post-outcome tolerance change."
+}

@@ -1,0 +1,222 @@
+{
+  "plant": "delay_beneficial",
+  "models": {
+    "oracle": {
+      "controllers": {
+        "reset_h1": {
+          "J": 16.339508316236767,
+          "rho": 0.6750000000000003,
+          "rho_per_step": 0.6750000000000003,
+          "stable": true,
+          "phase_costs": [
+            16.339508316236767
+          ],
+          "lyapunov_residual": 1.1704867504652637e-16,
+          "covariance_min_eigenvalue": -4.607695764641751e-19,
+          "covariance_min_relative_eigenvalue": -2.4966845093534702e-20,
+          "status": "stable"
+        },
+        "reset_h2": {
+          "J": 16.065856279179567,
+          "rho": 0.16009030654602435,
+          "rho_per_step": 0.40011286725875783,
+          "stable": true,
+          "phase_costs": [
+            14.996923856241906,
+            17.134788702117227
+          ],
+          "lyapunov_residual": 1.587088277481607e-16,
+          "covariance_min_eigenvalue": 8.5912557032938445e-19,
+          "covariance_min_relative_eigenvalue": 5.030554301032192e-20,
+          "status": "stable"
+        },
+        "carry_h1": {
+          "J": 14.827814569536425,
+          "rho": 0.0750000192728987,
+          "rho_per_step": 0.0750000192728987,
+          "stable": true,
+          "phase_costs": [
+            14.827814569536425
+          ],
+          "lyapunov_residual": 1.4807706460570648e-16,
+          "covariance_min_eigenvalue": -7.148910161588652e-17,
+          "covariance_min_relative_eigenvalue": -4.356430561290664e-18,
+          "status": "stable"
+        },
+        "carry_h2": {
+          "J": 16.049855132450332,
+          "rho": 0.005625019873323302,
+          "rho_per_step": 0.07500013248870499,
+          "stable": true,
+          "phase_costs": [
+            14.97819619256747,
+            17.1215140723332
+          ],
+          "lyapunov_residual": 2.4709661460343704e-16,
+          "covariance_min_eigenvalue": -1.031956473662556e-18,
+          "covariance_min_relative_eigenvalue": -6.068475722581799e-20,
+          "status": "stable"
+        }
+      },
+      "Jstar": 14.827814569536415,
+      "corrected_controllers": {
+        "reset_h1": {
+          "J": 16.339508316236767,
+          "rho": 0.6750000000000002,
+          "rho_per_step": 0.6750000000000002,
+          "stable": true,
+          "phase_costs": [
+            16.339508316236767
+          ],
+          "lyapunov_residual": 1.1042194709981938e-16,
+          "covariance_min_eigenvalue": -3.00139222497861e-17,
+          "covariance_min_relative_eigenvalue": -1.6263073469610173e-18,
+          "status": "stable"
+        },
+        "reset_h2": {
+          "J": 16.065856279179574,
+          "rho": 0.1600903065460244,
+          "rho_per_step": 0.4001128672587579,
+          "stable": true,
+          "phase_costs": [
+            14.996923856241912,
+            17.134788702117238
+          ],
+          "lyapunov_residual": 1.5601036602964828e-16,
+          "covariance_min_eigenvalue": -6.737395567938909e-19,
+          "covariance_min_relative_eigenvalue": -3.945038469644892e-20,
+          "status": "stable"
+        },
+        "carry_h1": {
+          "J": 14.82781456953643,
+          "rho": 0.07500002442046529,
+          "rho_per_step": 0.07500002442046529,
+          "stable": true,
+          "phase_costs": [
+            14.82781456953643
+          ],
+          "lyapunov_residual": 1.1271852091736164e-16,
+          "covariance_min_eigenvalue": 6.388692130968617e-17,
+          "covariance_min_relative_eigenvalue": 3.8931659535422054e-18,
+          "status": "stable"
+        },
+        "carry_h2": {
+          "J": 16.049855132450336,
+          "rho": 0.005625000000119077,
+          "rho_per_step": 0.07500000000079385,
+          "stable": true,
+          "phase_costs": [
+            14.978196192567472,
+            17.121514072333202
+          ],
+          "lyapunov_residual": 2.9877571842890667e-16,
+          "covariance_min_eigenvalue": -2.1377652880134983e-18,
+          "covariance_min_relative_eigenvalue": -1.2571244119284527e-19,
+          "status": "stable"
+        }
+      }
+    },
+    "q20_population": {
+      "controllers": {
+        "reset_h1": {
+          "J": 16.339508316236756,
+          "rho": 0.6749999999999992,
+          "rho_per_step": 0.6749999999999992,
+          "stable": true,
+          "phase_costs": [
+            16.339508316236756
+          ],
+          "lyapunov_residual": 1.121192956948622e-16,
+          "covariance_min_eigenvalue": 1.754365527463714e-17,
+          "covariance_min_relative_eigenvalue": 1.033856541401953e-18,
+          "status": "stable"
+        },
+        "reset_h2": {
+          "J": 16.065856279179574,
+          "rho": 0.16009030654602557,
+          "rho_per_step": 0.40011286725875933,
+          "stable": true,
+          "phase_costs": [
+            14.996923856241914,
+            17.134788702117234
+          ],
+          "lyapunov_residual": 1.3500275350626522e-16,
+          "covariance_min_eigenvalue": -1.2169712032051516e-16,
+          "covariance_min_relative_eigenvalue": -7.79431850068747e-18,
+          "status": "stable"
+        },
+        "carry_h1": {
+          "J": 14.827814569536425,
+          "rho": 0.07500000000003443,
+          "rho_per_step": 0.07500000000003443,
+          "stable": true,
+          "phase_costs": [
+            14.827814569536425
+          ],
+          "lyapunov_residual": 1.2654947080969352e-16,
+          "covariance_min_eigenvalue": -2.84280895682701e-16,
+          "covariance_min_relative_eigenvalue": -1.849097931720851e-17,
+          "status": "stable"
+        },
+        "carry_h2": {
+          "J": 16.04985513245034,
+          "rho": 0.005625033295952589,
+          "rho_per_step": 0.07500022197268878,
+          "stable": true,
+          "phase_costs": [
+            14.978196192567477,
+            17.121514072333202
+          ],
+          "lyapunov_residual": 9.624479874098291e-17,
+          "covariance_min_eigenvalue": -2.184990279126678e-18,
+          "covariance_min_relative_eigenvalue": -1.4041555121982692e-19,
+          "status": "stable"
+        }
+      },
+      "fit_diagnostics": {
+        "q": 20,
+        "known_order": 2,
+        "hankel_rows": 10,
+        "hankel_columns": 10,
+        "hankel_lags_used": 19,
+        "arx_lags_fitted": 20,
+        "hankel_singular_values": [
+          3.082731035351246,
+          2.8442008283066196,
+          1.5627128806671197e-15,
+          8.563267043035594e-16,
+          6.820428156948834e-16,
+          2.040706158941067e-16,
+          1.7851370609171865e-16,
+          1.2585097501874783e-16,
+          9.240052070932281e-17,
+          3.00485106290662e-17
+        ],
+        "hankel_rank_n_tail_norm": 1.9337374617597075e-15,
+        "hankel_rank_n_relative_tail": 4.610320857412636e-16,
+        "observability_shift_condition": 1.0410885930987002,
+        "observability_shift_relative_residual": 4.154947827346942e-16,
+        "markov_realization_relative_residual": 9.789996944061847e-16,
+        "rho_A": 0.75,
+        "rho_Abar": 0.07499999999999712,
+        "stability_projection": false,
+        "uses_true_plant": true,
+        "algorithm": "fixed_lag_arx_unweighted_hankel_svd_observability_shift",
+        "n_samples": null,
+        "gram_min_eigenvalue": 0.5012142737473336,
+        "gram_condition": 467.69066383391015,
+        "normal_equation_relative_residual": 5.05796995798711e-17,
+        "arx_residual_variance": 10.00000000000001,
+        "target_second_moment": 39.828571428571436,
+        "zero_mean_no_intercept": true,
+        "moment_normalization": "per_regression_row",
+        "source": "finite_q_population_projection",
+        "finite_arx_infinite_markov_absolute_error": 2.818036405490855e-15,
+        "finite_arx_infinite_markov_relative_error": 9.393454684969516e-16,
+        "oracle_Abar_rho": 0.07499999999999873,
+        "oracle_innovation_variance": 9.999999999999998,
+        "population_arx_excess_prediction_variance": 1.2434497875801753e-14
+      }
+    }
+  }
+}

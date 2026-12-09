@@ -1,0 +1,588 @@
+{
+  "stage": "Step 11 primary intervention comparison",
+  "frozen_before_results": true,
+  "H": 10,
+  "execution_lengths": [
+    1,
+    2
+  ],
+  "histories": {
+    "short": 1,
+    "repair": 4
+  },
+  "training_windows": [
+    64,
+    256,
+    1024,
+    8192
+  ],
+  "replications": 200,
+  "master_seed": 20261026011,
+  "data_design": "One stationary Gaussian exploration trajectory per plant and replicate; iid N(0,1) inputs; common t=3,...,N+2 windows; nested N.",
+  "fitting": "Unregularized full direct multistep OLS, both history and all future-input coefficients learned; same full fit for h=1 and h=2.",
+  "repair": "Prespecified p=4 observations and three actual intervening past inputs. No hidden-state labels or oracle model in fitting.",
+  "primary_gap": "Gamma_N = J(short,h=2) - J(repair,h=1). Negative favors execution adjustment.",
+  "secondary_gaps": [
+    "J(short,2)-J(short,1)",
+    "J(repair,2)-J(repair,1)"
+  ],
+  "evaluation": "Auditor-only exact stationary Lyapunov moments. Standard finite-H planner in learned experiment. Riccati-corrected population diagnostic separately labeled.",
+  "instability": "All unstable controllers retained, J=null. Finite-cost means only describe explicitly reported stable subset; no unconditional finite learned-cost expectation claimed.",
+  "uncertainty": "Independent replicates, same-trajectory paired contrasts. Pointwise exact Clopper-Pearson intervals for prespecified event frequencies; no simultaneous or deployed-data-only selector claim.",
+  "sign_tolerance": "1e-9 * max(1, abs(costs)); numerical ties retained. Independent validation escalates near-zero values.",
+  "numerical_checks": "Stationary covariance Lyapunov residual, PSD check, spectral radius, direct oracle-decomposition residual. No 16-leaf numerical enclosure cap applies to auditor costs.",
+  "acceptance_criteria": [
+    "Retain all 12 plants and all 200 fits per N regardless of outcome.",
+    "Exact same raw trajectory and eligible windows for both histories, same fit across h.",
+    "Reconstruct all saved fits from sufficient statistics; check timing and cost by independent evaluator.",
+    "Report stability before costs; full 2x2 table and paired Gamma distributions.",
+    "Test whether learned repair penalty below B2 explains dominance; count failures without retuning.",
+    "Keep finite-data evidence, population corrected benchmark, and selection guarantees distinct."
+  ],
+  "configs": [
+    {
+      "name": "delay_beneficial",
+      "group": "delayed_reference",
+      "A": [
+        [
+          0.0,
+          2.9144038841588173
+        ],
+        [
+          0.0,
+          0.75
+        ]
+      ],
+      "B": [
+        [
+          0.0
+        ],
+        [
+          1.0
+        ]
+      ],
+      "C": [
+        [
+          1.0,
+          0.0
+        ]
+      ],
+      "W": [
+        [
+          0.5,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "V": [
+        [
+          0.5
+        ]
+      ],
+      "persistence": 0.75,
+      "measurement_variance": 0.5
+    },
+    {
+      "name": "delay_harmful",
+      "group": "delayed_reference",
+      "A": [
+        [
+          0.0,
+          2.962262648719725
+        ],
+        [
+          0.0,
+          0.5
+        ]
+      ],
+      "B": [
+        [
+          0.0
+        ],
+        [
+          1.0
+        ]
+      ],
+      "C": [
+        [
+          1.0,
+          0.0
+        ]
+      ],
+      "W": [
+        [
+          0.5,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "V": [
+        [
+          0.5
+        ]
+      ],
+      "persistence": 0.5,
+      "measurement_variance": 0.5
+    },
+    {
+      "name": "delay_near_tie",
+      "group": "delayed_reference",
+      "A": [
+        [
+          0.0,
+          1.4109507181124952
+        ],
+        [
+          0.0,
+          0.75
+        ]
+      ],
+      "B": [
+        [
+          0.0
+        ],
+        [
+          1.0
+        ]
+      ],
+      "C": [
+        [
+          1.0,
+          0.0
+        ]
+      ],
+      "W": [
+        [
+          0.5,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "V": [
+        [
+          0.5
+        ]
+      ],
+      "persistence": 0.75,
+      "measurement_variance": 0.5
+    },
+    {
+      "name": "coupled_a0.3_v0.1",
+      "group": "reciprocal_coupled",
+      "A": [
+        [
+          0.45,
+          0.6
+        ],
+        [
+          0.05,
+          0.3
+        ]
+      ],
+      "B": [
+        [
+          0.25
+        ],
+        [
+          1.0
+        ]
+      ],
+      "C": [
+        [
+          1.0,
+          0.0
+        ]
+      ],
+      "W": [
+        [
+          0.5,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "V": [
+        [
+          0.1
+        ]
+      ],
+      "persistence": 0.3,
+      "measurement_variance": 0.1
+    },
+    {
+      "name": "coupled_a0.3_v1",
+      "group": "reciprocal_coupled",
+      "A": [
+        [
+          0.45,
+          0.6
+        ],
+        [
+          0.05,
+          0.3
+        ]
+      ],
+      "B": [
+        [
+          0.25
+        ],
+        [
+          1.0
+        ]
+      ],
+      "C": [
+        [
+          1.0,
+          0.0
+        ]
+      ],
+      "W": [
+        [
+          0.5,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "V": [
+        [
+          1.0
+        ]
+      ],
+      "persistence": 0.3,
+      "measurement_variance": 1.0
+    },
+    {
+      "name": "coupled_a0.3_v10",
+      "group": "reciprocal_coupled",
+      "A": [
+        [
+          0.45,
+          0.6
+        ],
+        [
+          0.05,
+          0.3
+        ]
+      ],
+      "B": [
+        [
+          0.25
+        ],
+        [
+          1.0
+        ]
+      ],
+      "C": [
+        [
+          1.0,
+          0.0
+        ]
+      ],
+      "W": [
+        [
+          0.5,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "V": [
+        [
+          10.0
+        ]
+      ],
+      "persistence": 0.3,
+      "measurement_variance": 10.0
+    },
+    {
+      "name": "coupled_a0.65_v0.1",
+      "group": "reciprocal_coupled",
+      "A": [
+        [
+          0.45,
+          0.6
+        ],
+        [
+          0.05,
+          0.65
+        ]
+      ],
+      "B": [
+        [
+          0.25
+        ],
+        [
+          1.0
+        ]
+      ],
+      "C": [
+        [
+          1.0,
+          0.0
+        ]
+      ],
+      "W": [
+        [
+          0.5,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "V": [
+        [
+          0.1
+        ]
+      ],
+      "persistence": 0.65,
+      "measurement_variance": 0.1
+    },
+    {
+      "name": "coupled_a0.65_v1",
+      "group": "reciprocal_coupled",
+      "A": [
+        [
+          0.45,
+          0.6
+        ],
+        [
+          0.05,
+          0.65
+        ]
+      ],
+      "B": [
+        [
+          0.25
+        ],
+        [
+          1.0
+        ]
+      ],
+      "C": [
+        [
+          1.0,
+          0.0
+        ]
+      ],
+      "W": [
+        [
+          0.5,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "V": [
+        [
+          1.0
+        ]
+      ],
+      "persistence": 0.65,
+      "measurement_variance": 1.0
+    },
+    {
+      "name": "coupled_a0.65_v10",
+      "group": "reciprocal_coupled",
+      "A": [
+        [
+          0.45,
+          0.6
+        ],
+        [
+          0.05,
+          0.65
+        ]
+      ],
+      "B": [
+        [
+          0.25
+        ],
+        [
+          1.0
+        ]
+      ],
+      "C": [
+        [
+          1.0,
+          0.0
+        ]
+      ],
+      "W": [
+        [
+          0.5,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "V": [
+        [
+          10.0
+        ]
+      ],
+      "persistence": 0.65,
+      "measurement_variance": 10.0
+    },
+    {
+      "name": "coupled_a0.85_v0.1",
+      "group": "reciprocal_coupled",
+      "A": [
+        [
+          0.45,
+          0.6
+        ],
+        [
+          0.05,
+          0.85
+        ]
+      ],
+      "B": [
+        [
+          0.25
+        ],
+        [
+          1.0
+        ]
+      ],
+      "C": [
+        [
+          1.0,
+          0.0
+        ]
+      ],
+      "W": [
+        [
+          0.5,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "V": [
+        [
+          0.1
+        ]
+      ],
+      "persistence": 0.85,
+      "measurement_variance": 0.1
+    },
+    {
+      "name": "coupled_a0.85_v1",
+      "group": "reciprocal_coupled",
+      "A": [
+        [
+          0.45,
+          0.6
+        ],
+        [
+          0.05,
+          0.85
+        ]
+      ],
+      "B": [
+        [
+          0.25
+        ],
+        [
+          1.0
+        ]
+      ],
+      "C": [
+        [
+          1.0,
+          0.0
+        ]
+      ],
+      "W": [
+        [
+          0.5,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "V": [
+        [
+          1.0
+        ]
+      ],
+      "persistence": 0.85,
+      "measurement_variance": 1.0
+    },
+    {
+      "name": "coupled_a0.85_v10",
+      "group": "reciprocal_coupled",
+      "A": [
+        [
+          0.45,
+          0.6
+        ],
+        [
+          0.05,
+          0.85
+        ]
+      ],
+      "B": [
+        [
+          0.25
+        ],
+        [
+          1.0
+        ]
+      ],
+      "C": [
+        [
+          1.0,
+          0.0
+        ]
+      ],
+      "W": [
+        [
+          0.5,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "V": [
+        [
+          10.0
+        ]
+      ],
+      "persistence": 0.85,
+      "measurement_variance": 10.0
+    }
+  ],
+  "source_sha256": {
+    "step11_core.py": "4ca7376212695dc38b1c3bef49bdf5d773e5374d0b700a1ebc84f491d16cea05",
+    "run_step11.py": "21140fc86dff20c32323746a3bcf4b7215f06a59c5ecf77bc984cdf607423439"
+  }
+}

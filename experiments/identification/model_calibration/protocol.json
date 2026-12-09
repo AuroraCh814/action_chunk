@@ -1,0 +1,40 @@
+{
+  "step": "14B",
+  "goal": "Can calibration from the same saved learned model remove the existing chunk benefit without true plant access?",
+  "case": "delay_beneficial",
+  "case_index": 0,
+  "H": 10,
+  "budgets": [
+    64,
+    256,
+    1024,
+    8192,
+    65536
+  ],
+  "repetitions": 200,
+  "data": "Reuse only saved Step13 fitted innovations models; no new training or trajectories.",
+  "rule": "For each fitted A,B,C,K choose k minimizing the fitted stationary output+input cost over internally Schur static feedback. Express applied action as alpha times original reset MPC first action, alpha=k/k0. True plant and comparator outcomes are excluded from selection.",
+  "fitted_cost": "M=A+B*k*C; D=K+B*k; P=M*P*M.T+D*D.T; Jhat=(1+k*k)*(C*P*C.T+1). Positive scalar innovation variance cancels from argmin.",
+  "stability": "Use complete order2 Jury inequalities, depending only on fitted matrices. Record empty sets, unavailable optimum, numeric failure, or k0=0 separately, with no oracle fallback.",
+  "optimization": "Rational stationary cost derivative candidates on all stable intervals; compare all real stationary candidates. Independently validate selected minima. No outcome-dependent gain bound.",
+  "primary_comparisons": [
+    "unchanged_reset_h1",
+    "unchanged_reset_h2",
+    "unchanged_carry_h1"
+  ],
+  "evaluation": "Only after fixing k, use true plant for independent exact stationary covariance evaluation; preserve unstable results.",
+  "summary": "paired wins and stable costs per budget; joint event calibration stable and below both original reset h1/h2; failures remain in 200 denominator; carry comparison separate.",
+  "inference": "descriptive reuse of existing benchmark; no new finite-sample guarantee or fresh confirmatory dataset",
+  "population_validation": "Known oracle and q=20 population models are used for validation.",
+  "setting_boundary": "Structured innovations identification and a scalar correction to the first applied action.",
+  "algorithm_failure_rule": "Do not silently drop or repair a fit; numerical issues may be resolved by model-only higher precision using the same objective.",
+  "implementation_tolerances": {
+    "stationary_leading_coefficient_trim": 1e-12,
+    "root_imag_relative_tol": 1e-07,
+    "root_residual_tol": 1e-07,
+    "boundary_zero_tol": 1e-10,
+    "covariance_residual_tol": 1e-08,
+    "cost_crosscheck_relative_tol": 1e-07
+  },
+  "selector_code_sha256": "114c7fab47058dc77082476f970884897d94cf20a922f0786cc34857e70a66c8"
+}

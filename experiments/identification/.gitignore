@@ -1,0 +1,17 @@
+matched_memory/experiment/*.json
+matched_memory/experiment/*.jsonl
+matched_memory/experiment/*.txt
+matched_memory/experiment/replicates/
+matched_memory/identification/selfcheck_results.json
+matched_memory/theory/selfcheck_results.json
+matched_memory/validation/*.json
+matched_memory/analysis/*.json
+matched_memory/analysis/*.csv
+matched_memory/analysis/*.pdf
+matched_memory/analysis/*.png
+matched_memory/analysis/summary.md
+static_certificate/analysis/*.json
+static_certificate/validation/*.json
+static_certificate/figures/
+model_calibration/results/
+model_calibration/validation/*.json

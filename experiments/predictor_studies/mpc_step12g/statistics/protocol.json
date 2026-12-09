@@ -1,0 +1,16 @@
+{
+  "stage": "Step 12G history and data tradeoff",
+  "prespecified_plants": ["coupled_a0.85_v1", "coupled_a0.85_v10"],
+  "histories": [1,2,3,4,5,6,7,8],
+  "prediction_horizon": 10,
+  "repair_execution": 1,
+  "raw_budget_labels": [8192,380000,1620000],
+  "raw_budget_convention": "The stationary raw prefix has T=B+H+3 observations/inputs as in the preserved experiment. Natural eligible origins t=p-1,...,B+2 yield N_p=B+4-p windows. Prior matched p4/p5 supplemental experiments deliberately restricted both to B-1 windows and are not silently reinterpreted.",
+  "confidence": "For each fixed plant and raw budget separately, allocate delta_p=0.05/8 to all eight prespecified histories. Each history retains its complete Step 12F simultaneous event. Union gives at least 95 percent joint coverage over histories without independence. No joint claim across plants or budgets.",
+  "population_failures": "All eight histories retained. Nonpositive population repair margin or unavailable nominal stability is recorded; no fake U or gamma and no substitution of exact D0 in the primary margin. Training-law anatomy remains available independently.",
+  "learning": "Same stationary Gaussian exploration law, full direct multistep OLS predictor, all predictor blocks, temporal dependence, random Gram inversion, nonlinear planner remainder, response tail and finite cost remainder. No new training data or trajectories.",
+  "primary_analysis": "Three fixed raw-budget tables plus p-dependent population margin, conditioning, scalar sensitivity/variance and response constants. This is a population-dependent theorem evaluation, not empirical confidence or necessary sample size.",
+  "optional_search": "After primary fixed tables, deterministic candidate search may locate a sufficient count and directly evaluate neighbors. No globally minimal count, sample-size necessity, or certificate failure as chunking superiority.",
+  "checkpoint": "Strong p4 and noisy p5 reproduce Step12F fixed-case delta=.05 checked counts before new joint-history delta=.00625 results.",
+  "created_before_results": true
+}

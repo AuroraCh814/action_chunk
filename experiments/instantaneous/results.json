@@ -1,0 +1,194 @@
+{
+  "step": "18A.3",
+  "type": "Reanalysis of identical Step18A.2 evaluation scenarios",
+  "cases": [
+    {
+      "case": 0,
+      "e": 0.0,
+      "stage_win_fraction": {
+        "all_steps": {
+          "mean": 0.5253845703125,
+          "approximate_95_interval": [
+            0.5250699850496501,
+            0.5256991555753499
+          ],
+          "tie_fraction": 0.0005
+        },
+        "steps_1000_to_1999": {
+          "mean": 0.525511875,
+          "approximate_95_interval": [
+            0.525127348667272,
+            0.525896401332728
+          ],
+          "tie_fraction": 0.0
+        }
+      },
+      "block_win_fraction": {
+        "all_steps": {
+          "mean": 0.5539636718750001,
+          "approximate_95_interval": [
+            0.5535574927165076,
+            0.5543698510334926
+          ]
+        },
+        "steps_1000_to_1999": {
+          "mean": 0.55368296875,
+          "approximate_95_interval": [
+            0.5531787042345729,
+            0.5541872332654271
+          ]
+        }
+      },
+      "late_phase_costs": {
+        "original": [
+          {
+            "phase": 0,
+            "mean": 161.88280007244234,
+            "approximate_95_interval": [
+              161.6829356742195,
+              162.08266447066518
+            ],
+            "exact_mean": 161.91909601226843
+          },
+          {
+            "phase": 1,
+            "mean": 161.85819735612168,
+            "approximate_95_interval": [
+              161.6468628306879,
+              162.06953188155546
+            ],
+            "exact_mean": 161.91909601226843
+          }
+        ],
+        "chunk": [
+          {
+            "phase": 0,
+            "mean": 148.4569576582425,
+            "approximate_95_interval": [
+              148.30684842293914,
+              148.60706689354583
+            ],
+            "exact_mean": 148.4592832532598
+          },
+          {
+            "phase": 1,
+            "mean": 156.65009011381613,
+            "approximate_95_interval": [
+              156.47882963361195,
+              156.82135059402032
+            ],
+            "exact_mean": 156.6943761174966
+          }
+        ]
+      },
+      "validation": {
+        "reconstructed_running_average_max_error": 7.389644451905042e-13,
+        "exact_covariance_max_error": 7.105427357601002e-15,
+        "final_trial_cost_max_error": 0.0,
+        "status": "PASS"
+      },
+      "negative_expected_gap_times": [
+        4,
+        5
+      ],
+      "negative_expected_gap_values": [
+        -5.853632443684342,
+        -0.6638472781152795
+      ]
+    },
+    {
+      "case": 1,
+      "e": 0.3333333333333333,
+      "stage_win_fraction": {
+        "all_steps": {
+          "mean": 0.6511675,
+          "approximate_95_interval": [
+            0.6504810112468348,
+            0.6518539887531652
+          ],
+          "tie_fraction": 0.0005
+        },
+        "steps_1000_to_1999": {
+          "mean": 0.6520453125,
+          "approximate_95_interval": [
+            0.6512927742939829,
+            0.652797850706017
+          ],
+          "tie_fraction": 0.0
+        }
+      },
+      "block_win_fraction": {
+        "all_steps": {
+          "mean": 0.729171015625,
+          "approximate_95_interval": [
+            0.7282824358124004,
+            0.7300595954375996
+          ]
+        },
+        "steps_1000_to_1999": {
+          "mean": 0.73003671875,
+          "approximate_95_interval": [
+            0.7290711356332444,
+            0.7310023018667555
+          ]
+        }
+      },
+      "late_phase_costs": {
+        "original": [
+          {
+            "phase": 0,
+            "mean": 509.85738522137666,
+            "approximate_95_interval": [
+              507.1120832043691,
+              512.6026872383842
+            ],
+            "exact_mean": 509.74172720689756
+          },
+          {
+            "phase": 1,
+            "mean": 509.81393835479275,
+            "approximate_95_interval": [
+              507.0528597487908,
+              512.5750169607946
+            ],
+            "exact_mean": 509.74172720689756
+          }
+        ],
+        "chunk": [
+          {
+            "phase": 0,
+            "mean": 207.3102922959601,
+            "approximate_95_interval": [
+              207.06990338408679,
+              207.5506812078334
+            ],
+            "exact_mean": 207.3203661861511
+          },
+          {
+            "phase": 1,
+            "mean": 242.12463418941033,
+            "approximate_95_interval": [
+              241.84424655419352,
+              242.40502182462714
+            ],
+            "exact_mean": 242.10066683635836
+          }
+        ]
+      },
+      "validation": {
+        "reconstructed_running_average_max_error": 2.0463630789890885e-12,
+        "exact_covariance_max_error": 1.7053025658242404e-13,
+        "final_trial_cost_max_error": 0.0,
+        "status": "PASS"
+      },
+      "negative_expected_gap_times": [
+        2,
+        4
+      ],
+      "negative_expected_gap_values": [
+        -0.0061204482819074,
+        -13.257683219727989
+      ]
+    }
+  ]
+}

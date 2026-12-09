@@ -1,0 +1,9 @@
+{
+  "protocol_sha256": "1b6599ad4e196ae573963d61b6600f7887aaff52413704390e91f974263f9d1f",
+  "base_step11_sha256": "4ca7376212695dc38b1c3bef49bdf5d773e5374d0b700a1ebc84f491d16cea05",
+  "code_sha256": {
+    "experiment/run_step13.py": "db6c05dd1519140908d60beb4e9b8885359f4c6f7a0c289372027f40e2e94339",
+    "theory/controller.py": "324e8e4a1d3484265c70e7c75f5561afd219f627e45387047b8a6f96855cb956",
+    "identification/innovations_id.py": "c005e02bedeab1ad2511dc87387e8da9e04cee9037e07323a6674a2a0e0116ca"
+  }
+}

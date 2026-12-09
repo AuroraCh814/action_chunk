@@ -1,0 +1,20 @@
+{
+  "step": "17B.1",
+  "date": "2026-11-04",
+  "purpose": "Finite-parameter visibility of calibration-removable and static-class-resistant chunk advantages; a deterministic population study, not new finite-data training",
+  "frozen_before_outcomes": true,
+  "plant": {"A": "[[e,c],[0,a]]", "B": "[0,1]", "C": "[1,0]", "W": "I2", "V": 1, "exploration_input_variance": 1},
+  "primary_grid": {"a": "2/3", "e": "i/180 for i=0,...,60", "c": [3, 10, 30]},
+  "reference_case": {"a": 0.5, "e": 0.5, "c": 10},
+  "prediction_horizon": 10,
+  "predictor": "Population unrestricted direct OLS of future outputs on current y and future planned inputs; no causal masking change to finite learner, no terminal correction",
+  "controllers": ["original first-action static gain", "prescribed h=2 chunk", "fixed half first-action gain", "population learned-history repair from [y_t,y_(t-1),u_(t-1)]"],
+  "static_benchmark": "Analytic all-stable-static floor c^2*g_star(a+e); feasible numerically searched static gain supplies upper bound only. No local/global-optimization equivalence claim.",
+  "cost": "stationary E[y_t^2+u_t^2], averaged per physical time step for chunk",
+  "primary_gaps": ["Delta=J_original-J_chunk", "L=c^2*g_star(a+e)-J_chunk <= Gamma", "U=J_feasible_static-J_chunk >= Gamma"],
+  "classification": "First stability. When Delta>tolerance and half cost<chunk-tolerance: fixed attenuation removes preference. When L>tolerance: analytic class bound supports resistance. When U<negative tolerance: a feasible static gain beats chunk. Otherwise sign unresolved. No monotonic crossing assumed.",
+  "numerical_tolerance": "1e-9 * max(1, all finite costs at this plant)",
+  "validation": ["Reproduce Step14E population anchor costs", "independent augmented covariance realization of all four controllers", "independent joint stationary covariance regression check", "Lyapunov residuals and spectral radii", "static witness feasibility and floor consistency"],
+  "reporting": "All 183 primary cells and one reference retained. Curves and sign brackets are numerical evaluations of analytic formulas, not formal interval-arithmetic certification. No finite-sample probability statements.",
+  "stopping_rule": "Do not alter or extend parameter grid in response to outcomes. Do not run periodic gain optimization or structural perturbations in this first experiment. Matched learning and structural tests remain subsequent components of17B."
+}

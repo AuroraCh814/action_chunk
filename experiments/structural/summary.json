@@ -1,0 +1,785 @@
+{
+  "step": "17B.3",
+  "protocol_sha256": "280c59d9c89a372e1c86861bdccc8fdd7381ba60d3bc36274baf6d039734b88e",
+  "n_population_cells": 10,
+  "n_population_controller_outcomes": 40,
+  "n_fit_cases": 1600,
+  "n_predictors": 3200,
+  "n_controller_outcomes": 6400,
+  "n_independent_trajectories": 800,
+  "cells": [
+    {
+      "plant": "zero_persistence_beta_minus1",
+      "plant_index": 0,
+      "e": 0,
+      "beta": -1,
+      "N": 8192,
+      "n": 200,
+      "J_static_lower": 155.66785451436263,
+      "J_static_upper": 155.6678545143627,
+      "primary_successes": 54,
+      "primary_probability": 0.27,
+      "simultaneous_95_interval": [
+        0.18878227856861746,
+        0.3637658061193009
+      ],
+      "stable_counts": {
+        "original": 200,
+        "chunk": 200,
+        "half": 200,
+        "memory": 200
+      },
+      "unresolved_counts": {
+        "original": 0,
+        "chunk": 0,
+        "half": 0,
+        "memory": 0
+      },
+      "secondary_counts_descriptive": {
+        "chunk_beats_original": 54,
+        "half_beats_chunk": 200,
+        "memory_beats_chunk": 200,
+        "chunk_below_static_lower": 0,
+        "chunk_above_static_upper": 200,
+        "Gamma_unresolved": 0,
+        "advantage_resistant": 0,
+        "advantage_removable": 54
+      },
+      "stable_only_cost_quantiles_descriptive": {
+        "original": {
+          "n": 200,
+          "q25": 159.01798552595875,
+          "median": 159.90744563304418,
+          "q75": 160.95991838590996
+        },
+        "chunk": {
+          "n": 200,
+          "q25": 160.855518652459,
+          "median": 160.9240933348753,
+          "q75": 161.01856052291689
+        },
+        "half": {
+          "n": 200,
+          "q25": 157.0241982711148,
+          "median": 157.32225273726363,
+          "q75": 157.63556082440027
+        },
+        "memory": {
+          "n": 200,
+          "q25": 152.60542862642467,
+          "median": 152.6205442561121,
+          "q75": 152.64837658299183
+        }
+      },
+      "both_stable_gap_quantiles_descriptive": {
+        "original_minus_chunk": {
+          "n": 200,
+          "q25": -1.9563761144621736,
+          "median": -1.0133765314646297,
+          "q75": 0.09229188227744345
+        },
+        "chunk_minus_half": {
+          "n": 200,
+          "q25": 3.338147558459603,
+          "median": 3.6120206170592724,
+          "q75": 3.8702686290484465
+        },
+        "chunk_minus_memory": {
+          "n": 200,
+          "q25": 8.23728582394942,
+          "median": 8.30141195495574,
+          "q75": 8.3816086374448
+        },
+        "static_lower_minus_chunk": {
+          "n": 200,
+          "q25": -5.350706008554262,
+          "median": -5.256238820512664,
+          "q75": -5.1876641380963875
+        },
+        "static_upper_minus_chunk": {
+          "n": 200,
+          "q25": -5.350706008554205,
+          "median": -5.256238820512607,
+          "q75": -5.187664138096331
+        }
+      }
+    },
+    {
+      "plant": "zero_persistence_beta_minus1",
+      "plant_index": 0,
+      "e": 0,
+      "beta": -1,
+      "N": 65536,
+      "n": 200,
+      "J_static_lower": 155.66785451436263,
+      "J_static_upper": 155.6678545143627,
+      "primary_successes": 50,
+      "primary_probability": 0.25,
+      "simultaneous_95_interval": [
+        0.17140265924073164,
+        0.3422482222990223
+      ],
+      "stable_counts": {
+        "original": 200,
+        "chunk": 200,
+        "half": 200,
+        "memory": 200
+      },
+      "unresolved_counts": {
+        "original": 0,
+        "chunk": 0,
+        "half": 0,
+        "memory": 0
+      },
+      "secondary_counts_descriptive": {
+        "chunk_beats_original": 50,
+        "half_beats_chunk": 200,
+        "memory_beats_chunk": 200,
+        "chunk_below_static_lower": 0,
+        "chunk_above_static_upper": 200,
+        "Gamma_unresolved": 0,
+        "advantage_resistant": 0,
+        "advantage_removable": 50
+      },
+      "stable_only_cost_quantiles_descriptive": {
+        "original": {
+          "n": 200,
+          "q25": 160.16671408493707,
+          "median": 160.47651471467958,
+          "q75": 160.82329156255292
+        },
+        "chunk": {
+          "n": 200,
+          "q25": 160.83069567962244,
+          "median": 160.84488559465504,
+          "q75": 160.86341015928178
+        },
+        "half": {
+          "n": 200,
+          "q25": 157.05930794783262,
+          "median": 157.15292602905112,
+          "q75": 157.24250597174378
+        },
+        "memory": {
+          "n": 200,
+          "q25": 152.59544357166277,
+          "median": 152.59742859085117,
+          "q75": 152.6003813176364
+        }
+      },
+      "both_stable_gap_quantiles_descriptive": {
+        "original_minus_chunk": {
+          "n": 200,
+          "q25": -0.6967852787045956,
+          "median": -0.36528503064921836,
+          "q75": -0.0024244853041821557
+        },
+        "chunk_minus_half": {
+          "n": 200,
+          "q25": 3.621931917700941,
+          "median": 3.696588671988195,
+          "q75": 3.772423272970819
+        },
+        "chunk_minus_memory": {
+          "n": 200,
+          "q25": 8.231640134562,
+          "median": 8.246478679387153,
+          "q75": 8.263258697963998
+        },
+        "static_lower_minus_chunk": {
+          "n": 200,
+          "q25": -5.195555644919139,
+          "median": -5.177031080292409,
+          "q75": -5.162841165259813
+        },
+        "static_upper_minus_chunk": {
+          "n": 200,
+          "q25": -5.195555644919082,
+          "median": -5.177031080292352,
+          "q75": -5.162841165259756
+        }
+      }
+    },
+    {
+      "plant": "zero_persistence_beta_plus1",
+      "plant_index": 1,
+      "e": 0,
+      "beta": 1,
+      "N": 8192,
+      "n": 200,
+      "J_static_lower": 146.56108530328953,
+      "J_static_upper": 146.5610853032896,
+      "primary_successes": 200,
+      "primary_probability": 1.0,
+      "simultaneous_95_interval": [
+        0.9715703441844928,
+        1.0
+      ],
+      "stable_counts": {
+        "original": 200,
+        "chunk": 200,
+        "half": 200,
+        "memory": 200
+      },
+      "unresolved_counts": {
+        "original": 0,
+        "chunk": 0,
+        "half": 0,
+        "memory": 0
+      },
+      "secondary_counts_descriptive": {
+        "chunk_beats_original": 200,
+        "half_beats_chunk": 200,
+        "memory_beats_chunk": 200,
+        "chunk_below_static_lower": 0,
+        "chunk_above_static_upper": 200,
+        "Gamma_unresolved": 0,
+        "advantage_resistant": 0,
+        "advantage_removable": 200
+      },
+      "stable_only_cost_quantiles_descriptive": {
+        "original": {
+          "n": 200,
+          "q25": 159.09469376757986,
+          "median": 161.0547652512322,
+          "q75": 162.72710118142416
+        },
+        "chunk": {
+          "n": 200,
+          "q25": 152.49523942896718,
+          "median": 152.56810421792557,
+          "q75": 152.66624816279864
+        },
+        "half": {
+          "n": 200,
+          "q25": 146.8953765509934,
+          "median": 147.0190617538148,
+          "q75": 147.20432817971306
+        },
+        "memory": {
+          "n": 200,
+          "q25": 141.00423506714887,
+          "median": 141.01708117804588,
+          "q75": 141.04333663385472
+        }
+      },
+      "both_stable_gap_quantiles_descriptive": {
+        "original_minus_chunk": {
+          "n": 200,
+          "q25": 6.615622189228489,
+          "median": 8.432068121807902,
+          "q75": 10.031292054801582
+        },
+        "chunk_minus_half": {
+          "n": 200,
+          "q25": 5.29383596952875,
+          "median": 5.552929894929747,
+          "q75": 5.769423330571456
+        },
+        "chunk_minus_memory": {
+          "n": 200,
+          "q25": 11.477589516110257,
+          "median": 11.543267360541918,
+          "q75": 11.647522808906217
+        },
+        "static_lower_minus_chunk": {
+          "n": 200,
+          "q25": -6.105162859509093,
+          "median": -6.007018914636021,
+          "q75": -5.934154125677637
+        },
+        "static_upper_minus_chunk": {
+          "n": 200,
+          "q25": -6.105162859509036,
+          "median": -6.007018914635964,
+          "q75": -5.93415412567758
+        }
+      }
+    },
+    {
+      "plant": "zero_persistence_beta_plus1",
+      "plant_index": 1,
+      "e": 0,
+      "beta": 1,
+      "N": 65536,
+      "n": 200,
+      "J_static_lower": 146.56108530328953,
+      "J_static_upper": 146.5610853032896,
+      "primary_successes": 200,
+      "primary_probability": 1.0,
+      "simultaneous_95_interval": [
+        0.9715703441844928,
+        1.0
+      ],
+      "stable_counts": {
+        "original": 200,
+        "chunk": 200,
+        "half": 200,
+        "memory": 200
+      },
+      "unresolved_counts": {
+        "original": 0,
+        "chunk": 0,
+        "half": 0,
+        "memory": 0
+      },
+      "secondary_counts_descriptive": {
+        "chunk_beats_original": 200,
+        "half_beats_chunk": 200,
+        "memory_beats_chunk": 200,
+        "chunk_below_static_lower": 0,
+        "chunk_above_static_upper": 200,
+        "Gamma_unresolved": 0,
+        "advantage_resistant": 0,
+        "advantage_removable": 200
+      },
+      "stable_only_cost_quantiles_descriptive": {
+        "original": {
+          "n": 200,
+          "q25": 161.3116562017747,
+          "median": 161.8410595975246,
+          "q75": 162.41906029422364
+        },
+        "chunk": {
+          "n": 200,
+          "q25": 152.54496127229078,
+          "median": 152.570489280851,
+          "q75": 152.5973721082322
+        },
+        "half": {
+          "n": 200,
+          "q25": 146.91608719927146,
+          "median": 146.9573921811099,
+          "q75": 146.99818878121874
+        },
+        "memory": {
+          "n": 200,
+          "q25": 140.99161957435666,
+          "median": 140.99432478514314,
+          "q75": 140.99809016024
+        }
+      },
+      "both_stable_gap_quantiles_descriptive": {
+        "original_minus_chunk": {
+          "n": 200,
+          "q25": 8.773841658093907,
+          "median": 9.284103987363935,
+          "q75": 9.812644815365687
+        },
+        "chunk_minus_half": {
+          "n": 200,
+          "q25": 5.55093097162807,
+          "median": 5.608873924377306,
+          "q75": 5.674816781948046
+        },
+        "chunk_minus_memory": {
+          "n": 200,
+          "q25": 11.551467642913217,
+          "median": 11.575472667406586,
+          "q75": 11.59975305660786
+        },
+        "static_lower_minus_chunk": {
+          "n": 200,
+          "q25": -6.0362868049426766,
+          "median": -6.00940397756149,
+          "q75": -5.983875969001261
+        },
+        "static_upper_minus_chunk": {
+          "n": 200,
+          "q25": -6.03628680494262,
+          "median": -6.009403977561433,
+          "q75": -5.983875969001204
+        }
+      }
+    },
+    {
+      "plant": "persistence_beta_minus1",
+      "plant_index": 2,
+      "e": 0.3333333333333333,
+      "beta": -1,
+      "N": 8192,
+      "n": 200,
+      "J_static_lower": 251.33395183490308,
+      "J_static_upper": 251.33395183490313,
+      "primary_successes": 176,
+      "primary_probability": 0.88,
+      "simultaneous_95_interval": [
+        0.8044574687883859,
+        0.9345623054516174
+      ],
+      "stable_counts": {
+        "original": 200,
+        "chunk": 200,
+        "half": 200,
+        "memory": 200
+      },
+      "unresolved_counts": {
+        "original": 0,
+        "chunk": 0,
+        "half": 0,
+        "memory": 0
+      },
+      "secondary_counts_descriptive": {
+        "chunk_beats_original": 198,
+        "half_beats_chunk": 23,
+        "memory_beats_chunk": 200,
+        "chunk_below_static_lower": 176,
+        "chunk_above_static_upper": 24,
+        "Gamma_unresolved": 0,
+        "advantage_resistant": 176,
+        "advantage_removable": 22
+      },
+      "stable_only_cost_quantiles_descriptive": {
+        "original": {
+          "n": 200,
+          "q25": 326.668595338289,
+          "median": 346.9656679232929,
+          "q75": 366.34746450154785
+        },
+        "chunk": {
+          "n": 200,
+          "q25": 248.63761916921584,
+          "median": 249.26380067866302,
+          "q75": 250.07492931393045
+        },
+        "half": {
+          "n": 200,
+          "q25": 251.5101974397709,
+          "median": 251.9112022719421,
+          "q75": 252.45313298737318
+        },
+        "memory": {
+          "n": 200,
+          "q25": 218.8227689375966,
+          "median": 218.8630143735988,
+          "q75": 218.93247880467771
+        }
+      },
+      "both_stable_gap_quantiles_descriptive": {
+        "original_minus_chunk": {
+          "n": 200,
+          "q25": 76.40557383203219,
+          "median": 97.44613258374869,
+          "q75": 117.60627196693713
+        },
+        "chunk_minus_half": {
+          "n": 200,
+          "q25": -3.7358931188642046,
+          "median": -2.5447397057352816,
+          "q75": -1.353298216043946
+        },
+        "chunk_minus_memory": {
+          "n": 200,
+          "q25": 29.787091502737866,
+          "median": 30.397568969626917,
+          "q75": 31.163657289982417
+        },
+        "static_lower_minus_chunk": {
+          "n": 200,
+          "q25": 1.2590225209726071,
+          "median": 2.0701511562400725,
+          "q75": 2.696332665687251
+        },
+        "static_upper_minus_chunk": {
+          "n": 200,
+          "q25": 1.259022520972664,
+          "median": 2.0701511562401294,
+          "q75": 2.696332665687308
+        }
+      }
+    },
+    {
+      "plant": "persistence_beta_minus1",
+      "plant_index": 2,
+      "e": 0.3333333333333333,
+      "beta": -1,
+      "N": 65536,
+      "n": 200,
+      "J_static_lower": 251.33395183490308,
+      "J_static_upper": 251.33395183490313,
+      "primary_successes": 200,
+      "primary_probability": 1.0,
+      "simultaneous_95_interval": [
+        0.9715703441844928,
+        1.0
+      ],
+      "stable_counts": {
+        "original": 200,
+        "chunk": 200,
+        "half": 200,
+        "memory": 200
+      },
+      "unresolved_counts": {
+        "original": 0,
+        "chunk": 0,
+        "half": 0,
+        "memory": 0
+      },
+      "secondary_counts_descriptive": {
+        "chunk_beats_original": 200,
+        "half_beats_chunk": 0,
+        "memory_beats_chunk": 200,
+        "chunk_below_static_lower": 200,
+        "chunk_above_static_upper": 0,
+        "Gamma_unresolved": 0,
+        "advantage_resistant": 200,
+        "advantage_removable": 0
+      },
+      "stable_only_cost_quantiles_descriptive": {
+        "original": {
+          "n": 200,
+          "q25": 360.05641484897166,
+          "median": 365.2665519072067,
+          "q75": 371.14469615367585
+        },
+        "chunk": {
+          "n": 200,
+          "q25": 248.40904941783208,
+          "median": 248.55574785141368,
+          "q75": 248.69369802990724
+        },
+        "half": {
+          "n": 200,
+          "q25": 252.20122388467556,
+          "median": 252.34736695448436,
+          "q75": 252.5175893967589
+        },
+        "memory": {
+          "n": 200,
+          "q25": 218.80470902535302,
+          "median": 218.8094248614612,
+          "q75": 218.81767985655827
+        }
+      },
+      "both_stable_gap_quantiles_descriptive": {
+        "original_minus_chunk": {
+          "n": 200,
+          "q25": 111.39894805444759,
+          "median": 116.74172110190736,
+          "q75": 122.74228370043554
+        },
+        "chunk_minus_half": {
+          "n": 200,
+          "q25": -4.089747083868552,
+          "median": -3.794188212391518,
+          "q75": -3.502968220984201
+        },
+        "chunk_minus_memory": {
+          "n": 200,
+          "q25": 29.599624249563163,
+          "median": 29.7450900948715,
+          "q75": 29.87970388383458
+        },
+        "static_lower_minus_chunk": {
+          "n": 200,
+          "q25": 2.6402538049958437,
+          "median": 2.778203983489405,
+          "q75": 2.924902417070996
+        },
+        "static_upper_minus_chunk": {
+          "n": 200,
+          "q25": 2.6402538049959006,
+          "median": 2.778203983489462,
+          "q75": 2.9249024170710527
+        }
+      }
+    },
+    {
+      "plant": "persistence_beta_plus1",
+      "plant_index": 3,
+      "e": 0.3333333333333333,
+      "beta": 1,
+      "N": 8192,
+      "n": 200,
+      "J_static_lower": 231.2071918837985,
+      "J_static_upper": 231.20719188379854,
+      "primary_successes": 200,
+      "primary_probability": 1.0,
+      "simultaneous_95_interval": [
+        0.9715703441844928,
+        1.0
+      ],
+      "stable_counts": {
+        "original": 200,
+        "chunk": 200,
+        "half": 200,
+        "memory": 200
+      },
+      "unresolved_counts": {
+        "original": 0,
+        "chunk": 0,
+        "half": 0,
+        "memory": 0
+      },
+      "secondary_counts_descriptive": {
+        "chunk_beats_original": 200,
+        "half_beats_chunk": 0,
+        "memory_beats_chunk": 200,
+        "chunk_below_static_lower": 200,
+        "chunk_above_static_upper": 0,
+        "Gamma_unresolved": 0,
+        "advantage_resistant": 200,
+        "advantage_removable": 0
+      },
+      "stable_only_cost_quantiles_descriptive": {
+        "original": {
+          "n": 200,
+          "q25": 446.34773934902717,
+          "median": 478.0404496726358,
+          "q75": 515.3297208372269
+        },
+        "chunk": {
+          "n": 200,
+          "q25": 224.4537519285288,
+          "median": 224.96558870350566,
+          "q75": 225.75849090440533
+        },
+        "half": {
+          "n": 200,
+          "q25": 234.13150124158608,
+          "median": 234.8692574113433,
+          "q75": 235.6822025356927
+        },
+        "memory": {
+          "n": 200,
+          "q25": 188.29820557890488,
+          "median": 188.3320136674492,
+          "q75": 188.38849746245225
+        }
+      },
+      "both_stable_gap_quantiles_descriptive": {
+        "original_minus_chunk": {
+          "n": 200,
+          "q25": 221.0268895290939,
+          "median": 252.8383856309691,
+          "q75": 290.71748161428695
+        },
+        "chunk_minus_half": {
+          "n": 200,
+          "q25": -10.893467484251651,
+          "median": -9.837449408463272,
+          "q75": -8.653638415045783
+        },
+        "chunk_minus_memory": {
+          "n": 200,
+          "q25": 36.11472162689928,
+          "median": 36.573402568662985,
+          "q75": 37.418299756339394
+        },
+        "static_lower_minus_chunk": {
+          "n": 200,
+          "q25": 5.448700979393138,
+          "median": 6.241603180292842,
+          "q75": 6.753439955269712
+        },
+        "static_upper_minus_chunk": {
+          "n": 200,
+          "q25": 5.448700979393195,
+          "median": 6.241603180292898,
+          "q75": 6.753439955269769
+        }
+      }
+    },
+    {
+      "plant": "persistence_beta_plus1",
+      "plant_index": 3,
+      "e": 0.3333333333333333,
+      "beta": 1,
+      "N": 65536,
+      "n": 200,
+      "J_static_lower": 231.2071918837985,
+      "J_static_upper": 231.20719188379854,
+      "primary_successes": 200,
+      "primary_probability": 1.0,
+      "simultaneous_95_interval": [
+        0.9715703441844928,
+        1.0
+      ],
+      "stable_counts": {
+        "original": 200,
+        "chunk": 200,
+        "half": 200,
+        "memory": 200
+      },
+      "unresolved_counts": {
+        "original": 0,
+        "chunk": 0,
+        "half": 0,
+        "memory": 0
+      },
+      "secondary_counts_descriptive": {
+        "chunk_beats_original": 200,
+        "half_beats_chunk": 0,
+        "memory_beats_chunk": 200,
+        "chunk_below_static_lower": 200,
+        "chunk_above_static_upper": 0,
+        "Gamma_unresolved": 0,
+        "advantage_resistant": 200,
+        "advantage_removable": 0
+      },
+      "stable_only_cost_quantiles_descriptive": {
+        "original": {
+          "n": 200,
+          "q25": 499.17164341592843,
+          "median": 509.74861681103573,
+          "q75": 521.9319144177609
+        },
+        "chunk": {
+          "n": 200,
+          "q25": 224.5237090404188,
+          "median": 224.65943642239856,
+          "q75": 224.84907223259492
+        },
+        "half": {
+          "n": 200,
+          "q25": 235.33763330786613,
+          "median": 235.56453247669023,
+          "q75": 235.8195686579852
+        },
+        "memory": {
+          "n": 200,
+          "q25": 188.28124200261033,
+          "median": 188.28634236393356,
+          "q75": 188.29418415580005
+        }
+      },
+      "both_stable_gap_quantiles_descriptive": {
+        "original_minus_chunk": {
+          "n": 200,
+          "q25": 274.4736893617682,
+          "median": 285.18971095662164,
+          "q75": 297.2094422581929
+        },
+        "chunk_minus_half": {
+          "n": 200,
+          "q25": -11.123460398859244,
+          "median": -10.907710866854742,
+          "q75": -10.613137746494083
+        },
+        "chunk_minus_memory": {
+          "n": 200,
+          "q25": 36.23201355742981,
+          "median": 36.36762145663229,
+          "q75": 36.561204744992615
+        },
+        "static_lower_minus_chunk": {
+          "n": 200,
+          "q25": 6.358119651203573,
+          "median": 6.54775546139993,
+          "q75": 6.6834828433797
+        },
+        "static_upper_minus_chunk": {
+          "n": 200,
+          "q25": 6.35811965120363,
+          "median": 6.547755461399987,
+          "q75": 6.683482843379757
+        }
+      }
+    }
+  ],
+  "all_ranks_full": true,
+  "unstable_controller_outcomes": 0,
+  "max_lyapunov_residual": 4.809477030682359e-16,
+  "probability_note": "Eight simultaneous95% Clopper-Pearson intervals, Bonferroni alpha=.05/8, tail=.003125. All200 trials included. Training-distribution probabilities only.",
+  "cost_note": "Stable-only and both-stable medians/IQR are conditional descriptive summaries, not unconditional expectations or confidence bands."
+}

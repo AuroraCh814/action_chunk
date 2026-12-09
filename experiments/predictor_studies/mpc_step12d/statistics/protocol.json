@@ -1,0 +1,12 @@
+{
+  "stage": "Step 12D direct statistical response projections",
+  "frozen_scope_before_primary_counts": true,
+  "settings": ["coupled_a0.85_v1, p=4, H=10", "coupled_a0.85_v10, p=5, H=10"],
+  "fixed_premise": "Same Step12A U, Step12B population responses, gamma and kappa; no actual learned cost or exact population penalty substituted.",
+  "training_law": "Unchanged stationary Gaussian exploration trajectory and overlapping full OLS regression windows; both predictor blocks learned.",
+  "event": "One simultaneous Gaussian quadratic-form event for full score, Gram, original seven planner maps and fixed right-projected forcing and impulse maps. Every coordinate retained after population-fixed orthogonal SVD rotation.",
+  "response": "Forcing norm plus finite impulse absolute sum and an explicit inherited Lyapunov tail. No frequency-grid maximum or bare truncation is a global certificate.",
+  "comparison": "Per-case 95 percent fixed-N response condition versus Step12C scalar action-radius condition at its original count and on the enlarged common event.",
+  "reported_counts": "Directly checked sufficient counts and candidate searches; not necessary counts, new experiments, or joint confidence across rows.",
+  "limitations": "Saved budgets and failures retained. No new data, plant tuning, population premise replacement or outcome-dependent projection selection."
+}

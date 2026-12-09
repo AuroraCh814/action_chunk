@@ -1,0 +1,70 @@
+{
+  "stage": "Step12H: matched learned history performance versus bound conservatism",
+  "goal": "Determine whether Step12G upper-bound deterioration after history6/7 reflects actual learned performance, while comparing learned history repair with unchanged and longer execution controllers.",
+  "plants": [
+    "coupled_a0.85_v1",
+    "coupled_a0.85_v10"
+  ],
+  "H": 10,
+  "histories": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "repair_execution": 1,
+  "unchanged": {
+    "p": 1,
+    "h": 1
+  },
+  "execution_comparators": {
+    "p": 1,
+    "h": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
+  },
+  "budget_labels": [
+    8192,
+    380000,
+    1620000
+  ],
+  "raw_prefix": "T=B+H+3",
+  "usable_windows": "N_p=B+4-p; t=p-1,...,B+2",
+  "replications_per_plant": 200,
+  "master_seed": 20261028012,
+  "seed_rule": "SeedSequence([master_seed,plant_index,rep]); plant_index=0,1; rep=0,...,199",
+  "training": "Stationary Gaussian exploration input variance1, fixed plant W,V; full unconstrained direct multistep OLS, same raw prefix for all histories and execution lengths; all future input coefficients fitted.",
+  "evaluation": "Exact floating-point stationary physical cost y^2+u^2 via Lyapunov equations, known plant used by auditor only. Retain unstable controllers, fitting failures, and numerical failures explicitly.",
+  "primary_contrasts": [
+    {
+      "plant": "coupled_a0.85_v1",
+      "B": 1620000,
+      "difference": "J(p8,h1)-J(p6,h1)"
+    },
+    {
+      "plant": "coupled_a0.85_v10",
+      "B": 1620000,
+      "difference": "J(p8,h1)-J(p7,h1)"
+    }
+  ],
+  "primary_inference": "Familywise95% confidence intervals across the two prespecified win probabilities using two-sided Clopper-Pearson with alpha=.025 each. Win=strict smaller cost if stable, or stable versus unstable. Both unstable unresolved and count as no win for unconditional win indicator. Numerical ties tolerance1e-10*max(1,abs(Ja),abs(Jb)); report ties.",
+  "secondary": "All adjacent history contrasts and repair vs p1h1, p1h2,...,h10 are descriptive unless separately allocated; pertrajectory minimum of p1h2..10 is oracle envelope, not deployable selection.",
+  "cost_statistics": "Means, standard errors, medians and quantiles for jointly stable fits explicitly conditional/descriptive; no Gaussian or finite-cost assumptions for unconditional exact sign intervals.",
+  "bound_comparison": "Keep Step12G known-population95% simultaneous-eight-history bound for each fixed plant/budget unchanged. Empirical extrema/quantiles are not proofs of coverage.",
+  "diagnostic": "Per stable repair fit decompose actual learning excess into nominal action linear term, signed covariance correction, nonnegative quadratic term; optional score/Gram/planner split requires exact matching normalized coordinates.",
+  "scope": "Two fixed plants and finite histories/budgets, not global optimal history, data-only selector, universal monotonicity, necessary samples, or distinct novelty proof.",
+  "stopping": "Exactly200 repetitions perplant, no result-dependent stopping, budget or history changes. Checkpoint interrupted computations and resume same seeds.",
+  "prior_archive_sha256": "c2072f8e89482b03ff54231fc6d0053067fd8dfb6af57b54733cdb47599cd625"
+}

@@ -1,0 +1,29 @@
+{
+  "stage": "Step 12F complete deterministic signed cost bound",
+  "fixed_cases": [
+    {
+      "plant": "coupled_a0.85_v1",
+      "p": 4
+    },
+    {
+      "plant": "coupled_a0.85_v10",
+      "p": 5
+    }
+  ],
+  "H": 10,
+  "repair_execution": 1,
+  "comparison_margin": "Unchanged B2-U",
+  "budget_labels": [
+    64,
+    256,
+    1024,
+    8192
+  ],
+  "data": "Existing fits and saved scatters only; p5 fitted windows are one fewer than budget labels.",
+  "controlled_perturbations": "Seven fixed radii, eight seeded random normalized full predictor directions plus both scalar-gradient directions, in each of two cases. These are algebraic checks, not training experiments.",
+  "cost_remainder": "2 chi eta a/(1-eta)+kappa^2 (a/(1-eta))^2, chi=min(sigma_w,kappa sqrt(D0)).",
+  "stability_gate": "eta<1 required for every finite cost remainder; actual instability retained separately.",
+  "scalar_score": "Unrotated signed J_cost times C; SVD sign rotations used only for norms are not used to change this statistic.",
+  "gram_routes": "Actual absolute scalar correction and observed-global bound separately retained. The global bound requires ||A||<1.",
+  "interpretation": "Known-population deterministic bounds, not probability coverage or new data-only selection."
+}

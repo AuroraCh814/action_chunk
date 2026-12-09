@@ -1,0 +1,70 @@
+{
+  "groups": [
+    {
+      "plant": "coupled_a0.85_v1",
+      "p": 4,
+      "N": 64,
+      "total": 200,
+      "realized_projection_certificate": 0,
+      "exact_action_radius_certificate": 0
+    },
+    {
+      "plant": "coupled_a0.85_v1",
+      "p": 4,
+      "N": 256,
+      "total": 200,
+      "realized_projection_certificate": 0,
+      "exact_action_radius_certificate": 5
+    },
+    {
+      "plant": "coupled_a0.85_v1",
+      "p": 4,
+      "N": 1024,
+      "total": 200,
+      "realized_projection_certificate": 2,
+      "exact_action_radius_certificate": 97
+    },
+    {
+      "plant": "coupled_a0.85_v1",
+      "p": 4,
+      "N": 8192,
+      "total": 200,
+      "realized_projection_certificate": 191,
+      "exact_action_radius_certificate": 198
+    },
+    {
+      "plant": "coupled_a0.85_v10",
+      "p": 5,
+      "N": 64,
+      "total": 200,
+      "realized_projection_certificate": 0,
+      "exact_action_radius_certificate": 0
+    },
+    {
+      "plant": "coupled_a0.85_v10",
+      "p": 5,
+      "N": 256,
+      "total": 200,
+      "realized_projection_certificate": 0,
+      "exact_action_radius_certificate": 0
+    },
+    {
+      "plant": "coupled_a0.85_v10",
+      "p": 5,
+      "N": 1024,
+      "total": 200,
+      "realized_projection_certificate": 0,
+      "exact_action_radius_certificate": 0
+    },
+    {
+      "plant": "coupled_a0.85_v10",
+      "p": 5,
+      "N": 8192,
+      "total": 200,
+      "realized_projection_certificate": 0,
+      "exact_action_radius_certificate": 13
+    }
+  ],
+  "certificate_contradictions": [],
+  "interpretation": "Known-population realized fitting diagnostics; not a training-data-only rule or probability guarantee."
+}

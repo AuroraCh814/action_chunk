@@ -1,0 +1,16 @@
+{
+  "stage": "Step 12C: decision-sensitive nonlinear planner uncertainty",
+  "goal": "Improve the finite-sample condition preserving a certified history-repair margin while retaining full learned predictor error and plant stability.",
+  "fixed_settings": "Existing H=10, h=1 repair, objective and dependent stationary Gaussian exploration law; strong coupled_a0.85_v1 at p=4 and noisy coupled_a0.85_v10 at p=5.",
+  "population_premise": "Unchanged Step12A U and Step12B action radius; no substitution of exact learned or population cost to force a certificate.",
+  "primary_comparison": "Step12B scalar remainder versus Step12C contracted finite-error bound and full fixed-N 95 percent event.",
+  "evaluation_budgets": "Original saved budgets and computed sufficient counts. Computed large-N counts are theorem evaluations, not new training experiments or necessary sample sizes.",
+  "acceptance_criteria": [
+    "An exact finite-error identity and proof retaining both predictor blocks",
+    "A simultaneous confidence event valid for overlapping Gaussian windows, with the Gram correction included",
+    "Verified numerical improvement or explicit documented failure on both fixed cases",
+    "Independent algebra, perturbation, covariance and saved-fit checks without excluding unstable cases"
+  ],
+  "design_disclosure": "The projected remainder is under mathematical design. This scope record precedes final statistical counts; bound refinements and their comparisons will be preserved explicitly.",
+  "no_automatic_extension": "No broader plant grid, exploration redesign, additional training experiments, or subsequent substantial step is authorized by this checkpoint alone."
+}

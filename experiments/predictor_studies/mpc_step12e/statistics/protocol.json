@@ -1,0 +1,26 @@
+{
+  "stage": "Step 12E statistical conservatism audit",
+  "fixed_cases": [
+    {
+      "plant": "coupled_a0.85_v1",
+      "p": 4,
+      "scope": "primary_saved_p4"
+    },
+    {
+      "plant": "coupled_a0.85_v10",
+      "p": 5,
+      "scope": "supplement_matched_p5"
+    }
+  ],
+  "budgets": [
+    64,
+    256,
+    1024,
+    8192
+  ],
+  "replications": 200,
+  "data": "Recover exact Gram, score and full fitting error from saved scatter matrices. No new training or refit data. No exclusion by stability or cost.",
+  "primary_comparison": "Step12D finite simultaneous event unchanged; compare projected score radius and inverse-Gram correction to realized quantities, retaining cases where Gram bound fails.",
+  "secondary_diagnostic": "One fixed population paired-cost differential mapped through the existing planner Jacobian: exact Gaussian score variance and scalar quadratic-form tail bound. No claim for full learned cost without remainder and Gram corrections.",
+  "interpretation": "Empirical ratios and norm quantiles are diagnostics, not probability coverage proofs, necessary counts or data-only criteria."
+}

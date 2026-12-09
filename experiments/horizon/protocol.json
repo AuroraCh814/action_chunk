@@ -1,0 +1,63 @@
+{
+  "cases": [
+    {
+      "plant_index": 1,
+      "e": 0.0,
+      "beta": 1.0
+    },
+    {
+      "plant_index": 3,
+      "e": 0.3333333333333333,
+      "beta": 1.0
+    }
+  ],
+  "a": 0.6666666666666666,
+  "c": 10,
+  "W": "I2",
+  "V": 1,
+  "H": 10,
+  "horizons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "training_transitions": 65536,
+  "n_fits_per_case": 200,
+  "fitting": "Use all 200 full OLS fits in each primary system. The history and future input coefficient blocks were fitted jointly.",
+  "planner": "F = -solve(I + Gu.T @ Gu, Gu.T @ Gz). Apply the first h rows to the planning observation before replanning.",
+  "benchmarks": [
+    "original h1 (included in horizon curve)",
+    "half original first gain, h1",
+    "certified best stable static gain, oracle",
+    "same-data learned history [y_t,y_(t-1),u_(t-1)], h1"
+  ],
+  "primary_metric": "Stationary E[y_t^2 + u_t^2] per physical step, averaged across all execution phases.",
+  "stability": "A cycle spectral radius < 1 is stable. Values within 1e-10 of 1 are unresolved. Report unconditional means only when all fits are stable.",
+  "statistical_summary": "Mean and pointwise 95% Student t interval across 200 independent training datasets. Compute paired differences per fit before aggregation.",
+  "fresh_rollouts": {
+    "physical_steps": 2520,
+    "rollouts_per_fit": 64,
+    "initialization": "Start from zero physical state and zero held observation/history. Include the transient.",
+    "seed_base": 2026110904,
+    "generator": "PCG64 SeedSequence([base,case_index])",
+    "draw_order": "At each physical step draw standard_normal((200, 64, 3)); the final axis corresponds to [w0, w1, v]. All 13 controllers share noise.",
+    "count": "400 fits by 64 noise scenarios, evaluated for 13 controllers (332,800 rollouts).",
+    "fairness": "2,520 physical steps for every controller, divisible by all ten execution lengths.",
+    "preserve": "Retain per-trial cost, cluster means, exact finite and stationary scores, and the first example trajectory."
+  },
+  "validation": "Independent three-dimensional periodic realization. Compare stationary scores, finite-time expectations and matched seeded trajectories.",
+  "scope": "Two primary beta=1 systems, H=10 and 65,536 training transitions per fitted model.",
+  "input_hashes": {
+    "static_certificates.json": "aa60f2ced2195eaf0e94edbe759027b71fffdb3f0e570abadb05409dbe16814d",
+    "archived_controller_results.json": "efb250369f24dd346ed67c2bcdbb3c8d1cd3d425133b62667fb1e205e0efd798",
+    "population_results.json": "fe9e7a86b7fd93542eedc15f0eea245bedcfc78205fda5e9090d89902aeab543",
+    "selected_fits.npz": "03ebbcaeb6377e25be9efd1d8726fbd334c65e12d6e672decdd8817ab46d4d22"
+  }
+}

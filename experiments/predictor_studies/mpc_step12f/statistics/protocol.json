@@ -1,0 +1,14 @@
+{
+  "stage": "Step12F complete signed cost confidence",
+  "fixed_cases": ["coupled_a0.85_v1 p4", "coupled_a0.85_v10 p5"],
+  "fixed_H": 10,
+  "fixed_repair_execution": 1,
+  "training": "Unchanged full OLS with stationary overlapping Gaussian windows and unit Gaussian exploration inputs.",
+  "population_premise": "Unchanged U_H(p)<B2, with certified margin B2-U.",
+  "event": "All Step12D score/Gram/response selectors plus cost:q, cost:x, cost:linear. Uniform simultaneous allocation recomputed for every selector.",
+  "complete_bound": "scalar score radius + scalar random inverse-Gram correction + scalar projected planner remainder + complete response cost curvature remainder",
+  "stability": "Gram radius below one and response loop upper bound below one before a finite cost allowance is used.",
+  "comparison": "Prior Step12D checked counts, and old response criterion on the same enlarged event.",
+  "count_rule": "Deterministic population search followed by direct evaluation at the candidate and next10000-window count; no minimality claim.",
+  "scope": "Per fixed case, fixed N,95%. No new training data, marginal leading-only substitution, adaptive-data selection, data-only rule or publication novelty claim."
+}

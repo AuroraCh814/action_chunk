@@ -1,0 +1,662 @@
+{
+  "step": "17B.2",
+  "protocol_sha256": "32583a6f62eb1dbefa4af7f40a6fb16ab5eb3c0fa7fd87c2fa101be00baaff77",
+  "n_fit_cases": 1600,
+  "n_predictors": 3200,
+  "n_controller_outcomes": 6400,
+  "n_independent_trajectories": 400,
+  "cells": [
+    {
+      "plant": "pure_delay",
+      "N": 256,
+      "n": 200,
+      "primary_successes": 43,
+      "primary_probability": 0.215,
+      "simultaneous_95_interval": [
+        0.14156440197178852,
+        0.3040265062465402
+      ],
+      "stable_counts": {
+        "original": 199,
+        "chunk": 200,
+        "half": 200,
+        "memory": 198
+      },
+      "unresolved_counts": {
+        "original": 0,
+        "chunk": 0,
+        "half": 0,
+        "memory": 0
+      },
+      "secondary_counts_descriptive": {
+        "chunk_beats_original": 69,
+        "half_beats_chunk": 168,
+        "chunk_below_static_floor": 0,
+        "memory_beats_chunk": 187
+      },
+      "stable_only_cost_quantiles_descriptive": {
+        "original": {
+          "n": 199,
+          "q25": 153.14527742813456,
+          "median": 158.32786304759534,
+          "q75": 174.94907638541852
+        },
+        "chunk": {
+          "n": 200,
+          "q25": 158.8797422845899,
+          "median": 163.0690352631041,
+          "q75": 174.07744094291235
+        },
+        "half": {
+          "n": 200,
+          "q25": 152.41601137286713,
+          "median": 155.96879436268625,
+          "q75": 165.45697497326773
+        },
+        "memory": {
+          "n": 198,
+          "q25": 147.84856319454715,
+          "median": 149.46373962571198,
+          "q75": 154.07947693254692
+        }
+      },
+      "both_stable_gap_quantiles_descriptive": {
+        "original_minus_chunk": {
+          "n": 199,
+          "q25": -11.612691028497565,
+          "median": -5.67377837190071,
+          "q75": 5.300656581852678
+        },
+        "chunk_minus_half": {
+          "n": 200,
+          "q25": 2.9935815778196613,
+          "median": 5.92896065815043,
+          "q75": 11.540553962196313
+        },
+        "chunk_minus_memory": {
+          "n": 198,
+          "q25": 9.155767878131641,
+          "median": 11.979985651792148,
+          "q75": 20.87797581105032
+        },
+        "static_floor_minus_chunk": {
+          "n": 200,
+          "q25": -25.191143556924104,
+          "median": -14.18273787711584,
+          "q75": -9.99344489860163
+        }
+      }
+    },
+    {
+      "plant": "pure_delay",
+      "N": 1024,
+      "n": 200,
+      "primary_successes": 86,
+      "primary_probability": 0.43,
+      "simultaneous_95_interval": [
+        0.33474141683720204,
+        0.5290640791365278
+      ],
+      "stable_counts": {
+        "original": 200,
+        "chunk": 200,
+        "half": 200,
+        "memory": 200
+      },
+      "unresolved_counts": {
+        "original": 0,
+        "chunk": 0,
+        "half": 0,
+        "memory": 0
+      },
+      "secondary_counts_descriptive": {
+        "chunk_beats_original": 86,
+        "half_beats_chunk": 194,
+        "chunk_below_static_floor": 0,
+        "memory_beats_chunk": 199
+      },
+      "stable_only_cost_quantiles_descriptive": {
+        "original": {
+          "n": 200,
+          "q25": 152.73735991808928,
+          "median": 156.8478273505732,
+          "q75": 160.04611845487975
+        },
+        "chunk": {
+          "n": 200,
+          "q25": 157.09793041516377,
+          "median": 157.66501823215287,
+          "q75": 158.90704280801384
+        },
+        "half": {
+          "n": 200,
+          "q25": 152.16547587661285,
+          "median": 152.92354763774023,
+          "q75": 155.2070227556796
+        },
+        "memory": {
+          "n": 200,
+          "q25": 147.15947213394736,
+          "median": 147.38083483843155,
+          "q75": 147.78171022456672
+        }
+      },
+      "both_stable_gap_quantiles_descriptive": {
+        "original_minus_chunk": {
+          "n": 200,
+          "q25": -6.309450554928858,
+          "median": -0.7776343596522679,
+          "q75": 2.6905055521632306
+        },
+        "chunk_minus_half": {
+          "n": 200,
+          "q25": 3.251598621855166,
+          "median": 4.597256051801253,
+          "q75": 5.377091486015139
+        },
+        "chunk_minus_memory": {
+          "n": 200,
+          "q25": 9.66308724850002,
+          "median": 10.092197995671697,
+          "q75": 11.42201325146474
+        },
+        "static_floor_minus_chunk": {
+          "n": 200,
+          "q25": -10.020745422025598,
+          "median": -8.778720846164632,
+          "q75": -8.211633029175516
+        }
+      }
+    },
+    {
+      "plant": "pure_delay",
+      "N": 8192,
+      "n": 200,
+      "primary_successes": 177,
+      "primary_probability": 0.885,
+      "simultaneous_95_interval": [
+        0.8104269945389946,
+        0.93829989873957
+      ],
+      "stable_counts": {
+        "original": 200,
+        "chunk": 200,
+        "half": 200,
+        "memory": 200
+      },
+      "unresolved_counts": {
+        "original": 0,
+        "chunk": 0,
+        "half": 0,
+        "memory": 0
+      },
+      "secondary_counts_descriptive": {
+        "chunk_beats_original": 177,
+        "half_beats_chunk": 200,
+        "chunk_below_static_floor": 0,
+        "memory_beats_chunk": 200
+      },
+      "stable_only_cost_quantiles_descriptive": {
+        "original": {
+          "n": 200,
+          "q25": 158.064380318961,
+          "median": 159.31358061493756,
+          "q75": 160.74226978895155
+        },
+        "chunk": {
+          "n": 200,
+          "q25": 156.76417210738498,
+          "median": 156.7976467558911,
+          "q75": 156.88271387437212
+        },
+        "half": {
+          "n": 200,
+          "q25": 152.0457283710218,
+          "median": 152.27305337807718,
+          "q75": 152.51806234311758
+        },
+        "memory": {
+          "n": 200,
+          "q25": 147.03566771165612,
+          "median": 147.05131604610241,
+          "q75": 147.07740975334107
+        }
+      },
+      "both_stable_gap_quantiles_descriptive": {
+        "original_minus_chunk": {
+          "n": 200,
+          "q25": 1.2175875387697772,
+          "median": 2.5254459063577883,
+          "q75": 3.9000774875774695
+        },
+        "chunk_minus_half": {
+          "n": 200,
+          "q25": 4.315760626125751,
+          "median": 4.526357042101267,
+          "q75": 4.756169066108974
+        },
+        "chunk_minus_memory": {
+          "n": 200,
+          "q25": 9.713971033712404,
+          "median": 9.739322995126017,
+          "q75": 9.803622651103495
+        },
+        "static_floor_minus_chunk": {
+          "n": 200,
+          "q25": -7.996416488383851,
+          "median": -7.911349369902837,
+          "q75": -7.877874721396708
+        }
+      }
+    },
+    {
+      "plant": "pure_delay",
+      "N": 65536,
+      "n": 200,
+      "primary_successes": 200,
+      "primary_probability": 1.0,
+      "simultaneous_95_interval": [
+        0.9715703441844928,
+        1.0
+      ],
+      "stable_counts": {
+        "original": 200,
+        "chunk": 200,
+        "half": 200,
+        "memory": 200
+      },
+      "unresolved_counts": {
+        "original": 0,
+        "chunk": 0,
+        "half": 0,
+        "memory": 0
+      },
+      "secondary_counts_descriptive": {
+        "chunk_beats_original": 200,
+        "half_beats_chunk": 200,
+        "chunk_below_static_floor": 0,
+        "memory_beats_chunk": 200
+      },
+      "stable_only_cost_quantiles_descriptive": {
+        "original": {
+          "n": 200,
+          "q25": 159.83067081725113,
+          "median": 160.31339769597076,
+          "q75": 160.76854739222705
+        },
+        "chunk": {
+          "n": 200,
+          "q25": 156.74482501048783,
+          "median": 156.74886728126833,
+          "q75": 156.75464077411948
+        },
+        "half": {
+          "n": 200,
+          "q25": 152.04198685051568,
+          "median": 152.108867713964,
+          "q75": 152.18500138517956
+        },
+        "memory": {
+          "n": 200,
+          "q25": 147.0276423160667,
+          "median": 147.0294757140074,
+          "q75": 147.03272523372857
+        }
+      },
+      "both_stable_gap_quantiles_descriptive": {
+        "original_minus_chunk": {
+          "n": 200,
+          "q25": 3.078196990638034,
+          "median": 3.561269663462099,
+          "q75": 4.02212431856735
+        },
+        "chunk_minus_half": {
+          "n": 200,
+          "q25": 4.5638742789207,
+          "median": 4.638564863382996,
+          "q75": 4.706534378859146
+        },
+        "chunk_minus_memory": {
+          "n": 200,
+          "q25": 9.715417668675954,
+          "median": 9.718060801957492,
+          "q75": 9.722489304611166
+        },
+        "static_floor_minus_chunk": {
+          "n": 200,
+          "q25": -7.868343388131208,
+          "median": -7.862569895280075,
+          "q75": -7.8585276244995725
+        }
+      }
+    },
+    {
+      "plant": "observed_persistence",
+      "N": 256,
+      "n": 200,
+      "primary_successes": 20,
+      "primary_probability": 0.1,
+      "simultaneous_95_interval": [
+        0.05071457836695189,
+        0.17144726989070425
+      ],
+      "stable_counts": {
+        "original": 187,
+        "chunk": 191,
+        "half": 200,
+        "memory": 195
+      },
+      "unresolved_counts": {
+        "original": 0,
+        "chunk": 0,
+        "half": 0,
+        "memory": 0
+      },
+      "secondary_counts_descriptive": {
+        "chunk_beats_original": 104,
+        "half_beats_chunk": 132,
+        "chunk_below_static_floor": 20,
+        "memory_beats_chunk": 180
+      },
+      "stable_only_cost_quantiles_descriptive": {
+        "original": {
+          "n": 187,
+          "q25": 252.76326006197948,
+          "median": 293.3200663966553,
+          "q75": 402.5541262916905
+        },
+        "chunk": {
+          "n": 191,
+          "q25": 244.0715801279306,
+          "median": 260.6465703212132,
+          "q75": 326.89359139062736
+        },
+        "half": {
+          "n": 200,
+          "q25": 242.69908788689932,
+          "median": 248.48391383874355,
+          "q75": 276.2247607680197
+        },
+        "memory": {
+          "n": 195,
+          "q25": 205.73017201547444,
+          "median": 209.75163008513107,
+          "q75": 223.02890706268096
+        }
+      },
+      "both_stable_gap_quantiles_descriptive": {
+        "original_minus_chunk": {
+          "n": 184,
+          "q25": -29.643863605910624,
+          "median": 21.50925093423453,
+          "q75": 98.30448078069028
+        },
+        "chunk_minus_half": {
+          "n": 191,
+          "q25": -2.4154981319406232,
+          "median": 6.2958945127511186,
+          "q75": 41.3896557707273
+        },
+        "chunk_minus_memory": {
+          "n": 190,
+          "q25": 33.32404277998835,
+          "median": 46.37664744400573,
+          "q75": 104.87274181238716
+        },
+        "static_floor_minus_chunk": {
+          "n": 191,
+          "q25": -87.99509714829097,
+          "median": -21.748076078876778,
+          "q75": -5.173085885594176
+        }
+      }
+    },
+    {
+      "plant": "observed_persistence",
+      "N": 1024,
+      "n": 200,
+      "primary_successes": 71,
+      "primary_probability": 0.355,
+      "simultaneous_95_interval": [
+        0.2649187499076857,
+        0.45297251451421694
+      ],
+      "stable_counts": {
+        "original": 200,
+        "chunk": 200,
+        "half": 200,
+        "memory": 200
+      },
+      "unresolved_counts": {
+        "original": 0,
+        "chunk": 0,
+        "half": 0,
+        "memory": 0
+      },
+      "secondary_counts_descriptive": {
+        "chunk_beats_original": 167,
+        "half_beats_chunk": 81,
+        "chunk_below_static_floor": 71,
+        "memory_beats_chunk": 200
+      },
+      "stable_only_cost_quantiles_descriptive": {
+        "original": {
+          "n": 200,
+          "q25": 270.8083908785405,
+          "median": 322.80167090504654,
+          "q75": 395.3088057025351
+        },
+        "chunk": {
+          "n": 200,
+          "q25": 237.82450068513432,
+          "median": 241.13182606671472,
+          "q75": 248.7371746133243
+        },
+        "half": {
+          "n": 200,
+          "q25": 241.8393352057332,
+          "median": 243.0703592404952,
+          "q75": 245.27455825834124
+        },
+        "memory": {
+          "n": 200,
+          "q25": 204.08525550114922,
+          "median": 204.47740440177967,
+          "q75": 206.06728421550343
+        }
+      },
+      "both_stable_gap_quantiles_descriptive": {
+        "original_minus_chunk": {
+          "n": 200,
+          "q25": 24.434521458235693,
+          "median": 81.00445036161582,
+          "q75": 156.34215141125753
+        },
+        "chunk_minus_half": {
+          "n": 200,
+          "q25": -4.803764772939665,
+          "median": -0.961265704627877,
+          "q75": 3.2281506828526076
+        },
+        "chunk_minus_memory": {
+          "n": 200,
+          "q25": 32.593808349175596,
+          "median": 35.83986159413277,
+          "q75": 42.70944669736126
+        },
+        "static_floor_minus_chunk": {
+          "n": 200,
+          "q25": -9.838680370987895,
+          "median": -2.2333318243783395,
+          "q75": 1.0739935572020727
+        }
+      }
+    },
+    {
+      "plant": "observed_persistence",
+      "N": 8192,
+      "n": 200,
+      "primary_successes": 189,
+      "primary_probability": 0.945,
+      "simultaneous_95_interval": [
+        0.8855811652550696,
+        0.9794321382913436
+      ],
+      "stable_counts": {
+        "original": 200,
+        "chunk": 200,
+        "half": 200,
+        "memory": 200
+      },
+      "unresolved_counts": {
+        "original": 0,
+        "chunk": 0,
+        "half": 0,
+        "memory": 0
+      },
+      "secondary_counts_descriptive": {
+        "chunk_beats_original": 200,
+        "half_beats_chunk": 4,
+        "chunk_below_static_floor": 189,
+        "memory_beats_chunk": 200
+      },
+      "stable_only_cost_quantiles_descriptive": {
+        "original": {
+          "n": 200,
+          "q25": 374.9116019716908,
+          "median": 401.01389775600603,
+          "q75": 421.1703841643462
+        },
+        "chunk": {
+          "n": 200,
+          "q25": 236.31155902438184,
+          "median": 236.65302950548005,
+          "q75": 237.25477920684597
+        },
+        "half": {
+          "n": 200,
+          "q25": 242.68246331505404,
+          "median": 243.38261364397744,
+          "q75": 243.94039555936754
+        },
+        "memory": {
+          "n": 200,
+          "q25": 203.85648772193323,
+          "median": 203.89513017606578,
+          "q75": 203.9460401158304
+        }
+      },
+      "both_stable_gap_quantiles_descriptive": {
+        "original_minus_chunk": {
+          "n": 200,
+          "q25": 138.01781067865346,
+          "median": 164.12857644134584,
+          "q75": 184.7199104422169
+        },
+        "chunk_minus_half": {
+          "n": 200,
+          "q25": -7.619104161551782,
+          "median": -6.736085859422786,
+          "q75": -5.400551539629447
+        },
+        "chunk_minus_memory": {
+          "n": 200,
+          "q25": 32.42748100211817,
+          "median": 32.76419421014225,
+          "q75": 33.292066818764894
+        },
+        "static_floor_minus_chunk": {
+          "n": 200,
+          "q25": 1.6437150354904162,
+          "median": 2.2454647368563627,
+          "q75": 2.5869352179545686
+        }
+      }
+    },
+    {
+      "plant": "observed_persistence",
+      "N": 65536,
+      "n": 200,
+      "primary_successes": 200,
+      "primary_probability": 1.0,
+      "simultaneous_95_interval": [
+        0.9715703441844928,
+        1.0
+      ],
+      "stable_counts": {
+        "original": 200,
+        "chunk": 200,
+        "half": 200,
+        "memory": 200
+      },
+      "unresolved_counts": {
+        "original": 0,
+        "chunk": 0,
+        "half": 0,
+        "memory": 0
+      },
+      "secondary_counts_descriptive": {
+        "chunk_beats_original": 200,
+        "half_beats_chunk": 0,
+        "chunk_below_static_floor": 200,
+        "memory_beats_chunk": 200
+      },
+      "stable_only_cost_quantiles_descriptive": {
+        "original": {
+          "n": 200,
+          "q25": 412.3798898797633,
+          "median": 419.7472986781444,
+          "q75": 427.690538291947
+        },
+        "chunk": {
+          "n": 200,
+          "q25": 236.14786013015402,
+          "median": 236.2290177572172,
+          "q75": 236.3116274735818
+        },
+        "half": {
+          "n": 200,
+          "q25": 243.69731464913372,
+          "median": 243.9011074784123,
+          "q75": 244.11993163141622
+        },
+        "memory": {
+          "n": 200,
+          "q25": 203.83288977795553,
+          "median": 203.83869558902276,
+          "q75": 203.84473257707023
+        }
+      },
+      "both_stable_gap_quantiles_descriptive": {
+        "original_minus_chunk": {
+          "n": 200,
+          "q25": 176.00785202828138,
+          "median": 183.5688856187364,
+          "q75": 191.5875454097202
+        },
+        "chunk_minus_half": {
+          "n": 200,
+          "q25": -7.952435529725761,
+          "median": -7.69514306977608,
+          "q75": -7.362457517967648
+        },
+        "chunk_minus_memory": {
+          "n": 200,
+          "q25": 32.31203368156041,
+          "median": 32.39201702382155,
+          "q75": 32.47410397829493
+        },
+        "static_floor_minus_chunk": {
+          "n": 200,
+          "q25": 2.5868667687545965,
+          "median": 2.6694764851192048,
+          "q75": 2.7506341121823823
+        }
+      }
+    }
+  ],
+  "probability_note": "Eight simultaneous 95% Clopper-Pearson intervals; Bonferroni alpha=.05/8, tail=.003125; denominator200 includes all fits.",
+  "cost_note": "Cost and gap quantiles are conditional descriptive summaries of stable fits (both stable for paired differences), not unconditional means.",
+  "max_lyapunov_residual": 3.801659697773266e-16,
+  "all_ranks_full": true
+}
