@@ -1,6 +1,6 @@
 # Deployment cost by execution phase
 
-Figure 1 compares replanning at every physical step against executing two actions from the same plan. For each of 200 fitted predictors per system, both controllers experience the same 64 noise paths from zero initial state. The upper panels show mean stage cost with pointwise 95% Student t intervals across fits. The lower panels show the first paired path.
+Figure 3 compares replanning at every physical step with executing two actions from the same plan. For each of 200 fitted predictors per system, both controllers start from zero state and experience the same 64 noise paths. The upper panels show mean stage cost with pointwise 95% Student’s *t* intervals across fits. The lower panels show the first paired path.
 
 Run from this directory.
 

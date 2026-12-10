@@ -1,14 +1,15 @@
 # Execution length and static calibration
 
-Figure 2 evaluates execution lengths 1 through 10 on the same full OLS fit at prediction horizon 10. Each of the two systems has 200 fits trained on 65,536 transitions. The objective is stationary mean cost per physical step, averaged over all execution phases.
+Figure 1 compares execution lengths 1 through 10 with the globally optimal static gain. Each execution length uses a prefix of the same fitted plan at prediction horizon 10. The two systems differ in observed-state persistence, with 200 independent fits per system and 65,536 training transitions per fit. The objective is stationary mean cost per physical step, averaged over execution phases.
 
 Run from this directory.
 
 ```sh
 python plot_horizons.py
+python table.py
 ```
 
-The plot reads `summary.json` and writes Figure 2, the calibration table and plotted values in `generated/figures/`. Panel (c) shows the static oracle cost minus the two-action cost, paired within fit. The [per-fit CSV](data/controller_costs.csv) contains all 5,200 controller outcomes.
+The plot reads `summary.json` and writes Figure 1, Table 1 and the plotted values in `generated/figures/`. The two panels use separate vertical scales. Bars give pointwise 95% Student’s *t* intervals across fits. The table command independently computes the four controller rows and their paired differences from the [per-fit CSV](data/controller_costs.csv).
 
 To recompute the stationary costs, finite-time covariance predictions and matched rollouts, run
 

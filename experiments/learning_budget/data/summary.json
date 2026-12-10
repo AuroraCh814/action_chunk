@@ -1,0 +1,3472 @@
+{
+  "step": "18E",
+  "n_fit_cases": 7200,
+  "n_predictors": 14400,
+  "n_controller_outcomes": 28800,
+  "n_independent_trajectories": 800,
+  "n_system_budget_cells": 36,
+  "cells": [
+    {
+      "plant": "zero_persistence_beta_minus1",
+      "plant_index": 0,
+      "e": 0,
+      "beta": -1,
+      "N": 256,
+      "n": 200,
+      "J_static_lower": 155.66785451436263,
+      "J_static_upper": 155.6678545143627,
+      "primary_successes": 27,
+      "primary_probability": 0.135,
+      "simultaneous_95_interval": [
+        0.06917547706078896,
+        0.2275402556697177
+      ],
+      "stable_counts": {
+        "original": 200,
+        "chunk": 200,
+        "half": 200,
+        "memory": 192
+      },
+      "unresolved_counts": {
+        "original": 0,
+        "chunk": 0,
+        "half": 0,
+        "memory": 0
+      },
+      "secondary_counts_descriptive": {
+        "chunk_beats_original": 61,
+        "half_beats_chunk": 165,
+        "memory_beats_chunk": 173,
+        "chunk_below_static_lower": 0,
+        "chunk_above_static_upper": 200,
+        "Gamma_unresolved": 0,
+        "advantage_resistant": 0,
+        "advantage_removable": 61
+      },
+      "stable_only_cost_quantiles_descriptive": {
+        "original": {
+          "n": 200,
+          "q25": 157.15629580557808,
+          "median": 161.44901239828008,
+          "q75": 177.5738669648319
+        },
+        "chunk": {
+          "n": 200,
+          "q25": 163.16976514338842,
+          "median": 167.97140641901635,
+          "q75": 179.09297272983073
+        },
+        "half": {
+          "n": 200,
+          "q25": 157.66884473612828,
+          "median": 162.63550033380955,
+          "q75": 174.92239742734932
+        },
+        "memory": {
+          "n": 192,
+          "q25": 153.25067494311926,
+          "median": 154.5156709392702,
+          "q75": 160.0723979414656
+        }
+      },
+      "both_stable_gap_quantiles_descriptive": {
+        "original_minus_chunk": {
+          "n": 200,
+          "q25": -9.88357963390439,
+          "median": -5.515429690498976,
+          "q75": 2.7723717987282015
+        },
+        "chunk_minus_half": {
+          "n": 200,
+          "q25": 1.7151767384027465,
+          "median": 4.628805259588631,
+          "q75": 9.028510403184363
+        },
+        "chunk_minus_memory": {
+          "n": 192,
+          "q25": 7.727804728473664,
+          "median": 10.48982982021765,
+          "q75": 18.09075022981093
+        },
+        "static_lower_minus_chunk": {
+          "n": 200,
+          "q25": -23.425118215468096,
+          "median": -12.303551904653716,
+          "q75": -7.501910629025801
+        },
+        "static_upper_minus_chunk": {
+          "n": 200,
+          "q25": -23.42511821546804,
+          "median": -12.30355190465366,
+          "q75": -7.501910629025744
+        }
+      }
+    },
+    {
+      "plant": "zero_persistence_beta_minus1",
+      "plant_index": 0,
+      "e": 0,
+      "beta": -1,
+      "N": 512,
+      "n": 200,
+      "J_static_lower": 155.66785451436263,
+      "J_static_upper": 155.6678545143627,
+      "primary_successes": 36,
+      "primary_probability": 0.18,
+      "simultaneous_95_interval": [
+        0.10320717908111153,
+        0.2801300666304922
+      ],
+      "stable_counts": {
+        "original": 200,
+        "chunk": 200,
+        "half": 200,
+        "memory": 200
+      },
+      "unresolved_counts": {
+        "original": 0,
+        "chunk": 0,
+        "half": 0,
+        "memory": 0
+      },
+      "secondary_counts_descriptive": {
+        "chunk_beats_original": 54,
+        "half_beats_chunk": 170,
+        "memory_beats_chunk": 188,
+        "chunk_below_static_lower": 0,
+        "chunk_above_static_upper": 200,
+        "Gamma_unresolved": 0,
+        "advantage_resistant": 0,
+        "advantage_removable": 54
+      },
+      "stable_only_cost_quantiles_descriptive": {
+        "original": {
+          "n": 200,
+          "q25": 156.40494539075712,
+          "median": 159.61627564573766,
+          "q75": 165.44637690431438
+        },
+        "chunk": {
+          "n": 200,
+          "q25": 161.60127477355906,
+          "median": 163.33411147382986,
+          "q75": 168.48096217275815
+        },
+        "half": {
+          "n": 200,
+          "q25": 157.20719504601448,
+          "median": 159.70659121435602,
+          "q75": 165.6342372710411
+        },
+        "memory": {
+          "n": 200,
+          "q25": 152.88558780450612,
+          "median": 153.52693913436363,
+          "q75": 155.4244926308827
+        }
+      },
+      "both_stable_gap_quantiles_descriptive": {
+        "original_minus_chunk": {
+          "n": 200,
+          "q25": -7.622147793729752,
+          "median": -4.447927110408401,
+          "q75": 0.49503246871106654
+        },
+        "chunk_minus_half": {
+          "n": 200,
+          "q25": 1.684929387151442,
+          "median": 3.670307274552826,
+          "q75": 5.386607766782646
+        },
+        "chunk_minus_memory": {
+          "n": 200,
+          "q25": 7.915132496975978,
+          "median": 9.195070569529761,
+          "q75": 12.362993986907199
+        },
+        "static_lower_minus_chunk": {
+          "n": 200,
+          "q25": -12.81310765839551,
+          "median": -7.666256959467233,
+          "q75": -5.933420259196424
+        },
+        "static_upper_minus_chunk": {
+          "n": 200,
+          "q25": -12.813107658395452,
+          "median": -7.666256959467177,
+          "q75": -5.933420259196367
+        }
+      }
+    },
+    {
+      "plant": "zero_persistence_beta_minus1",
+      "plant_index": 0,
+      "e": 0,
+      "beta": -1,
+      "N": 1024,
+      "n": 200,
+      "J_static_lower": 155.66785451436263,
+      "J_static_upper": 155.6678545143627,
+      "primary_successes": 31,
+      "primary_probability": 0.155,
+      "simultaneous_95_interval": [
+        0.08401446412412551,
+        0.2511918107534598
+      ],
+      "stable_counts": {
+        "original": 200,
+        "chunk": 200,
+        "half": 200,
+        "memory": 200
+      },
+      "unresolved_counts": {
+        "original": 0,
+        "chunk": 0,
+        "half": 0,
+        "memory": 0
+      },
+      "secondary_counts_descriptive": {
+        "chunk_beats_original": 37,
+        "half_beats_chunk": 186,
+        "memory_beats_chunk": 197,
+        "chunk_below_static_lower": 0,
+        "chunk_above_static_upper": 200,
+        "Gamma_unresolved": 0,
+        "advantage_resistant": 0,
+        "advantage_removable": 37
+      },
+      "stable_only_cost_quantiles_descriptive": {
+        "original": {
+          "n": 200,
+          "q25": 156.27364875436325,
+          "median": 158.11270867728683,
+          "q75": 160.76513742844804
+        },
+        "chunk": {
+          "n": 200,
+          "q25": 161.24522639726084,
+          "median": 161.93849792494805,
+          "q75": 163.48670905665563
+        },
+        "half": {
+          "n": 200,
+          "q25": 157.46769478864698,
+          "median": 158.91027067272637,
+          "q75": 161.45762500163045
+        },
+        "memory": {
+          "n": 200,
+          "q25": 152.73170560787256,
+          "median": 153.03963973862957,
+          "q75": 153.80226628488666
+        }
+      },
+      "both_stable_gap_quantiles_descriptive": {
+        "original_minus_chunk": {
+          "n": 200,
+          "q25": -6.8430157242511385,
+          "median": -4.331925777633671,
+          "q75": -1.1548245403350919
+        },
+        "chunk_minus_half": {
+          "n": 200,
+          "q25": 1.9316404813717654,
+          "median": 3.2584281311296905,
+          "q75": 4.12972610418192
+        },
+        "chunk_minus_memory": {
+          "n": 200,
+          "q25": 8.12573833081629,
+          "median": 8.704876616882757,
+          "q75": 9.754346325676131
+        },
+        "static_lower_minus_chunk": {
+          "n": 200,
+          "q25": -7.8188545422930105,
+          "median": -6.270643410585421,
+          "q75": -5.5773718828982055
+        },
+        "static_upper_minus_chunk": {
+          "n": 200,
+          "q25": -7.818854542292954,
+          "median": -6.270643410585365,
+          "q75": -5.577371882898149
+        }
+      }
+    },
+    {
+      "plant": "zero_persistence_beta_minus1",
+      "plant_index": 0,
+      "e": 0,
+      "beta": -1,
+      "N": 2048,
+      "n": 200,
+      "J_static_lower": 155.66785451436263,
+      "J_static_upper": 155.6678545143627,
+      "primary_successes": 45,
+      "primary_probability": 0.225,
+      "simultaneous_95_interval": [
+        0.13922698398910843,
+        0.3307798238126799
+      ],
+      "stable_counts": {
+        "original": 200,
+        "chunk": 200,
+        "half": 200,
+        "memory": 200
+      },
+      "unresolved_counts": {
+        "original": 0,
+        "chunk": 0,
+        "half": 0,
+        "memory": 0
+      },
+      "secondary_counts_descriptive": {
+        "chunk_beats_original": 45,
+        "half_beats_chunk": 191,
+        "memory_beats_chunk": 200,
+        "chunk_below_static_lower": 0,
+        "chunk_above_static_upper": 200,
+        "Gamma_unresolved": 0,
+        "advantage_resistant": 0,
+        "advantage_removable": 45
+      },
+      "stable_only_cost_quantiles_descriptive": {
+        "original": {
+          "n": 200,
+          "q25": 156.5777385279445,
+          "median": 158.49353193230021,
+          "q75": 160.70758902171178
+        },
+        "chunk": {
+          "n": 200,
+          "q25": 161.0090194385012,
+          "median": 161.35038990959603,
+          "q75": 162.10499239484062
+        },
+        "half": {
+          "n": 200,
+          "q25": 157.12817542290804,
+          "median": 157.9874578966737,
+          "q75": 159.7877166905961
+        },
+        "memory": {
+          "n": 200,
+          "q25": 152.65170558357465,
+          "median": 152.73372113886828,
+          "q75": 152.96325114858612
+        }
+      },
+      "both_stable_gap_quantiles_descriptive": {
+        "original_minus_chunk": {
+          "n": 200,
+          "q25": -5.943166418384621,
+          "median": -3.2009554200856627,
+          "q75": -0.5688573063571312
+        },
+        "chunk_minus_half": {
+          "n": 200,
+          "q25": 2.4328284540770966,
+          "median": 3.288342704718147,
+          "q75": 3.9708169988213555
+        },
+        "chunk_minus_memory": {
+          "n": 200,
+          "q25": 8.203842623583611,
+          "median": 8.491625606285737,
+          "q75": 9.17193994591269
+        },
+        "static_lower_minus_chunk": {
+          "n": 200,
+          "q25": -6.437137880478005,
+          "median": -5.682535395233401,
+          "q75": -5.341164924138582
+        },
+        "static_upper_minus_chunk": {
+          "n": 200,
+          "q25": -6.437137880477948,
+          "median": -5.682535395233344,
+          "q75": -5.341164924138525
+        }
+      }
+    },
+    {
+      "plant": "zero_persistence_beta_minus1",
+      "plant_index": 0,
+      "e": 0,
+      "beta": -1,
+      "N": 4096,
+      "n": 200,
+      "J_static_lower": 155.66785451436263,
+      "J_static_upper": 155.6678545143627,
+      "primary_successes": 40,
+      "primary_probability": 0.2,
+      "simultaneous_95_interval": [
+        0.1190028639932238,
+        0.3028497615488627
+      ],
+      "stable_counts": {
+        "original": 200,
+        "chunk": 200,
+        "half": 200,
+        "memory": 200
+      },
+      "unresolved_counts": {
+        "original": 0,
+        "chunk": 0,
+        "half": 0,
+        "memory": 0
+      },
+      "secondary_counts_descriptive": {
+        "chunk_beats_original": 40,
+        "half_beats_chunk": 200,
+        "memory_beats_chunk": 200,
+        "chunk_below_static_lower": 0,
+        "chunk_above_static_upper": 200,
+        "Gamma_unresolved": 0,
+        "advantage_resistant": 0,
+        "advantage_removable": 40
+      },
+      "stable_only_cost_quantiles_descriptive": {
+        "original": {
+          "n": 200,
+          "q25": 157.5868283771087,
+          "median": 158.9812695727743,
+          "q75": 160.51550968608086
+        },
+        "chunk": {
+          "n": 200,
+          "q25": 160.89451916683996,
+          "median": 161.03542819865166,
+          "q75": 161.35578075121703
+        },
+        "half": {
+          "n": 200,
+          "q25": 157.14205819368715,
+          "median": 157.65004267876958,
+          "q75": 158.3618070432602
+        },
+        "memory": {
+          "n": 200,
+          "q25": 152.62086753227425,
+          "median": 152.66475955330677,
+          "q75": 152.73872031681827
+        }
+      },
+      "both_stable_gap_quantiles_descriptive": {
+        "original_minus_chunk": {
+          "n": 200,
+          "q25": -3.7819645717053234,
+          "median": -2.0976228260458356,
+          "q75": -0.4922800587168865
+        },
+        "chunk_minus_half": {
+          "n": 200,
+          "q25": 2.9176214454966356,
+          "median": 3.475225833932484,
+          "q75": 3.834448454983473
+        },
+        "chunk_minus_memory": {
+          "n": 200,
+          "q25": 8.22599486343725,
+          "median": 8.353144360245437,
+          "q75": 8.639897784870847
+        },
+        "static_lower_minus_chunk": {
+          "n": 200,
+          "q25": -5.687926236854402,
+          "median": -5.367573684289027,
+          "q75": -5.226664652477325
+        },
+        "static_upper_minus_chunk": {
+          "n": 200,
+          "q25": -5.687926236854345,
+          "median": -5.3675736842889705,
+          "q75": -5.226664652477268
+        }
+      }
+    },
+    {
+      "plant": "zero_persistence_beta_minus1",
+      "plant_index": 0,
+      "e": 0,
+      "beta": -1,
+      "N": 8192,
+      "n": 200,
+      "J_static_lower": 155.66785451436263,
+      "J_static_upper": 155.6678545143627,
+      "primary_successes": 54,
+      "primary_probability": 0.27,
+      "simultaneous_95_interval": [
+        0.17678962401570175,
+        0.3799148862344832
+      ],
+      "stable_counts": {
+        "original": 200,
+        "chunk": 200,
+        "half": 200,
+        "memory": 200
+      },
+      "unresolved_counts": {
+        "original": 0,
+        "chunk": 0,
+        "half": 0,
+        "memory": 0
+      },
+      "secondary_counts_descriptive": {
+        "chunk_beats_original": 54,
+        "half_beats_chunk": 200,
+        "memory_beats_chunk": 200,
+        "chunk_below_static_lower": 0,
+        "chunk_above_static_upper": 200,
+        "Gamma_unresolved": 0,
+        "advantage_resistant": 0,
+        "advantage_removable": 54
+      },
+      "stable_only_cost_quantiles_descriptive": {
+        "original": {
+          "n": 200,
+          "q25": 159.01798552595875,
+          "median": 159.90744563304418,
+          "q75": 160.95991838590996
+        },
+        "chunk": {
+          "n": 200,
+          "q25": 160.855518652459,
+          "median": 160.9240933348753,
+          "q75": 161.01856052291689
+        },
+        "half": {
+          "n": 200,
+          "q25": 157.0241982711148,
+          "median": 157.32225273726363,
+          "q75": 157.63556082440027
+        },
+        "memory": {
+          "n": 200,
+          "q25": 152.60542862642467,
+          "median": 152.6205442561121,
+          "q75": 152.64837658299183
+        }
+      },
+      "both_stable_gap_quantiles_descriptive": {
+        "original_minus_chunk": {
+          "n": 200,
+          "q25": -1.9563761144621736,
+          "median": -1.0133765314646297,
+          "q75": 0.09229188227744345
+        },
+        "chunk_minus_half": {
+          "n": 200,
+          "q25": 3.338147558459603,
+          "median": 3.6120206170592724,
+          "q75": 3.8702686290484465
+        },
+        "chunk_minus_memory": {
+          "n": 200,
+          "q25": 8.23728582394942,
+          "median": 8.30141195495574,
+          "q75": 8.3816086374448
+        },
+        "static_lower_minus_chunk": {
+          "n": 200,
+          "q25": -5.350706008554262,
+          "median": -5.256238820512664,
+          "q75": -5.1876641380963875
+        },
+        "static_upper_minus_chunk": {
+          "n": 200,
+          "q25": -5.350706008554205,
+          "median": -5.256238820512607,
+          "q75": -5.187664138096331
+        }
+      }
+    },
+    {
+      "plant": "zero_persistence_beta_minus1",
+      "plant_index": 0,
+      "e": 0,
+      "beta": -1,
+      "N": 16384,
+      "n": 200,
+      "J_static_lower": 155.66785451436263,
+      "J_static_upper": 155.6678545143627,
+      "primary_successes": 54,
+      "primary_probability": 0.27,
+      "simultaneous_95_interval": [
+        0.17678962401570175,
+        0.3799148862344832
+      ],
+      "stable_counts": {
+        "original": 200,
+        "chunk": 200,
+        "half": 200,
+        "memory": 200
+      },
+      "unresolved_counts": {
+        "original": 0,
+        "chunk": 0,
+        "half": 0,
+        "memory": 0
+      },
+      "secondary_counts_descriptive": {
+        "chunk_beats_original": 54,
+        "half_beats_chunk": 200,
+        "memory_beats_chunk": 200,
+        "chunk_below_static_lower": 0,
+        "chunk_above_static_upper": 200,
+        "Gamma_unresolved": 0,
+        "advantage_resistant": 0,
+        "advantage_removable": 54
+      },
+      "stable_only_cost_quantiles_descriptive": {
+        "original": {
+          "n": 200,
+          "q25": 159.5002740956253,
+          "median": 160.26735705279083,
+          "q75": 160.88025330759882
+        },
+        "chunk": {
+          "n": 200,
+          "q25": 160.84013940764552,
+          "median": 160.88275399835118,
+          "q75": 160.93644615622702
+        },
+        "half": {
+          "n": 200,
+          "q25": 157.0445530236867,
+          "median": 157.21275236982214,
+          "q75": 157.4573708750995
+        },
+        "memory": {
+          "n": 200,
+          "q25": 152.600298927472,
+          "median": 152.60583785195,
+          "q75": 152.61772278194655
+        }
+      },
+      "both_stable_gap_quantiles_descriptive": {
+        "original_minus_chunk": {
+          "n": 200,
+          "q25": -1.4309458416674659,
+          "median": -0.6342483916533155,
+          "q75": 0.050655365804416874
+        },
+        "chunk_minus_half": {
+          "n": 200,
+          "q25": 3.475101244164314,
+          "median": 3.6648936396403258,
+          "q75": 3.8154903733931747
+        },
+        "chunk_minus_memory": {
+          "n": 200,
+          "q25": 8.23711337765939,
+          "median": 8.271878589838764,
+          "q75": 8.317975066071618
+        },
+        "static_lower_minus_chunk": {
+          "n": 200,
+          "q25": -5.26859164186439,
+          "median": -5.214899483988546,
+          "q75": -5.172284893282892
+        },
+        "static_upper_minus_chunk": {
+          "n": 200,
+          "q25": -5.268591641864333,
+          "median": -5.214899483988489,
+          "q75": -5.172284893282836
+        }
+      }
+    },
+    {
+      "plant": "zero_persistence_beta_minus1",
+      "plant_index": 0,
+      "e": 0,
+      "beta": -1,
+      "N": 32768,
+      "n": 200,
+      "J_static_lower": 155.66785451436263,
+      "J_static_upper": 155.6678545143627,
+      "primary_successes": 59,
+      "primary_probability": 0.295,
+      "simultaneous_95_interval": [
+        0.1982236386880673,
+        0.4066543859318098
+      ],
+      "stable_counts": {
+        "original": 200,
+        "chunk": 200,
+        "half": 200,
+        "memory": 200
+      },
+      "unresolved_counts": {
+        "original": 0,
+        "chunk": 0,
+        "half": 0,
+        "memory": 0
+      },
+      "secondary_counts_descriptive": {
+        "chunk_beats_original": 59,
+        "half_beats_chunk": 200,
+        "memory_beats_chunk": 200,
+        "chunk_below_static_lower": 0,
+        "chunk_above_static_upper": 200,
+        "Gamma_unresolved": 0,
+        "advantage_resistant": 0,
+        "advantage_removable": 59
+      },
+      "stable_only_cost_quantiles_descriptive": {
+        "original": {
+          "n": 200,
+          "q25": 159.87991413745561,
+          "median": 160.47116607488658,
+          "q75": 160.87615564956064
+        },
+        "chunk": {
+          "n": 200,
+          "q25": 160.82944709103708,
+          "median": 160.85500344950384,
+          "q75": 160.89130969642414
+        },
+        "half": {
+          "n": 200,
+          "q25": 157.04560824718646,
+          "median": 157.15442028181627,
+          "q75": 157.33099494742123
+        },
+        "memory": {
+          "n": 200,
+          "q25": 152.5977139531975,
+          "median": 152.6016318650374,
+          "q75": 152.6070793378974
+        }
+      },
+      "both_stable_gap_quantiles_descriptive": {
+        "original_minus_chunk": {
+          "n": 200,
+          "q25": -1.0188284077473213,
+          "median": -0.37387708057619307,
+          "q75": 0.05266808288058655
+        },
+        "chunk_minus_half": {
+          "n": 200,
+          "q25": 3.558627730680236,
+          "median": 3.6947135523056573,
+          "q75": 3.7859457832109698
+        },
+        "chunk_minus_memory": {
+          "n": 200,
+          "q25": 8.22783984295043,
+          "median": 8.252542928533941,
+          "q75": 8.290941888203356
+        },
+        "static_lower_minus_chunk": {
+          "n": 200,
+          "q25": -5.223455182061521,
+          "median": -5.187148935141224,
+          "q75": -5.161592576674451
+        },
+        "static_upper_minus_chunk": {
+          "n": 200,
+          "q25": -5.223455182061464,
+          "median": -5.187148935141167,
+          "q75": -5.161592576674394
+        }
+      }
+    },
+    {
+      "plant": "zero_persistence_beta_minus1",
+      "plant_index": 0,
+      "e": 0,
+      "beta": -1,
+      "N": 65536,
+      "n": 200,
+      "J_static_lower": 155.66785451436263,
+      "J_static_upper": 155.6678545143627,
+      "primary_successes": 50,
+      "primary_probability": 0.25,
+      "simultaneous_95_interval": [
+        0.1599242638217862,
+        0.3582452602078399
+      ],
+      "stable_counts": {
+        "original": 200,
+        "chunk": 200,
+        "half": 200,
+        "memory": 200
+      },
+      "unresolved_counts": {
+        "original": 0,
+        "chunk": 0,
+        "half": 0,
+        "memory": 0
+      },
+      "secondary_counts_descriptive": {
+        "chunk_beats_original": 50,
+        "half_beats_chunk": 200,
+        "memory_beats_chunk": 200,
+        "chunk_below_static_lower": 0,
+        "chunk_above_static_upper": 200,
+        "Gamma_unresolved": 0,
+        "advantage_resistant": 0,
+        "advantage_removable": 50
+      },
+      "stable_only_cost_quantiles_descriptive": {
+        "original": {
+          "n": 200,
+          "q25": 160.16671408493707,
+          "median": 160.47651471467958,
+          "q75": 160.82329156255292
+        },
+        "chunk": {
+          "n": 200,
+          "q25": 160.83069567962244,
+          "median": 160.84488559465504,
+          "q75": 160.86341015928178
+        },
+        "half": {
+          "n": 200,
+          "q25": 157.05930794783262,
+          "median": 157.15292602905112,
+          "q75": 157.24250597174378
+        },
+        "memory": {
+          "n": 200,
+          "q25": 152.59544357166277,
+          "median": 152.59742859085117,
+          "q75": 152.6003813176364
+        }
+      },
+      "both_stable_gap_quantiles_descriptive": {
+        "original_minus_chunk": {
+          "n": 200,
+          "q25": -0.6967852787045956,
+          "median": -0.36528503064921836,
+          "q75": -0.0024244853041821557
+        },
+        "chunk_minus_half": {
+          "n": 200,
+          "q25": 3.621931917700941,
+          "median": 3.696588671988195,
+          "q75": 3.772423272970819
+        },
+        "chunk_minus_memory": {
+          "n": 200,
+          "q25": 8.231640134562,
+          "median": 8.246478679387153,
+          "q75": 8.263258697963998
+        },
+        "static_lower_minus_chunk": {
+          "n": 200,
+          "q25": -5.195555644919139,
+          "median": -5.177031080292409,
+          "q75": -5.162841165259813
+        },
+        "static_upper_minus_chunk": {
+          "n": 200,
+          "q25": -5.195555644919082,
+          "median": -5.177031080292352,
+          "q75": -5.162841165259756
+        }
+      }
+    },
+    {
+      "plant": "zero_persistence_beta_plus1",
+      "plant_index": 1,
+      "e": 0,
+      "beta": 1,
+      "N": 256,
+      "n": 200,
+      "J_static_lower": 146.56108530328953,
+      "J_static_upper": 146.5610853032896,
+      "primary_successes": 69,
+      "primary_probability": 0.345,
+      "simultaneous_95_interval": [
+        0.24215802048354063,
+        0.459078930407187
+      ],
+      "stable_counts": {
+        "original": 199,
+        "chunk": 200,
+        "half": 200,
+        "memory": 199
+      },
+      "unresolved_counts": {
+        "original": 0,
+        "chunk": 0,
+        "half": 0,
+        "memory": 0
+      },
+      "secondary_counts_descriptive": {
+        "chunk_beats_original": 85,
+        "half_beats_chunk": 182,
+        "memory_beats_chunk": 193,
+        "chunk_below_static_lower": 0,
+        "chunk_above_static_upper": 200,
+        "Gamma_unresolved": 0,
+        "advantage_resistant": 0,
+        "advantage_removable": 85
+      },
+      "stable_only_cost_quantiles_descriptive": {
+        "original": {
+          "n": 199,
+          "q25": 149.22986873587865,
+          "median": 156.2616995077557,
+          "q75": 171.6952365478572
+        },
+        "chunk": {
+          "n": 200,
+          "q25": 154.61731258987353,
+          "median": 159.34859599292912,
+          "q75": 169.54173759622375
+        },
+        "half": {
+          "n": 200,
+          "q25": 147.2265413730462,
+          "median": 149.47710875006007,
+          "q75": 157.90836658315231
+        },
+        "memory": {
+          "n": 199,
+          "q25": 141.66250225667437,
+          "median": 142.78208391104832,
+          "q75": 145.79086109175137
+        }
+      },
+      "both_stable_gap_quantiles_descriptive": {
+        "original_minus_chunk": {
+          "n": 199,
+          "q25": -11.245348633417606,
+          "median": -2.4153078803017536,
+          "q75": 8.638627809663362
+        },
+        "chunk_minus_half": {
+          "n": 200,
+          "q25": 4.099757895739785,
+          "median": 7.407539789527519,
+          "q75": 14.48822530013313
+        },
+        "chunk_minus_memory": {
+          "n": 199,
+          "q25": 11.592867366259938,
+          "median": 15.452465822338183,
+          "q75": 21.25328832283374
+        },
+        "static_lower_minus_chunk": {
+          "n": 200,
+          "q25": -22.98065229293421,
+          "median": -12.78751068963959,
+          "q75": -8.056227286583997
+        },
+        "static_upper_minus_chunk": {
+          "n": 200,
+          "q25": -22.980652292934153,
+          "median": -12.787510689639532,
+          "q75": -8.05622728658394
+        }
+      }
+    },
+    {
+      "plant": "zero_persistence_beta_plus1",
+      "plant_index": 1,
+      "e": 0,
+      "beta": 1,
+      "N": 512,
+      "n": 200,
+      "J_static_lower": 146.56108530328953,
+      "J_static_upper": 146.5610853032896,
+      "primary_successes": 94,
+      "primary_probability": 0.47,
+      "simultaneous_95_interval": [
+        0.3574092734523006,
+        0.5847629203860853
+      ],
+      "stable_counts": {
+        "original": 200,
+        "chunk": 200,
+        "half": 200,
+        "memory": 200
+      },
+      "unresolved_counts": {
+        "original": 0,
+        "chunk": 0,
+        "half": 0,
+        "memory": 0
+      },
+      "secondary_counts_descriptive": {
+        "chunk_beats_original": 96,
+        "half_beats_chunk": 191,
+        "memory_beats_chunk": 200,
+        "chunk_below_static_lower": 0,
+        "chunk_above_static_upper": 200,
+        "Gamma_unresolved": 0,
+        "advantage_resistant": 0,
+        "advantage_removable": 96
+      },
+      "stable_only_cost_quantiles_descriptive": {
+        "original": {
+          "n": 200,
+          "q25": 148.9779727207429,
+          "median": 153.6553142936824,
+          "q75": 163.97425826849096
+        },
+        "chunk": {
+          "n": 200,
+          "q25": 153.3621898874111,
+          "median": 154.9974943063374,
+          "q75": 157.81501646386806
+        },
+        "half": {
+          "n": 200,
+          "q25": 146.9140279171783,
+          "median": 148.4960904940276,
+          "q75": 151.5515972700631
+        },
+        "memory": {
+          "n": 200,
+          "q25": 141.2229427490874,
+          "median": 141.64634846550007,
+          "q75": 142.4500305191528
+        }
+      },
+      "both_stable_gap_quantiles_descriptive": {
+        "original_minus_chunk": {
+          "n": 200,
+          "q25": -8.390772436336398,
+          "median": -1.3665826637768248,
+          "q75": 8.484586641299394
+        },
+        "chunk_minus_half": {
+          "n": 200,
+          "q25": 4.023303706538762,
+          "median": 5.684269122045023,
+          "q75": 8.099684602417248
+        },
+        "chunk_minus_memory": {
+          "n": 200,
+          "q25": 11.660035105662644,
+          "median": 12.800973637290099,
+          "q75": 15.51180608149668
+        },
+        "static_lower_minus_chunk": {
+          "n": 200,
+          "q25": -11.253931160578517,
+          "median": -8.436409003047856,
+          "q75": -6.801104584121568
+        },
+        "static_upper_minus_chunk": {
+          "n": 200,
+          "q25": -11.25393116057846,
+          "median": -8.4364090030478,
+          "q75": -6.801104584121511
+        }
+      }
+    },
+    {
+      "plant": "zero_persistence_beta_plus1",
+      "plant_index": 1,
+      "e": 0,
+      "beta": 1,
+      "N": 1024,
+      "n": 200,
+      "J_static_lower": 146.56108530328953,
+      "J_static_upper": 146.5610853032896,
+      "primary_successes": 130,
+      "primary_probability": 0.65,
+      "simultaneous_95_interval": [
+        0.5357509117256586,
+        0.7533755673973959
+      ],
+      "stable_counts": {
+        "original": 200,
+        "chunk": 200,
+        "half": 200,
+        "memory": 200
+      },
+      "unresolved_counts": {
+        "original": 0,
+        "chunk": 0,
+        "half": 0,
+        "memory": 0
+      },
+      "secondary_counts_descriptive": {
+        "chunk_beats_original": 130,
+        "half_beats_chunk": 199,
+        "memory_beats_chunk": 200,
+        "chunk_below_static_lower": 0,
+        "chunk_above_static_upper": 200,
+        "Gamma_unresolved": 0,
+        "advantage_resistant": 0,
+        "advantage_removable": 130
+      },
+      "stable_only_cost_quantiles_descriptive": {
+        "original": {
+          "n": 200,
+          "q25": 151.14670339101886,
+          "median": 157.57127446490318,
+          "q75": 162.74193883143695
+        },
+        "chunk": {
+          "n": 200,
+          "q25": 152.71771839547733,
+          "median": 153.3280112709885,
+          "q75": 154.51448328340103
+        },
+        "half": {
+          "n": 200,
+          "q25": 146.90913784539748,
+          "median": 147.38588982738125,
+          "q75": 148.9242852326479
+        },
+        "memory": {
+          "n": 200,
+          "q25": 141.12198559227477,
+          "median": 141.2942091752522,
+          "q75": 141.71413234059898
+        }
+      },
+      "both_stable_gap_quantiles_descriptive": {
+        "original_minus_chunk": {
+          "n": 200,
+          "q25": -2.7205618567927345,
+          "median": 4.366081254175512,
+          "q75": 9.751237791355862
+        },
+        "chunk_minus_half": {
+          "n": 200,
+          "q25": 4.569490221281946,
+          "median": 5.597596661240459,
+          "q75": 6.443323560431004
+        },
+        "chunk_minus_memory": {
+          "n": 200,
+          "q25": 11.403558883979635,
+          "median": 11.838600195854198,
+          "q75": 12.952164377257724
+        },
+        "static_lower_minus_chunk": {
+          "n": 200,
+          "q25": -7.953397980111518,
+          "median": -6.766925967698953,
+          "q75": -6.156633092187803
+        },
+        "static_upper_minus_chunk": {
+          "n": 200,
+          "q25": -7.953397980111461,
+          "median": -6.766925967698896,
+          "q75": -6.156633092187747
+        }
+      }
+    },
+    {
+      "plant": "zero_persistence_beta_plus1",
+      "plant_index": 1,
+      "e": 0,
+      "beta": 1,
+      "N": 2048,
+      "n": 200,
+      "J_static_lower": 146.56108530328953,
+      "J_static_upper": 146.5610853032896,
+      "primary_successes": 164,
+      "primary_probability": 0.82,
+      "simultaneous_95_interval": [
+        0.7198699333695078,
+        0.8967928209188885
+      ],
+      "stable_counts": {
+        "original": 200,
+        "chunk": 200,
+        "half": 200,
+        "memory": 200
+      },
+      "unresolved_counts": {
+        "original": 0,
+        "chunk": 0,
+        "half": 0,
+        "memory": 0
+      },
+      "secondary_counts_descriptive": {
+        "chunk_beats_original": 164,
+        "half_beats_chunk": 199,
+        "memory_beats_chunk": 200,
+        "chunk_below_static_lower": 0,
+        "chunk_above_static_upper": 200,
+        "Gamma_unresolved": 0,
+        "advantage_resistant": 0,
+        "advantage_removable": 164
+      },
+      "stable_only_cost_quantiles_descriptive": {
+        "original": {
+          "n": 200,
+          "q25": 154.45939225093485,
+          "median": 158.82417634978128,
+          "q75": 163.0520055271824
+        },
+        "chunk": {
+          "n": 200,
+          "q25": 152.57433643108044,
+          "median": 152.83545583570782,
+          "q75": 153.30709497856265
+        },
+        "half": {
+          "n": 200,
+          "q25": 146.87447350198383,
+          "median": 147.23393429513177,
+          "q75": 147.8995727304174
+        },
+        "memory": {
+          "n": 200,
+          "q25": 141.04940024041957,
+          "median": 141.11784258484215,
+          "q75": 141.24859969551127
+        }
+      },
+      "both_stable_gap_quantiles_descriptive": {
+        "original_minus_chunk": {
+          "n": 200,
+          "q25": 1.6620865067009092,
+          "median": 6.013251303407301,
+          "q75": 10.0906046139769
+        },
+        "chunk_minus_half": {
+          "n": 200,
+          "q25": 4.880196200083589,
+          "median": 5.504101615135667,
+          "q75": 6.118949294567834
+        },
+        "chunk_minus_memory": {
+          "n": 200,
+          "q25": 11.461404820864963,
+          "median": 11.65539459654724,
+          "q75": 12.1179144036402
+        },
+        "static_lower_minus_chunk": {
+          "n": 200,
+          "q25": -6.746009675273129,
+          "median": -6.274370532418274,
+          "q75": -6.013251127790923
+        },
+        "static_upper_minus_chunk": {
+          "n": 200,
+          "q25": -6.746009675273072,
+          "median": -6.274370532418217,
+          "q75": -6.013251127790866
+        }
+      }
+    },
+    {
+      "plant": "zero_persistence_beta_plus1",
+      "plant_index": 1,
+      "e": 0,
+      "beta": 1,
+      "N": 4096,
+      "n": 200,
+      "J_static_lower": 146.56108530328953,
+      "J_static_upper": 146.5610853032896,
+      "primary_successes": 188,
+      "primary_probability": 0.94,
+      "simultaneous_95_interval": [
+        0.8670993257451391,
+        0.9802869864111965
+      ],
+      "stable_counts": {
+        "original": 200,
+        "chunk": 200,
+        "half": 200,
+        "memory": 200
+      },
+      "unresolved_counts": {
+        "original": 0,
+        "chunk": 0,
+        "half": 0,
+        "memory": 0
+      },
+      "secondary_counts_descriptive": {
+        "chunk_beats_original": 188,
+        "half_beats_chunk": 200,
+        "memory_beats_chunk": 200,
+        "chunk_below_static_lower": 0,
+        "chunk_above_static_upper": 200,
+        "Gamma_unresolved": 0,
+        "advantage_resistant": 0,
+        "advantage_removable": 188
+      },
+      "stable_only_cost_quantiles_descriptive": {
+        "original": {
+          "n": 200,
+          "q25": 157.28395934531156,
+          "median": 160.32138603746802,
+          "q75": 163.13494025609708
+        },
+        "chunk": {
+          "n": 200,
+          "q25": 152.51201976489224,
+          "median": 152.61451827895155,
+          "q75": 152.81024629274583
+        },
+        "half": {
+          "n": 200,
+          "q25": 146.86929184088456,
+          "median": 147.0827707029655,
+          "q75": 147.42450197381135
+        },
+        "memory": {
+          "n": 200,
+          "q25": 141.01868161658288,
+          "median": 141.04732836493815,
+          "q75": 141.1052974467399
+        }
+      },
+      "both_stable_gap_quantiles_descriptive": {
+        "original_minus_chunk": {
+          "n": 200,
+          "q25": 4.764852103310446,
+          "median": 7.689152266379352,
+          "q75": 10.369668984934037
+        },
+        "chunk_minus_half": {
+          "n": 200,
+          "q25": 5.117971390841085,
+          "median": 5.506762018815365,
+          "q75": 5.923439130336746
+        },
+        "chunk_minus_memory": {
+          "n": 200,
+          "q25": 11.449416968782522,
+          "median": 11.563341424359493,
+          "q75": 11.743695933098145
+        },
+        "static_lower_minus_chunk": {
+          "n": 200,
+          "q25": -6.249160989456307,
+          "median": -6.0534329756620195,
+          "q75": -5.950934461602721
+        },
+        "static_upper_minus_chunk": {
+          "n": 200,
+          "q25": -6.24916098945625,
+          "median": -6.053432975661963,
+          "q75": -5.950934461602664
+        }
+      }
+    },
+    {
+      "plant": "zero_persistence_beta_plus1",
+      "plant_index": 1,
+      "e": 0,
+      "beta": 1,
+      "N": 8192,
+      "n": 200,
+      "J_static_lower": 146.56108530328953,
+      "J_static_upper": 146.5610853032896,
+      "primary_successes": 200,
+      "primary_probability": 1.0,
+      "simultaneous_95_interval": [
+        0.9642911646445699,
+        1.0
+      ],
+      "stable_counts": {
+        "original": 200,
+        "chunk": 200,
+        "half": 200,
+        "memory": 200
+      },
+      "unresolved_counts": {
+        "original": 0,
+        "chunk": 0,
+        "half": 0,
+        "memory": 0
+      },
+      "secondary_counts_descriptive": {
+        "chunk_beats_original": 200,
+        "half_beats_chunk": 200,
+        "memory_beats_chunk": 200,
+        "chunk_below_static_lower": 0,
+        "chunk_above_static_upper": 200,
+        "Gamma_unresolved": 0,
+        "advantage_resistant": 0,
+        "advantage_removable": 200
+      },
+      "stable_only_cost_quantiles_descriptive": {
+        "original": {
+          "n": 200,
+          "q25": 159.09469376757986,
+          "median": 161.0547652512322,
+          "q75": 162.72710118142416
+        },
+        "chunk": {
+          "n": 200,
+          "q25": 152.49523942896718,
+          "median": 152.56810421792557,
+          "q75": 152.66624816279864
+        },
+        "half": {
+          "n": 200,
+          "q25": 146.8953765509934,
+          "median": 147.0190617538148,
+          "q75": 147.20432817971306
+        },
+        "memory": {
+          "n": 200,
+          "q25": 141.00423506714887,
+          "median": 141.01708117804588,
+          "q75": 141.04333663385472
+        }
+      },
+      "both_stable_gap_quantiles_descriptive": {
+        "original_minus_chunk": {
+          "n": 200,
+          "q25": 6.615622189228489,
+          "median": 8.432068121807902,
+          "q75": 10.031292054801582
+        },
+        "chunk_minus_half": {
+          "n": 200,
+          "q25": 5.29383596952875,
+          "median": 5.552929894929747,
+          "q75": 5.769423330571456
+        },
+        "chunk_minus_memory": {
+          "n": 200,
+          "q25": 11.477589516110257,
+          "median": 11.543267360541918,
+          "q75": 11.647522808906217
+        },
+        "static_lower_minus_chunk": {
+          "n": 200,
+          "q25": -6.105162859509093,
+          "median": -6.007018914636021,
+          "q75": -5.934154125677637
+        },
+        "static_upper_minus_chunk": {
+          "n": 200,
+          "q25": -6.105162859509036,
+          "median": -6.007018914635964,
+          "q75": -5.93415412567758
+        }
+      }
+    },
+    {
+      "plant": "zero_persistence_beta_plus1",
+      "plant_index": 1,
+      "e": 0,
+      "beta": 1,
+      "N": 16384,
+      "n": 200,
+      "J_static_lower": 146.56108530328953,
+      "J_static_upper": 146.5610853032896,
+      "primary_successes": 200,
+      "primary_probability": 1.0,
+      "simultaneous_95_interval": [
+        0.9642911646445699,
+        1.0
+      ],
+      "stable_counts": {
+        "original": 200,
+        "chunk": 200,
+        "half": 200,
+        "memory": 200
+      },
+      "unresolved_counts": {
+        "original": 0,
+        "chunk": 0,
+        "half": 0,
+        "memory": 0
+      },
+      "secondary_counts_descriptive": {
+        "chunk_beats_original": 200,
+        "half_beats_chunk": 200,
+        "memory_beats_chunk": 200,
+        "chunk_below_static_lower": 0,
+        "chunk_above_static_upper": 200,
+        "Gamma_unresolved": 0,
+        "advantage_resistant": 0,
+        "advantage_removable": 200
+      },
+      "stable_only_cost_quantiles_descriptive": {
+        "original": {
+          "n": 200,
+          "q25": 160.23180174292833,
+          "median": 161.47845536667126,
+          "q75": 162.53126304050753
+        },
+        "chunk": {
+          "n": 200,
+          "q25": 152.50868350372008,
+          "median": 152.57279947498353,
+          "q75": 152.6457813163991
+        },
+        "half": {
+          "n": 200,
+          "q25": 146.90844278480918,
+          "median": 146.98501759988056,
+          "q75": 147.09099002182325
+        },
+        "memory": {
+          "n": 200,
+          "q25": 140.99592472852714,
+          "median": 141.00302229463517,
+          "q75": 141.01515129258738
+        }
+      },
+      "both_stable_gap_quantiles_descriptive": {
+        "original_minus_chunk": {
+          "n": 200,
+          "q25": 7.743854988995629,
+          "median": 8.87140909608469,
+          "q75": 9.864561375431954
+        },
+        "chunk_minus_half": {
+          "n": 200,
+          "q25": 5.432396588941607,
+          "median": 5.603121681175409,
+          "q75": 5.721901225196476
+        },
+        "chunk_minus_memory": {
+          "n": 200,
+          "q25": 11.51136229922274,
+          "median": 11.566540875056262,
+          "q75": 11.636142082208004
+        },
+        "static_lower_minus_chunk": {
+          "n": 200,
+          "q25": -6.084696013109564,
+          "median": -6.011714171693981,
+          "q75": -5.947598200430555
+        },
+        "static_upper_minus_chunk": {
+          "n": 200,
+          "q25": -6.084696013109507,
+          "median": -6.011714171693924,
+          "q75": -5.947598200430498
+        }
+      }
+    },
+    {
+      "plant": "zero_persistence_beta_plus1",
+      "plant_index": 1,
+      "e": 0,
+      "beta": 1,
+      "N": 32768,
+      "n": 200,
+      "J_static_lower": 146.56108530328953,
+      "J_static_upper": 146.5610853032896,
+      "primary_successes": 200,
+      "primary_probability": 1.0,
+      "simultaneous_95_interval": [
+        0.9642911646445699,
+        1.0
+      ],
+      "stable_counts": {
+        "original": 200,
+        "chunk": 200,
+        "half": 200,
+        "memory": 200
+      },
+      "unresolved_counts": {
+        "original": 0,
+        "chunk": 0,
+        "half": 0,
+        "memory": 0
+      },
+      "secondary_counts_descriptive": {
+        "chunk_beats_original": 200,
+        "half_beats_chunk": 200,
+        "memory_beats_chunk": 200,
+        "chunk_below_static_lower": 0,
+        "chunk_above_static_upper": 200,
+        "Gamma_unresolved": 0,
+        "advantage_resistant": 0,
+        "advantage_removable": 200
+      },
+      "stable_only_cost_quantiles_descriptive": {
+        "original": {
+          "n": 200,
+          "q25": 160.92749897514318,
+          "median": 161.7296666999878,
+          "q75": 162.48261839400158
+        },
+        "chunk": {
+          "n": 200,
+          "q25": 152.53339034157514,
+          "median": 152.56770811038234,
+          "q75": 152.60701812323532
+        },
+        "half": {
+          "n": 200,
+          "q25": 146.91174037464884,
+          "median": 146.96573593355322,
+          "q75": 147.02967271709292
+        },
+        "memory": {
+          "n": 200,
+          "q25": 140.9925852285763,
+          "median": 140.99705590976401,
+          "q75": 141.00162130000942
+        }
+      },
+      "both_stable_gap_quantiles_descriptive": {
+        "original_minus_chunk": {
+          "n": 200,
+          "q25": 8.388972475249709,
+          "median": 9.146724249941954,
+          "q75": 9.879130795847303
+        },
+        "chunk_minus_half": {
+          "n": 200,
+          "q25": 5.5051286938149175,
+          "median": 5.597157321302376,
+          "q75": 5.694866498152635
+        },
+        "chunk_minus_memory": {
+          "n": 200,
+          "q25": 11.534582329072897,
+          "median": 11.568608807965674,
+          "q75": 11.61031574684965
+        },
+        "static_lower_minus_chunk": {
+          "n": 200,
+          "q25": -6.045932819945797,
+          "median": -6.006622807092825,
+          "q75": -5.9723050382856115
+        },
+        "static_upper_minus_chunk": {
+          "n": 200,
+          "q25": -6.04593281994574,
+          "median": -6.006622807092768,
+          "q75": -5.972305038285555
+        }
+      }
+    },
+    {
+      "plant": "zero_persistence_beta_plus1",
+      "plant_index": 1,
+      "e": 0,
+      "beta": 1,
+      "N": 65536,
+      "n": 200,
+      "J_static_lower": 146.56108530328953,
+      "J_static_upper": 146.5610853032896,
+      "primary_successes": 200,
+      "primary_probability": 1.0,
+      "simultaneous_95_interval": [
+        0.9642911646445699,
+        1.0
+      ],
+      "stable_counts": {
+        "original": 200,
+        "chunk": 200,
+        "half": 200,
+        "memory": 200
+      },
+      "unresolved_counts": {
+        "original": 0,
+        "chunk": 0,
+        "half": 0,
+        "memory": 0
+      },
+      "secondary_counts_descriptive": {
+        "chunk_beats_original": 200,
+        "half_beats_chunk": 200,
+        "memory_beats_chunk": 200,
+        "chunk_below_static_lower": 0,
+        "chunk_above_static_upper": 200,
+        "Gamma_unresolved": 0,
+        "advantage_resistant": 0,
+        "advantage_removable": 200
+      },
+      "stable_only_cost_quantiles_descriptive": {
+        "original": {
+          "n": 200,
+          "q25": 161.3116562017747,
+          "median": 161.8410595975246,
+          "q75": 162.41906029422364
+        },
+        "chunk": {
+          "n": 200,
+          "q25": 152.54496127229078,
+          "median": 152.570489280851,
+          "q75": 152.5973721082322
+        },
+        "half": {
+          "n": 200,
+          "q25": 146.91608719927146,
+          "median": 146.9573921811099,
+          "q75": 146.99818878121874
+        },
+        "memory": {
+          "n": 200,
+          "q25": 140.99161957435666,
+          "median": 140.99432478514314,
+          "q75": 140.99809016024
+        }
+      },
+      "both_stable_gap_quantiles_descriptive": {
+        "original_minus_chunk": {
+          "n": 200,
+          "q25": 8.773841658093907,
+          "median": 9.284103987363935,
+          "q75": 9.812644815365687
+        },
+        "chunk_minus_half": {
+          "n": 200,
+          "q25": 5.55093097162807,
+          "median": 5.608873924377306,
+          "q75": 5.674816781948046
+        },
+        "chunk_minus_memory": {
+          "n": 200,
+          "q25": 11.551467642913217,
+          "median": 11.575472667406586,
+          "q75": 11.59975305660786
+        },
+        "static_lower_minus_chunk": {
+          "n": 200,
+          "q25": -6.0362868049426766,
+          "median": -6.00940397756149,
+          "q75": -5.983875969001261
+        },
+        "static_upper_minus_chunk": {
+          "n": 200,
+          "q25": -6.03628680494262,
+          "median": -6.009403977561433,
+          "q75": -5.983875969001204
+        }
+      }
+    },
+    {
+      "plant": "persistence_beta_minus1",
+      "plant_index": 2,
+      "e": 0.3333333333333333,
+      "beta": -1,
+      "N": 256,
+      "n": 200,
+      "J_static_lower": 251.33395183490308,
+      "J_static_upper": 251.33395183490313,
+      "primary_successes": 18,
+      "primary_probability": 0.09,
+      "simultaneous_95_interval": [
+        0.03799276961342077,
+        0.17219512396454775
+      ],
+      "stable_counts": {
+        "original": 182,
+        "chunk": 187,
+        "half": 198,
+        "memory": 188
+      },
+      "unresolved_counts": {
+        "original": 0,
+        "chunk": 0,
+        "half": 0,
+        "memory": 0
+      },
+      "secondary_counts_descriptive": {
+        "chunk_beats_original": 96,
+        "half_beats_chunk": 142,
+        "memory_beats_chunk": 164,
+        "chunk_below_static_lower": 18,
+        "chunk_above_static_upper": 169,
+        "Gamma_unresolved": 0,
+        "advantage_resistant": 18,
+        "advantage_removable": 78
+      },
+      "stable_only_cost_quantiles_descriptive": {
+        "original": {
+          "n": 182,
+          "q25": 265.85717170751764,
+          "median": 304.83020735024525,
+          "q75": 399.5444079278687
+        },
+        "chunk": {
+          "n": 187,
+          "q25": 257.90279400707635,
+          "median": 278.4871083004307,
+          "q75": 366.3841265613005
+        },
+        "half": {
+          "n": 198,
+          "q25": 253.57097997750276,
+          "median": 261.1015474747782,
+          "q75": 324.4813045453957
+        },
+        "memory": {
+          "n": 188,
+          "q25": 220.94154134032118,
+          "median": 226.79491465632057,
+          "q75": 248.617272700518
+        }
+      },
+      "both_stable_gap_quantiles_descriptive": {
+        "original_minus_chunk": {
+          "n": 179,
+          "q25": -22.54111550395406,
+          "median": 5.346822077493357,
+          "q75": 76.71631187457444
+        },
+        "chunk_minus_half": {
+          "n": 187,
+          "q25": 0.13049400809155998,
+          "median": 6.131142230712385,
+          "q75": 52.690761859743546
+        },
+        "chunk_minus_memory": {
+          "n": 179,
+          "q25": 28.06125961176042,
+          "median": 41.84127480743234,
+          "q75": 86.28502493856824
+        },
+        "static_lower_minus_chunk": {
+          "n": 187,
+          "q25": -115.05017472639744,
+          "median": -27.153156465527616,
+          "q75": -6.568842172173277
+        },
+        "static_upper_minus_chunk": {
+          "n": 187,
+          "q25": -115.05017472639739,
+          "median": -27.15315646552756,
+          "q75": -6.56884217217322
+        }
+      }
+    },
+    {
+      "plant": "persistence_beta_minus1",
+      "plant_index": 2,
+      "e": 0.3333333333333333,
+      "beta": -1,
+      "N": 512,
+      "n": 200,
+      "J_static_lower": 251.33395183490308,
+      "J_static_upper": 251.33395183490313,
+      "primary_successes": 32,
+      "primary_probability": 0.16,
+      "simultaneous_95_interval": [
+        0.08779939196692439,
+        0.2570316803668382
+      ],
+      "stable_counts": {
+        "original": 198,
+        "chunk": 198,
+        "half": 200,
+        "memory": 199
+      },
+      "unresolved_counts": {
+        "original": 0,
+        "chunk": 0,
+        "half": 0,
+        "memory": 0
+      },
+      "secondary_counts_descriptive": {
+        "chunk_beats_original": 115,
+        "half_beats_chunk": 140,
+        "memory_beats_chunk": 187,
+        "chunk_below_static_lower": 33,
+        "chunk_above_static_upper": 165,
+        "Gamma_unresolved": 0,
+        "advantage_resistant": 33,
+        "advantage_removable": 82
+      },
+      "stable_only_cost_quantiles_descriptive": {
+        "original": {
+          "n": 198,
+          "q25": 266.5060683013531,
+          "median": 301.452467334763,
+          "q75": 358.10942155277746
+        },
+        "chunk": {
+          "n": 198,
+          "q25": 252.89486336509452,
+          "median": 265.04385809968323,
+          "q75": 301.81827737407014
+        },
+        "half": {
+          "n": 200,
+          "q25": 252.09125282491493,
+          "median": 256.2710615744063,
+          "q75": 288.47368217103445
+        },
+        "memory": {
+          "n": 199,
+          "q25": 219.60778195058,
+          "median": 221.06332811998664,
+          "q75": 233.0349685411121
+        }
+      },
+      "both_stable_gap_quantiles_descriptive": {
+        "original_minus_chunk": {
+          "n": 197,
+          "q25": -24.752926613330487,
+          "median": 14.798885478998443,
+          "q75": 89.27969263013637
+        },
+        "chunk_minus_half": {
+          "n": 198,
+          "q25": -1.4309784155190286,
+          "median": 4.5233335101329715,
+          "q75": 25.008255103441442
+        },
+        "chunk_minus_memory": {
+          "n": 197,
+          "q25": 30.436337086884805,
+          "median": 40.38762178256235,
+          "q75": 71.28250988386122
+        },
+        "static_lower_minus_chunk": {
+          "n": 198,
+          "q25": -50.484325539167074,
+          "median": -13.709906264780159,
+          "q75": -1.560911530191433
+        },
+        "static_upper_minus_chunk": {
+          "n": 198,
+          "q25": -50.48432553916702,
+          "median": -13.709906264780102,
+          "q75": -1.560911530191376
+        }
+      }
+    },
+    {
+      "plant": "persistence_beta_minus1",
+      "plant_index": 2,
+      "e": 0.3333333333333333,
+      "beta": -1,
+      "N": 1024,
+      "n": 200,
+      "J_static_lower": 251.33395183490308,
+      "J_static_upper": 251.33395183490313,
+      "primary_successes": 62,
+      "primary_probability": 0.31,
+      "simultaneous_95_interval": [
+        0.21126013589724735,
+        0.42252410446384897
+      ],
+      "stable_counts": {
+        "original": 200,
+        "chunk": 200,
+        "half": 200,
+        "memory": 200
+      },
+      "unresolved_counts": {
+        "original": 0,
+        "chunk": 0,
+        "half": 0,
+        "memory": 0
+      },
+      "secondary_counts_descriptive": {
+        "chunk_beats_original": 143,
+        "half_beats_chunk": 125,
+        "memory_beats_chunk": 198,
+        "chunk_below_static_lower": 63,
+        "chunk_above_static_upper": 137,
+        "Gamma_unresolved": 0,
+        "advantage_resistant": 63,
+        "advantage_removable": 80
+      },
+      "stable_only_cost_quantiles_descriptive": {
+        "original": {
+          "n": 200,
+          "q25": 263.93315118509423,
+          "median": 303.9266759170606,
+          "q75": 354.2317621335349
+        },
+        "chunk": {
+          "n": 200,
+          "q25": 250.33408157055874,
+          "median": 255.78295972113864,
+          "q75": 269.08073319005075
+        },
+        "half": {
+          "n": 200,
+          "q25": 251.76507292260337,
+          "median": 253.3729586826037,
+          "q75": 259.17553775215555
+        },
+        "memory": {
+          "n": 200,
+          "q25": 219.1338237659107,
+          "median": 219.79937371043096,
+          "q75": 222.29894252976123
+        }
+      },
+      "both_stable_gap_quantiles_descriptive": {
+        "original_minus_chunk": {
+          "n": 200,
+          "q25": -4.785162197840172,
+          "median": 41.407898439171674,
+          "q75": 94.66742809610945
+        },
+        "chunk_minus_half": {
+          "n": 200,
+          "q25": -1.992091981932262,
+          "median": 1.8519157581992545,
+          "q75": 7.229703621756677
+        },
+        "chunk_minus_memory": {
+          "n": 200,
+          "q25": 30.24541218981149,
+          "median": 34.28572983184716,
+          "q75": 44.87888804360005
+        },
+        "static_lower_minus_chunk": {
+          "n": 200,
+          "q25": -17.74678135514769,
+          "median": -4.449007886235577,
+          "q75": 0.9998702643443309
+        },
+        "static_upper_minus_chunk": {
+          "n": 200,
+          "q25": -17.746781355147633,
+          "median": -4.4490078862355205,
+          "q75": 0.9998702643443877
+        }
+      }
+    },
+    {
+      "plant": "persistence_beta_minus1",
+      "plant_index": 2,
+      "e": 0.3333333333333333,
+      "beta": -1,
+      "N": 2048,
+      "n": 200,
+      "J_static_lower": 251.33395183490308,
+      "J_static_upper": 251.33395183490313,
+      "primary_successes": 104,
+      "primary_probability": 0.52,
+      "simultaneous_95_interval": [
+        0.4054890414127537,
+        0.6330628657192221
+      ],
+      "stable_counts": {
+        "original": 200,
+        "chunk": 200,
+        "half": 200,
+        "memory": 200
+      },
+      "unresolved_counts": {
+        "original": 0,
+        "chunk": 0,
+        "half": 0,
+        "memory": 0
+      },
+      "secondary_counts_descriptive": {
+        "chunk_beats_original": 160,
+        "half_beats_chunk": 89,
+        "memory_beats_chunk": 200,
+        "chunk_below_static_lower": 104,
+        "chunk_above_static_upper": 96,
+        "Gamma_unresolved": 0,
+        "advantage_resistant": 104,
+        "advantage_removable": 56
+      },
+      "stable_only_cost_quantiles_descriptive": {
+        "original": {
+          "n": 200,
+          "q25": 272.21380616712236,
+          "median": 313.6893584602951,
+          "q75": 348.2015888673093
+        },
+        "chunk": {
+          "n": 200,
+          "q25": 249.45245406285906,
+          "median": 251.20344451836704,
+          "q75": 258.81420489473874
+        },
+        "half": {
+          "n": 200,
+          "q25": 251.5138669951922,
+          "median": 252.27982962248637,
+          "q75": 254.69503217535492
+        },
+        "memory": {
+          "n": 200,
+          "q25": 218.99128038212353,
+          "median": 219.39260762178418,
+          "q75": 220.7476228995535
+        }
+      },
+      "both_stable_gap_quantiles_descriptive": {
+        "original_minus_chunk": {
+          "n": 200,
+          "q25": 11.374282399268452,
+          "median": 61.37884628329873,
+          "q75": 97.72919547812802
+        },
+        "chunk_minus_half": {
+          "n": 200,
+          "q25": -2.482809388715701,
+          "median": -0.43954291755864006,
+          "q75": 2.8436464543147153
+        },
+        "chunk_minus_memory": {
+          "n": 200,
+          "q25": 30.06873630316781,
+          "median": 31.516298715301488,
+          "q75": 37.152142731667425
+        },
+        "static_lower_minus_chunk": {
+          "n": 200,
+          "q25": -7.480253059835647,
+          "median": 0.13050731653603975,
+          "q75": 1.8814977720440211
+        },
+        "static_upper_minus_chunk": {
+          "n": 200,
+          "q25": -7.48025305983559,
+          "median": 0.1305073165360966,
+          "q75": 1.881497772044078
+        }
+      }
+    },
+    {
+      "plant": "persistence_beta_minus1",
+      "plant_index": 2,
+      "e": 0.3333333333333333,
+      "beta": -1,
+      "N": 4096,
+      "n": 200,
+      "J_static_lower": 251.33395183490308,
+      "J_static_upper": 251.33395183490313,
+      "primary_successes": 135,
+      "primary_probability": 0.675,
+      "simultaneous_95_interval": [
+        0.5617301654753437,
+        0.7755780488043771
+      ],
+      "stable_counts": {
+        "original": 200,
+        "chunk": 200,
+        "half": 200,
+        "memory": 200
+      },
+      "unresolved_counts": {
+        "original": 0,
+        "chunk": 0,
+        "half": 0,
+        "memory": 0
+      },
+      "secondary_counts_descriptive": {
+        "chunk_beats_original": 189,
+        "half_beats_chunk": 65,
+        "memory_beats_chunk": 200,
+        "chunk_below_static_lower": 135,
+        "chunk_above_static_upper": 65,
+        "Gamma_unresolved": 0,
+        "advantage_resistant": 135,
+        "advantage_removable": 54
+      },
+      "stable_only_cost_quantiles_descriptive": {
+        "original": {
+          "n": 200,
+          "q25": 300.3962487771262,
+          "median": 335.28913233839774,
+          "q75": 362.35867293128706
+        },
+        "chunk": {
+          "n": 200,
+          "q25": 248.94142408940763,
+          "median": 250.12426389289962,
+          "q75": 252.49739850453295
+        },
+        "half": {
+          "n": 200,
+          "q25": 251.50662476639977,
+          "median": 251.97354733776464,
+          "q75": 252.75077729488356
+        },
+        "memory": {
+          "n": 200,
+          "q25": 218.86187935561927,
+          "median": 218.95283811832647,
+          "q75": 219.17528282128188
+        }
+      },
+      "both_stable_gap_quantiles_descriptive": {
+        "original_minus_chunk": {
+          "n": 200,
+          "q25": 47.61310960651562,
+          "median": 84.37368541105604,
+          "q75": 112.51723604221428
+        },
+        "chunk_minus_half": {
+          "n": 200,
+          "q25": -3.2377201898986527,
+          "median": -1.581512736480903,
+          "q75": 0.8064574162572455
+        },
+        "chunk_minus_memory": {
+          "n": 200,
+          "q25": 29.928562068442915,
+          "median": 31.006151495549588,
+          "q75": 33.08251940998023
+        },
+        "static_lower_minus_chunk": {
+          "n": 200,
+          "q25": -1.1634466696298844,
+          "median": 1.2096879420034554,
+          "q75": 2.3925277454954568
+        },
+        "static_upper_minus_chunk": {
+          "n": 200,
+          "q25": -1.1634466696298276,
+          "median": 1.2096879420035123,
+          "q75": 2.3925277454955136
+        }
+      }
+    },
+    {
+      "plant": "persistence_beta_minus1",
+      "plant_index": 2,
+      "e": 0.3333333333333333,
+      "beta": -1,
+      "N": 8192,
+      "n": 200,
+      "J_static_lower": 251.33395183490308,
+      "J_static_upper": 251.33395183490313,
+      "primary_successes": 176,
+      "primary_probability": 0.88,
+      "simultaneous_95_interval": [
+        0.790541969052887,
+        0.9415990094312467
+      ],
+      "stable_counts": {
+        "original": 200,
+        "chunk": 200,
+        "half": 200,
+        "memory": 200
+      },
+      "unresolved_counts": {
+        "original": 0,
+        "chunk": 0,
+        "half": 0,
+        "memory": 0
+      },
+      "secondary_counts_descriptive": {
+        "chunk_beats_original": 198,
+        "half_beats_chunk": 23,
+        "memory_beats_chunk": 200,
+        "chunk_below_static_lower": 176,
+        "chunk_above_static_upper": 24,
+        "Gamma_unresolved": 0,
+        "advantage_resistant": 176,
+        "advantage_removable": 22
+      },
+      "stable_only_cost_quantiles_descriptive": {
+        "original": {
+          "n": 200,
+          "q25": 326.668595338289,
+          "median": 346.9656679232929,
+          "q75": 366.34746450154785
+        },
+        "chunk": {
+          "n": 200,
+          "q25": 248.63761916921584,
+          "median": 249.26380067866302,
+          "q75": 250.07492931393045
+        },
+        "half": {
+          "n": 200,
+          "q25": 251.5101974397709,
+          "median": 251.9112022719421,
+          "q75": 252.45313298737318
+        },
+        "memory": {
+          "n": 200,
+          "q25": 218.8227689375966,
+          "median": 218.8630143735988,
+          "q75": 218.93247880467771
+        }
+      },
+      "both_stable_gap_quantiles_descriptive": {
+        "original_minus_chunk": {
+          "n": 200,
+          "q25": 76.40557383203219,
+          "median": 97.44613258374869,
+          "q75": 117.60627196693713
+        },
+        "chunk_minus_half": {
+          "n": 200,
+          "q25": -3.7358931188642046,
+          "median": -2.5447397057352816,
+          "q75": -1.353298216043946
+        },
+        "chunk_minus_memory": {
+          "n": 200,
+          "q25": 29.787091502737866,
+          "median": 30.397568969626917,
+          "q75": 31.163657289982417
+        },
+        "static_lower_minus_chunk": {
+          "n": 200,
+          "q25": 1.2590225209726071,
+          "median": 2.0701511562400725,
+          "q75": 2.696332665687251
+        },
+        "static_upper_minus_chunk": {
+          "n": 200,
+          "q25": 1.259022520972664,
+          "median": 2.0701511562401294,
+          "q75": 2.696332665687308
+        }
+      }
+    },
+    {
+      "plant": "persistence_beta_minus1",
+      "plant_index": 2,
+      "e": 0.3333333333333333,
+      "beta": -1,
+      "N": 16384,
+      "n": 200,
+      "J_static_lower": 251.33395183490308,
+      "J_static_upper": 251.33395183490313,
+      "primary_successes": 196,
+      "primary_probability": 0.98,
+      "simultaneous_95_interval": [
+        0.9257341909203981,
+        0.9980466859960677
+      ],
+      "stable_counts": {
+        "original": 200,
+        "chunk": 200,
+        "half": 200,
+        "memory": 200
+      },
+      "unresolved_counts": {
+        "original": 0,
+        "chunk": 0,
+        "half": 0,
+        "memory": 0
+      },
+      "secondary_counts_descriptive": {
+        "chunk_beats_original": 200,
+        "half_beats_chunk": 4,
+        "memory_beats_chunk": 200,
+        "chunk_below_static_lower": 196,
+        "chunk_above_static_upper": 4,
+        "Gamma_unresolved": 0,
+        "advantage_resistant": 196,
+        "advantage_removable": 4
+      },
+      "stable_only_cost_quantiles_descriptive": {
+        "original": {
+          "n": 200,
+          "q25": 346.3840361855374,
+          "median": 357.5922722263723,
+          "q75": 368.2013130147654
+        },
+        "chunk": {
+          "n": 200,
+          "q25": 248.5102173694966,
+          "median": 248.8112718130457,
+          "q75": 249.24693120972404
+        },
+        "half": {
+          "n": 200,
+          "q25": 251.8470097440914,
+          "median": 252.1339766728123,
+          "q75": 252.43172062309043
+        },
+        "memory": {
+          "n": 200,
+          "q25": 218.81484898523166,
+          "median": 218.82871062734196,
+          "q75": 218.85306958685834
+        }
+      },
+      "both_stable_gap_quantiles_descriptive": {
+        "original_minus_chunk": {
+          "n": 200,
+          "q25": 97.18032120620339,
+          "median": 108.89090803127567,
+          "q75": 119.3196343392049
+        },
+        "chunk_minus_half": {
+          "n": 200,
+          "q25": -3.9141608432680357,
+          "median": -3.284433069670314,
+          "q75": -2.6043143274888365
+        },
+        "chunk_minus_memory": {
+          "n": 200,
+          "q25": 29.660166757253478,
+          "median": 29.979966445425248,
+          "q75": 30.423086884985544
+        },
+        "static_lower_minus_chunk": {
+          "n": 200,
+          "q25": 2.0870206251790435,
+          "median": 2.522680021857383,
+          "q75": 2.8237344654064884
+        },
+        "static_upper_minus_chunk": {
+          "n": 200,
+          "q25": 2.0870206251791004,
+          "median": 2.5226800218574397,
+          "q75": 2.8237344654065453
+        }
+      }
+    },
+    {
+      "plant": "persistence_beta_minus1",
+      "plant_index": 2,
+      "e": 0.3333333333333333,
+      "beta": -1,
+      "N": 32768,
+      "n": 200,
+      "J_static_lower": 251.33395183490308,
+      "J_static_upper": 251.33395183490313,
+      "primary_successes": 200,
+      "primary_probability": 1.0,
+      "simultaneous_95_interval": [
+        0.9642911646445699,
+        1.0
+      ],
+      "stable_counts": {
+        "original": 200,
+        "chunk": 200,
+        "half": 200,
+        "memory": 200
+      },
+      "unresolved_counts": {
+        "original": 0,
+        "chunk": 0,
+        "half": 0,
+        "memory": 0
+      },
+      "secondary_counts_descriptive": {
+        "chunk_beats_original": 200,
+        "half_beats_chunk": 0,
+        "memory_beats_chunk": 200,
+        "chunk_below_static_lower": 200,
+        "chunk_above_static_upper": 0,
+        "Gamma_unresolved": 0,
+        "advantage_resistant": 200,
+        "advantage_removable": 0
+      },
+      "stable_only_cost_quantiles_descriptive": {
+        "original": {
+          "n": 200,
+          "q25": 353.58346490068516,
+          "median": 361.79613496144054,
+          "q75": 369.66884124601694
+        },
+        "chunk": {
+          "n": 200,
+          "q25": 248.44494215836767,
+          "median": 248.64870216290822,
+          "q75": 248.88531636249093
+        },
+        "half": {
+          "n": 200,
+          "q25": 252.02744782489106,
+          "median": 252.24946431307205,
+          "q75": 252.47438423013426
+        },
+        "memory": {
+          "n": 200,
+          "q25": 218.80664782869462,
+          "median": 218.81389211786774,
+          "q75": 218.82609623352295
+        }
+      },
+      "both_stable_gap_quantiles_descriptive": {
+        "original_minus_chunk": {
+          "n": 200,
+          "q25": 104.80524923426056,
+          "median": 113.09355565030194,
+          "q75": 121.27774722858402
+        },
+        "chunk_minus_half": {
+          "n": 200,
+          "q25": -4.019161086674835,
+          "median": -3.603132492789939,
+          "q75": -3.1513615709367
+        },
+        "chunk_minus_memory": {
+          "n": 200,
+          "q25": 29.618852803484664,
+          "median": 29.830925515052627,
+          "q75": 30.076777878607736
+        },
+        "static_lower_minus_chunk": {
+          "n": 200,
+          "q25": 2.4486354724121355,
+          "median": 2.6852496719948533,
+          "q75": 2.8890096765353945
+        },
+        "static_upper_minus_chunk": {
+          "n": 200,
+          "q25": 2.4486354724121924,
+          "median": 2.68524967199491,
+          "q75": 2.8890096765354514
+        }
+      }
+    },
+    {
+      "plant": "persistence_beta_minus1",
+      "plant_index": 2,
+      "e": 0.3333333333333333,
+      "beta": -1,
+      "N": 65536,
+      "n": 200,
+      "J_static_lower": 251.33395183490308,
+      "J_static_upper": 251.33395183490313,
+      "primary_successes": 200,
+      "primary_probability": 1.0,
+      "simultaneous_95_interval": [
+        0.9642911646445699,
+        1.0
+      ],
+      "stable_counts": {
+        "original": 200,
+        "chunk": 200,
+        "half": 200,
+        "memory": 200
+      },
+      "unresolved_counts": {
+        "original": 0,
+        "chunk": 0,
+        "half": 0,
+        "memory": 0
+      },
+      "secondary_counts_descriptive": {
+        "chunk_beats_original": 200,
+        "half_beats_chunk": 0,
+        "memory_beats_chunk": 200,
+        "chunk_below_static_lower": 200,
+        "chunk_above_static_upper": 0,
+        "Gamma_unresolved": 0,
+        "advantage_resistant": 200,
+        "advantage_removable": 0
+      },
+      "stable_only_cost_quantiles_descriptive": {
+        "original": {
+          "n": 200,
+          "q25": 360.05641484897166,
+          "median": 365.2665519072067,
+          "q75": 371.14469615367585
+        },
+        "chunk": {
+          "n": 200,
+          "q25": 248.40904941783208,
+          "median": 248.55574785141368,
+          "q75": 248.69369802990724
+        },
+        "half": {
+          "n": 200,
+          "q25": 252.20122388467556,
+          "median": 252.34736695448436,
+          "q75": 252.5175893967589
+        },
+        "memory": {
+          "n": 200,
+          "q25": 218.80470902535302,
+          "median": 218.8094248614612,
+          "q75": 218.81767985655827
+        }
+      },
+      "both_stable_gap_quantiles_descriptive": {
+        "original_minus_chunk": {
+          "n": 200,
+          "q25": 111.39894805444759,
+          "median": 116.74172110190736,
+          "q75": 122.74228370043554
+        },
+        "chunk_minus_half": {
+          "n": 200,
+          "q25": -4.089747083868552,
+          "median": -3.794188212391518,
+          "q75": -3.502968220984201
+        },
+        "chunk_minus_memory": {
+          "n": 200,
+          "q25": 29.599624249563163,
+          "median": 29.7450900948715,
+          "q75": 29.87970388383458
+        },
+        "static_lower_minus_chunk": {
+          "n": 200,
+          "q25": 2.6402538049958437,
+          "median": 2.778203983489405,
+          "q75": 2.924902417070996
+        },
+        "static_upper_minus_chunk": {
+          "n": 200,
+          "q25": 2.6402538049959006,
+          "median": 2.778203983489462,
+          "q75": 2.9249024170710527
+        }
+      }
+    },
+    {
+      "plant": "persistence_beta_plus1",
+      "plant_index": 3,
+      "e": 0.3333333333333333,
+      "beta": 1,
+      "N": 256,
+      "n": 200,
+      "J_static_lower": 231.2071918837985,
+      "J_static_upper": 231.20719188379854,
+      "primary_successes": 41,
+      "primary_probability": 0.205,
+      "simultaneous_95_interval": [
+        0.12300700308198191,
+        0.30847565833749774
+      ],
+      "stable_counts": {
+        "original": 191,
+        "chunk": 196,
+        "half": 198,
+        "memory": 198
+      },
+      "unresolved_counts": {
+        "original": 0,
+        "chunk": 0,
+        "half": 0,
+        "memory": 0
+      },
+      "secondary_counts_descriptive": {
+        "chunk_beats_original": 114,
+        "half_beats_chunk": 131,
+        "memory_beats_chunk": 192,
+        "chunk_below_static_lower": 42,
+        "chunk_above_static_upper": 154,
+        "Gamma_unresolved": 0,
+        "advantage_resistant": 42,
+        "advantage_removable": 72
+      },
+      "stable_only_cost_quantiles_descriptive": {
+        "original": {
+          "n": 191,
+          "q25": 248.29054612918583,
+          "median": 296.94751973010426,
+          "q75": 428.0843791318591
+        },
+        "chunk": {
+          "n": 196,
+          "q25": 233.49215647995595,
+          "median": 248.40780166013502,
+          "q75": 285.84647464188834
+        },
+        "half": {
+          "n": 198,
+          "q25": 232.26006689632308,
+          "median": 237.48559658109644,
+          "q75": 254.51082956216203
+        },
+        "memory": {
+          "n": 198,
+          "q25": 189.97184589908935,
+          "median": 192.40513683065456,
+          "q75": 200.72215725477938
+        }
+      },
+      "both_stable_gap_quantiles_descriptive": {
+        "original_minus_chunk": {
+          "n": 189,
+          "q25": -30.387644815365093,
+          "median": 30.617722032436774,
+          "q75": 161.22407373381196
+        },
+        "chunk_minus_half": {
+          "n": 196,
+          "q25": -3.3892862623321705,
+          "median": 6.024654998913974,
+          "q75": 30.218963623249678
+        },
+        "chunk_minus_memory": {
+          "n": 195,
+          "q25": 38.0908983711125,
+          "median": 52.2427992221414,
+          "q75": 87.9782789099262
+        },
+        "static_lower_minus_chunk": {
+          "n": 196,
+          "q25": -54.63928275808988,
+          "median": -17.20060977633655,
+          "q75": -2.284964596157451
+        },
+        "static_upper_minus_chunk": {
+          "n": 196,
+          "q25": -54.63928275808982,
+          "median": -17.200609776336492,
+          "q75": -2.284964596157394
+        }
+      }
+    },
+    {
+      "plant": "persistence_beta_plus1",
+      "plant_index": 3,
+      "e": 0.3333333333333333,
+      "beta": 1,
+      "N": 512,
+      "n": 200,
+      "J_static_lower": 231.2071918837985,
+      "J_static_upper": 231.20719188379854,
+      "primary_successes": 72,
+      "primary_probability": 0.36,
+      "simultaneous_95_interval": [
+        0.2555952062493111,
+        0.47455175335626254
+      ],
+      "stable_counts": {
+        "original": 197,
+        "chunk": 200,
+        "half": 200,
+        "memory": 200
+      },
+      "unresolved_counts": {
+        "original": 0,
+        "chunk": 0,
+        "half": 0,
+        "memory": 0
+      },
+      "secondary_counts_descriptive": {
+        "chunk_beats_original": 145,
+        "half_beats_chunk": 113,
+        "memory_beats_chunk": 199,
+        "chunk_below_static_lower": 73,
+        "chunk_above_static_upper": 127,
+        "Gamma_unresolved": 0,
+        "advantage_resistant": 72,
+        "advantage_removable": 73
+      },
+      "stable_only_cost_quantiles_descriptive": {
+        "original": {
+          "n": 197,
+          "q25": 253.77016701306886,
+          "median": 317.0337081749276,
+          "q75": 416.86843583711027
+        },
+        "chunk": {
+          "n": 200,
+          "q25": 228.6370751507949,
+          "median": 235.43401220408072,
+          "q75": 252.21417838205662
+        },
+        "half": {
+          "n": 200,
+          "q25": 231.90326892811572,
+          "median": 233.70937253766016,
+          "q75": 239.9247243433387
+        },
+        "memory": {
+          "n": 200,
+          "q25": 188.97260135340815,
+          "median": 189.67901133478475,
+          "q75": 192.6802176238519
+        }
+      },
+      "both_stable_gap_quantiles_descriptive": {
+        "original_minus_chunk": {
+          "n": 197,
+          "q25": -4.671882025908474,
+          "median": 73.10020505038341,
+          "q75": 183.21237011016655
+        },
+        "chunk_minus_half": {
+          "n": 200,
+          "q25": -4.7222915192696036,
+          "median": 1.0989689251193795,
+          "q75": 12.361158739541587
+        },
+        "chunk_minus_memory": {
+          "n": 200,
+          "q25": 37.42005757891091,
+          "median": 44.436419257884,
+          "q75": 59.441104155946476
+        },
+        "static_lower_minus_chunk": {
+          "n": 200,
+          "q25": -21.006986498258115,
+          "median": -4.226820320282229,
+          "q75": 2.570116733003573
+        },
+        "static_upper_minus_chunk": {
+          "n": 200,
+          "q25": -21.00698649825806,
+          "median": -4.226820320282172,
+          "q75": 2.57011673300363
+        }
+      }
+    },
+    {
+      "plant": "persistence_beta_plus1",
+      "plant_index": 3,
+      "e": 0.3333333333333333,
+      "beta": 1,
+      "N": 1024,
+      "n": 200,
+      "J_static_lower": 231.2071918837985,
+      "J_static_upper": 231.20719188379854,
+      "primary_successes": 124,
+      "primary_probability": 0.62,
+      "simultaneous_95_interval": [
+        0.5049904211611227,
+        0.726314675532516
+      ],
+      "stable_counts": {
+        "original": 200,
+        "chunk": 200,
+        "half": 200,
+        "memory": 200
+      },
+      "unresolved_counts": {
+        "original": 0,
+        "chunk": 0,
+        "half": 0,
+        "memory": 0
+      },
+      "secondary_counts_descriptive": {
+        "chunk_beats_original": 180,
+        "half_beats_chunk": 66,
+        "memory_beats_chunk": 200,
+        "chunk_below_static_lower": 124,
+        "chunk_above_static_upper": 76,
+        "Gamma_unresolved": 0,
+        "advantage_resistant": 124,
+        "advantage_removable": 56
+      },
+      "stable_only_cost_quantiles_descriptive": {
+        "original": {
+          "n": 200,
+          "q25": 285.7277806458728,
+          "median": 380.3143590641125,
+          "q75": 461.24583520847386
+        },
+        "chunk": {
+          "n": 200,
+          "q25": 225.29874825366792,
+          "median": 228.48028145358944,
+          "q75": 235.19568270902988
+        },
+        "half": {
+          "n": 200,
+          "q25": 232.00489508029727,
+          "median": 233.5143508429023,
+          "q75": 235.8121064337361
+        },
+        "memory": {
+          "n": 200,
+          "q25": 188.6128366108112,
+          "median": 188.98987141217447,
+          "q75": 190.14438131234994
+        }
+      },
+      "both_stable_gap_quantiles_descriptive": {
+        "original_minus_chunk": {
+          "n": 200,
+          "q25": 48.299235313036974,
+          "median": 149.37694369440123,
+          "q75": 234.1263940368819
+        },
+        "chunk_minus_half": {
+          "n": 200,
+          "q25": -8.922995178068383,
+          "median": -4.866791641930405,
+          "q75": 2.213681354879874
+        },
+        "chunk_minus_memory": {
+          "n": 200,
+          "q25": 36.12967874909019,
+          "median": 38.97560981848338,
+          "q75": 44.29036349554415
+        },
+        "static_lower_minus_chunk": {
+          "n": 200,
+          "q25": -3.988490825231409,
+          "median": 2.7269104302090454,
+          "q75": 5.90844363013057
+        },
+        "static_upper_minus_chunk": {
+          "n": 200,
+          "q25": -3.9884908252313522,
+          "median": 2.7269104302091023,
+          "q75": 5.908443630130627
+        }
+      }
+    },
+    {
+      "plant": "persistence_beta_plus1",
+      "plant_index": 3,
+      "e": 0.3333333333333333,
+      "beta": 1,
+      "N": 2048,
+      "n": 200,
+      "J_static_lower": 231.2071918837985,
+      "J_static_upper": 231.20719188379854,
+      "primary_successes": 159,
+      "primary_probability": 0.795,
+      "simultaneous_95_interval": [
+        0.6915243416625023,
+        0.8769929969180181
+      ],
+      "stable_counts": {
+        "original": 200,
+        "chunk": 200,
+        "half": 200,
+        "memory": 200
+      },
+      "unresolved_counts": {
+        "original": 0,
+        "chunk": 0,
+        "half": 0,
+        "memory": 0
+      },
+      "secondary_counts_descriptive": {
+        "chunk_beats_original": 196,
+        "half_beats_chunk": 35,
+        "memory_beats_chunk": 200,
+        "chunk_below_static_lower": 159,
+        "chunk_above_static_upper": 41,
+        "Gamma_unresolved": 0,
+        "advantage_resistant": 159,
+        "advantage_removable": 37
+      },
+      "stable_only_cost_quantiles_descriptive": {
+        "original": {
+          "n": 200,
+          "q25": 331.49645516208113,
+          "median": 420.1367606940396,
+          "q75": 493.5894858582325
+        },
+        "chunk": {
+          "n": 200,
+          "q25": 224.81719420352906,
+          "median": 226.32784937439195,
+          "q75": 230.4068939201266
+        },
+        "half": {
+          "n": 200,
+          "q25": 232.11333929552117,
+          "median": 233.60168130872756,
+          "q75": 235.30623160591102
+        },
+        "memory": {
+          "n": 200,
+          "q25": 188.41669562791148,
+          "median": 188.5773249379671,
+          "q75": 189.06798836729394
+        }
+      },
+      "both_stable_gap_quantiles_descriptive": {
+        "original_minus_chunk": {
+          "n": 200,
+          "q25": 104.0118493703529,
+          "median": 194.6084711158228,
+          "q75": 267.3369987442504
+        },
+        "chunk_minus_half": {
+          "n": 200,
+          "q25": -10.004585881710014,
+          "median": -7.239493266307221,
+          "q75": -2.491628182034596
+        },
+        "chunk_minus_memory": {
+          "n": 200,
+          "q25": 36.14845316929202,
+          "median": 37.39784282687178,
+          "q75": 41.703503071308816
+        },
+        "static_lower_minus_chunk": {
+          "n": 200,
+          "q25": 0.8002979636718663,
+          "median": 4.879342509406541,
+          "q75": 6.389997680269438
+        },
+        "static_upper_minus_chunk": {
+          "n": 200,
+          "q25": 0.8002979636719232,
+          "median": 4.879342509406598,
+          "q75": 6.389997680269495
+        }
+      }
+    },
+    {
+      "plant": "persistence_beta_plus1",
+      "plant_index": 3,
+      "e": 0.3333333333333333,
+      "beta": 1,
+      "N": 4096,
+      "n": 200,
+      "J_static_lower": 231.2071918837985,
+      "J_static_upper": 231.20719188379854,
+      "primary_successes": 190,
+      "primary_probability": 0.95,
+      "simultaneous_95_interval": [
+        0.8808575969986034,
+        0.9856822064937513
+      ],
+      "stable_counts": {
+        "original": 200,
+        "chunk": 200,
+        "half": 200,
+        "memory": 200
+      },
+      "unresolved_counts": {
+        "original": 0,
+        "chunk": 0,
+        "half": 0,
+        "memory": 0
+      },
+      "secondary_counts_descriptive": {
+        "chunk_beats_original": 200,
+        "half_beats_chunk": 6,
+        "memory_beats_chunk": 200,
+        "chunk_below_static_lower": 190,
+        "chunk_above_static_upper": 10,
+        "Gamma_unresolved": 0,
+        "advantage_resistant": 190,
+        "advantage_removable": 10
+      },
+      "stable_only_cost_quantiles_descriptive": {
+        "original": {
+          "n": 200,
+          "q25": 408.4830556914247,
+          "median": 458.7957558667284,
+          "q75": 506.2788671474358
+        },
+        "chunk": {
+          "n": 200,
+          "q25": 224.45089472811523,
+          "median": 225.18517796906394,
+          "q75": 226.45078129667095
+        },
+        "half": {
+          "n": 200,
+          "q25": 233.20854796887917,
+          "median": 234.42596938562798,
+          "q75": 235.49065749191482
+        },
+        "memory": {
+          "n": 200,
+          "q25": 188.32598388309103,
+          "median": 188.39351865634174,
+          "q75": 188.49402434630179
+        }
+      },
+      "both_stable_gap_quantiles_descriptive": {
+        "original_minus_chunk": {
+          "n": 200,
+          "q25": 183.46366342729442,
+          "median": 234.05444286925115,
+          "q75": 280.3696064171396
+        },
+        "chunk_minus_half": {
+          "n": 200,
+          "q25": -10.668985526387061,
+          "median": -9.145399550580294,
+          "q75": -6.874209375463948
+        },
+        "chunk_minus_memory": {
+          "n": 200,
+          "q25": 36.00471191695756,
+          "median": 36.75176922086733,
+          "q75": 37.95822394873818
+        },
+        "static_lower_minus_chunk": {
+          "n": 200,
+          "q25": 4.75641058712754,
+          "median": 6.0220139147345435,
+          "q75": 6.7562971556832565
+        },
+        "static_upper_minus_chunk": {
+          "n": 200,
+          "q25": 4.756410587127597,
+          "median": 6.0220139147346,
+          "q75": 6.756297155683313
+        }
+      }
+    },
+    {
+      "plant": "persistence_beta_plus1",
+      "plant_index": 3,
+      "e": 0.3333333333333333,
+      "beta": 1,
+      "N": 8192,
+      "n": 200,
+      "J_static_lower": 231.2071918837985,
+      "J_static_upper": 231.20719188379854,
+      "primary_successes": 200,
+      "primary_probability": 1.0,
+      "simultaneous_95_interval": [
+        0.9642911646445699,
+        1.0
+      ],
+      "stable_counts": {
+        "original": 200,
+        "chunk": 200,
+        "half": 200,
+        "memory": 200
+      },
+      "unresolved_counts": {
+        "original": 0,
+        "chunk": 0,
+        "half": 0,
+        "memory": 0
+      },
+      "secondary_counts_descriptive": {
+        "chunk_beats_original": 200,
+        "half_beats_chunk": 0,
+        "memory_beats_chunk": 200,
+        "chunk_below_static_lower": 200,
+        "chunk_above_static_upper": 0,
+        "Gamma_unresolved": 0,
+        "advantage_resistant": 200,
+        "advantage_removable": 0
+      },
+      "stable_only_cost_quantiles_descriptive": {
+        "original": {
+          "n": 200,
+          "q25": 446.34773934902717,
+          "median": 478.0404496726358,
+          "q75": 515.3297208372269
+        },
+        "chunk": {
+          "n": 200,
+          "q25": 224.4537519285288,
+          "median": 224.96558870350566,
+          "q75": 225.75849090440533
+        },
+        "half": {
+          "n": 200,
+          "q25": 234.13150124158608,
+          "median": 234.8692574113433,
+          "q75": 235.6822025356927
+        },
+        "memory": {
+          "n": 200,
+          "q25": 188.29820557890488,
+          "median": 188.3320136674492,
+          "q75": 188.38849746245225
+        }
+      },
+      "both_stable_gap_quantiles_descriptive": {
+        "original_minus_chunk": {
+          "n": 200,
+          "q25": 221.0268895290939,
+          "median": 252.8383856309691,
+          "q75": 290.71748161428695
+        },
+        "chunk_minus_half": {
+          "n": 200,
+          "q25": -10.893467484251651,
+          "median": -9.837449408463272,
+          "q75": -8.653638415045783
+        },
+        "chunk_minus_memory": {
+          "n": 200,
+          "q25": 36.11472162689928,
+          "median": 36.573402568662985,
+          "q75": 37.418299756339394
+        },
+        "static_lower_minus_chunk": {
+          "n": 200,
+          "q25": 5.448700979393138,
+          "median": 6.241603180292842,
+          "q75": 6.753439955269712
+        },
+        "static_upper_minus_chunk": {
+          "n": 200,
+          "q25": 5.448700979393195,
+          "median": 6.241603180292898,
+          "q75": 6.753439955269769
+        }
+      }
+    },
+    {
+      "plant": "persistence_beta_plus1",
+      "plant_index": 3,
+      "e": 0.3333333333333333,
+      "beta": 1,
+      "N": 16384,
+      "n": 200,
+      "J_static_lower": 231.2071918837985,
+      "J_static_upper": 231.20719188379854,
+      "primary_successes": 200,
+      "primary_probability": 1.0,
+      "simultaneous_95_interval": [
+        0.9642911646445699,
+        1.0
+      ],
+      "stable_counts": {
+        "original": 200,
+        "chunk": 200,
+        "half": 200,
+        "memory": 200
+      },
+      "unresolved_counts": {
+        "original": 0,
+        "chunk": 0,
+        "half": 0,
+        "memory": 0
+      },
+      "secondary_counts_descriptive": {
+        "chunk_beats_original": 200,
+        "half_beats_chunk": 0,
+        "memory_beats_chunk": 200,
+        "chunk_below_static_lower": 200,
+        "chunk_above_static_upper": 0,
+        "Gamma_unresolved": 0,
+        "advantage_resistant": 200,
+        "advantage_removable": 0
+      },
+      "stable_only_cost_quantiles_descriptive": {
+        "original": {
+          "n": 200,
+          "q25": 470.55019998820046,
+          "median": 497.76684033850876,
+          "q75": 520.755958077161
+        },
+        "chunk": {
+          "n": 200,
+          "q25": 224.45643699840016,
+          "median": 224.79558355170184,
+          "q75": 225.2912053017699
+        },
+        "half": {
+          "n": 200,
+          "q25": 234.69854898235863,
+          "median": 235.30711809495781,
+          "q75": 235.79524734858464
+        },
+        "memory": {
+          "n": 200,
+          "q25": 188.2900584242025,
+          "median": 188.30809897204804,
+          "q75": 188.3314704351542
+        }
+      },
+      "both_stable_gap_quantiles_descriptive": {
+        "original_minus_chunk": {
+          "n": 200,
+          "q25": 245.74981236631152,
+          "median": 273.2024348822416,
+          "q75": 295.91509967898946
+        },
+        "chunk_minus_half": {
+          "n": 200,
+          "q25": -11.09881823106003,
+          "median": -10.507129338229007,
+          "q75": -9.633057277216714
+        },
+        "chunk_minus_memory": {
+          "n": 200,
+          "q25": 36.13399220362357,
+          "median": 36.49106360080309,
+          "q75": 36.95175515086555
+        },
+        "static_lower_minus_chunk": {
+          "n": 200,
+          "q25": 5.91598658202858,
+          "median": 6.411608332096634,
+          "q75": 6.7507548853983295
+        },
+        "static_upper_minus_chunk": {
+          "n": 200,
+          "q25": 5.915986582028637,
+          "median": 6.411608332096691,
+          "q75": 6.750754885398386
+        }
+      }
+    },
+    {
+      "plant": "persistence_beta_plus1",
+      "plant_index": 3,
+      "e": 0.3333333333333333,
+      "beta": 1,
+      "N": 32768,
+      "n": 200,
+      "J_static_lower": 231.2071918837985,
+      "J_static_upper": 231.20719188379854,
+      "primary_successes": 200,
+      "primary_probability": 1.0,
+      "simultaneous_95_interval": [
+        0.9642911646445699,
+        1.0
+      ],
+      "stable_counts": {
+        "original": 200,
+        "chunk": 200,
+        "half": 200,
+        "memory": 200
+      },
+      "unresolved_counts": {
+        "original": 0,
+        "chunk": 0,
+        "half": 0,
+        "memory": 0
+      },
+      "secondary_counts_descriptive": {
+        "chunk_beats_original": 200,
+        "half_beats_chunk": 0,
+        "memory_beats_chunk": 200,
+        "chunk_below_static_lower": 200,
+        "chunk_above_static_upper": 0,
+        "Gamma_unresolved": 0,
+        "advantage_resistant": 200,
+        "advantage_removable": 0
+      },
+      "stable_only_cost_quantiles_descriptive": {
+        "original": {
+          "n": 200,
+          "q25": 488.8384183168358,
+          "median": 505.03410381710387,
+          "q75": 522.2182045097409
+        },
+        "chunk": {
+          "n": 200,
+          "q25": 224.50901244343345,
+          "median": 224.73946628998442,
+          "q75": 225.01666282010456
+        },
+        "half": {
+          "n": 200,
+          "q25": 235.11107877691518,
+          "median": 235.46402634587895,
+          "q75": 235.82547937761422
+        },
+        "memory": {
+          "n": 200,
+          "q25": 188.2829020145302,
+          "median": 188.29207995756394,
+          "q75": 188.30369402552574
+        }
+      },
+      "both_stable_gap_quantiles_descriptive": {
+        "original_minus_chunk": {
+          "n": 200,
+          "q25": 264.0787513603108,
+          "median": 279.95610584545295,
+          "q75": 297.89548939223704
+        },
+        "chunk_minus_half": {
+          "n": 200,
+          "q25": -11.126091857077256,
+          "median": -10.670802696055361,
+          "q75": -10.234010734535815
+        },
+        "chunk_minus_memory": {
+          "n": 200,
+          "q25": 36.209995714133605,
+          "median": 36.44869977376574,
+          "q75": 36.722663940016936
+        },
+        "static_lower_minus_chunk": {
+          "n": 200,
+          "q25": 6.190529063693916,
+          "median": 6.467725593814052,
+          "q75": 6.698179440365045
+        },
+        "static_upper_minus_chunk": {
+          "n": 200,
+          "q25": 6.1905290636939725,
+          "median": 6.467725593814109,
+          "q75": 6.698179440365102
+        }
+      }
+    },
+    {
+      "plant": "persistence_beta_plus1",
+      "plant_index": 3,
+      "e": 0.3333333333333333,
+      "beta": 1,
+      "N": 65536,
+      "n": 200,
+      "J_static_lower": 231.2071918837985,
+      "J_static_upper": 231.20719188379854,
+      "primary_successes": 200,
+      "primary_probability": 1.0,
+      "simultaneous_95_interval": [
+        0.9642911646445699,
+        1.0
+      ],
+      "stable_counts": {
+        "original": 200,
+        "chunk": 200,
+        "half": 200,
+        "memory": 200
+      },
+      "unresolved_counts": {
+        "original": 0,
+        "chunk": 0,
+        "half": 0,
+        "memory": 0
+      },
+      "secondary_counts_descriptive": {
+        "chunk_beats_original": 200,
+        "half_beats_chunk": 0,
+        "memory_beats_chunk": 200,
+        "chunk_below_static_lower": 200,
+        "chunk_above_static_upper": 0,
+        "Gamma_unresolved": 0,
+        "advantage_resistant": 200,
+        "advantage_removable": 0
+      },
+      "stable_only_cost_quantiles_descriptive": {
+        "original": {
+          "n": 200,
+          "q25": 499.17164341592843,
+          "median": 509.74861681103573,
+          "q75": 521.9319144177609
+        },
+        "chunk": {
+          "n": 200,
+          "q25": 224.5237090404188,
+          "median": 224.65943642239856,
+          "q75": 224.84907223259492
+        },
+        "half": {
+          "n": 200,
+          "q25": 235.33763330786613,
+          "median": 235.56453247669023,
+          "q75": 235.8195686579852
+        },
+        "memory": {
+          "n": 200,
+          "q25": 188.28124200261033,
+          "median": 188.28634236393356,
+          "q75": 188.29418415580005
+        }
+      },
+      "both_stable_gap_quantiles_descriptive": {
+        "original_minus_chunk": {
+          "n": 200,
+          "q25": 274.4736893617682,
+          "median": 285.18971095662164,
+          "q75": 297.2094422581929
+        },
+        "chunk_minus_half": {
+          "n": 200,
+          "q25": -11.123460398859244,
+          "median": -10.907710866854742,
+          "q75": -10.613137746494083
+        },
+        "chunk_minus_memory": {
+          "n": 200,
+          "q25": 36.23201355742981,
+          "median": 36.36762145663229,
+          "q75": 36.561204744992615
+        },
+        "static_lower_minus_chunk": {
+          "n": 200,
+          "q25": 6.358119651203573,
+          "median": 6.54775546139993,
+          "q75": 6.6834828433797
+        },
+        "static_upper_minus_chunk": {
+          "n": 200,
+          "q25": 6.35811965120363,
+          "median": 6.547755461399987,
+          "q75": 6.683482843379757
+        }
+      }
+    }
+  ],
+  "all_ranks_full": true,
+  "unstable_controller_outcomes": 80,
+  "unresolved_controller_outcomes": 0,
+  "max_lyapunov_residual": 4.809477030682359e-16,
+  "probability_note": "36 simultaneous95%ClopperPearson intervals using Bonferroni tail.05/36/2. All200trials in denominators. Nestedbudget results are dependent.",
+  "cost_note": "Conditional descriptive medians andIQR, not unconditional means or confidence bands. Bothcomparedcontrollers mustbe stably resolved. Static gaps require stablechunk."
+}

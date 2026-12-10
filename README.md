@@ -2,61 +2,72 @@
 
 Chong Han · University of Pennsylvania
 
-When a learned controller performs better by executing two planned actions before replanning, could a better feedback gain recover that improvement? This repository compares action chunks, calibrated static feedback, and a controller with one step of memory on partially observed linear systems.
+If executing two planned actions costs less than replanning after every action, can a better feedback gain recover the improvement? We hold the learned predictor and planning horizon fixed and compare its two-action chunk with every stable constant gain acting on the current observation.
 
 ## Main result
 
-The two systems below differ only in the observed state's persistence, $e$. Each controller uses a predictor with horizon $H=10$, except the static oracle, which minimizes cost over all stable constant gains using the current observation. Lower stationary cost per physical step is better.
+At zero observed-state persistence ($e=0$), halving the original feedback gain beats the chunk. Changing only the persistence to $e=1/3$ changes the outcome. The chunk costs **2.81% less than the best stable static gain**.
 
-| Controller | $e=0$ | $e=1/3$ |
-| --- | ---: | ---: |
-| Replan every step | 161.919 | 509.742 |
-| Execute two actions | 152.577 | 224.711 |
-| Replan with half the original gain | 146.955 | 235.557 |
-| Best stable static gain | 146.561 | 231.207 |
-| Replan with learned observation and action history | 140.996 | 188.289 |
+| Controller | Cost at $e=0$ | Cost minus chunk | Cost at $e=1/3$ | Cost minus chunk |
+| --- | ---: | ---: | ---: | ---: |
+| Replan every step | 161.919 ± 0.119 | 9.342 ± 0.113 | 509.742 ± 2.552 | 285.031 ± 2.545 |
+| Execute two actions | 152.577 ± 0.007 | 0 | 224.711 ± 0.039 | 0 |
+| Replan with half the original gain | 146.955 ± 0.009 | **−5.622 ± 0.015** | 235.557 ± 0.054 | 10.846 ± 0.060 |
+| Best stable static gain (oracle) | 146.561 | −6.016 ± 0.007 | 231.207 | **6.497 ± 0.039** |
 
-At $e=0$, halving the gain beats the chunk. At $e=1/3$, the chunk beats **every stable static gain** in this system. The signed difference, static oracle cost minus chunk cost, is −6.016 ± 0.007 and +6.497 ± 0.039, respectively. Intervals are pointwise 95% Student’s *t* intervals over 200 independent fits per system, each trained on 65,536 transitions. The learned history controller has the lowest mean cost in both cases.
+Table 1 reports stationary cost per physical step at horizon $H=10$ and direct input coefficient $CB=1$. Each system has 200 independent predictor fits, each trained on 65,536 transitions. The ± values are pointwise 95% *t* interval half-widths. Differences are paired within fit. The theoretical comparison treats a delayed-input family ($CB=0$) at sufficiently large coupling.
 
 ## Reproduce the table and figures
 
-From the repository root, create a Python 3.12 environment.
+Run from the repository root with Python 3.12. The plotting commands use the included numerical results and write to the corresponding experiment’s `generated/` directory.
 
 ```bash
 python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 python experiments/horizon/table.py
-python experiments/instantaneous/plot_steps.py
 python experiments/horizon/plot_horizons.py
+python experiments/learning_budget/plot_learning_budget.py
+python experiments/instantaneous/plot_steps.py
+python experiments/verification/plot_regime_map.py
 ```
 
-The table prints to the terminal. Each plotting command writes to the experiment’s `generated/figures/` directory using the included numerical results. To repeat the computation, see the [deployment simulations](experiments/instantaneous/), [horizon sweep](experiments/horizon/), or [predictor training from seeds](experiments/structural/#refit-and-audit).
+### Figure 1 · Execution length and static calibration
 
-### Figure 1 · Deployment cost
+![Mean stationary cost for execution lengths one through ten against the static oracle, shown separately at each persistence value.](figures/figure-1.png)
 
-![Mean stage cost and one paired trajectory for stepwise replanning and two-action execution at both persistence values.](figures/figure-1.png)
+Two actions minimize cost among the ten tested lengths for all 400 fits. At $e=1/3$, lengths two through ten improve on stepwise replanning, but only two actions beat the static oracle in mean cost. [Horizon sweep](experiments/horizon/)
 
-The upper panels average 64 noise-matched rollouts per fit. The lower panels follow one paired trajectory. All panels show the first 60 physical steps.
+### Figure 2 · How much training data does the chunk need?
 
-### Figure 2 · Execution length and static calibration
+![Four panels show the paired cost improvement over stepwise replanning and over the static oracle as training data grows, for both persistence values and both signs of the direct input effect.](figures/figure-2.png)
 
-![Stationary cost for execution lengths one through ten in each system and the signed static-oracle gap for two-action execution.](figures/figure-2.png)
+The top row compares the chunk with stepwise replanning. The bottom row compares it with the static oracle. Positive gaps favor the chunk. Lines are medians and shading is the interquartile range across stable pairs. At $e=1/3$, the median oracle gap first becomes positive at 1,024 transitions for $CB=+1$ and 2,048 for $CB=-1$ on the tested grid. At 65,536 transitions, all 200 fitted chunks beat the oracle in each case. [Training protocol, refitting, and stability counts](experiments/learning_budget/)
 
-Each fitted predictor supplies all ten execution lengths. Two actions minimize cost among those ten for every fit in this experiment. The bottom panel compares that choice with the static oracle. A positive gap favors the chunk.
+### Figure 3 · Deployment cost over time
+
+![Mean stage costs and individual paired trajectories during the first 60 physical steps, for replanning every step and executing two actions.](figures/figure-3.png)
+
+Both controllers start from zero and receive identical noise on each paired rollout. The upper panels average 64 paths per fit across 200 fits. The lower panels show a single pair whose costs cross even when the chunk has lower long-run cost. [Deployment simulation](experiments/instantaneous/)
+
+<details>
+<summary>Appendix Figure 4 · Calibration across 183 systems</summary>
+
+![Classifications by observed persistence and coupling for 183 sampled systems.](figures/regime-map.png)
+
+A feasible static gain beats the chunk in 151 systems. The chunk beats the static lower bound in 22. The bounds leave 10 unresolved. The chunk improves on stepwise replanning in all 183. [Regime map and independent checks](experiments/verification/)
+
+</details>
 
 ## Repository guide
 
 | Path | Contents |
 | --- | --- |
-| [experiments/instantaneous](experiments/instantaneous/) | Paired rollout analysis for Figure 1 |
-| [experiments/horizon](experiments/horizon/) | Stationary costs, horizon sweep, and Figure 2 |
-| [experiments/inputs](experiments/inputs/) | Fitted controllers and model specifications shared by the deployment experiments |
-| [experiments/rollout](experiments/rollout/) | Simulation, covariance benchmarks, and rollout checks |
-| [experiments/population](experiments/population/) | Population controller comparisons |
-| [experiments/learning](experiments/learning/) and [experiments/structural](experiments/structural/) | Finite-data learning experiments and static-oracle calculations |
-| [Earlier experiments](experiments/HISTORICAL.md) | Predictor, identification, calibration, and symbolic studies |
-
-The theoretical comparison treats a delayed-input family ($CB=0$) at sufficiently large coupling. The figures and table use a direct input effect ($CB=1$), coupling 10, and hidden-state persistence $2/3$. The history controller uses the current observation, preceding observation, and preceding action.
+| [experiments/horizon](experiments/horizon/) | Execution-length sweep and Table 1 |
+| [experiments/learning_budget](experiments/learning_budget/) | Four systems, nine nested training sizes, and 7,200 fitted predictors |
+| [experiments/instantaneous](experiments/instantaneous/) and [experiments/rollout](experiments/rollout/) | Paired deployment simulations and covariance checks |
+| [experiments/verification](experiments/verification/) | Independent mathematical and empirical checks and the appendix regime map |
+| [experiments/inputs](experiments/inputs/) and [experiments/structural](experiments/structural/) | Saved fits, refitting from seeds, and static-oracle certificates |
+| [experiments/population](experiments/population/), [experiments/learning](experiments/learning/), and [earlier experiments](experiments/HISTORICAL.md) | Population calculations, delayed-input learning, and supporting studies |
 
 Figure styling adapts Chen Liu’s *figures4papers* under CC BY-NC 4.0. [Attribution and license](third_party/figures4papers/)

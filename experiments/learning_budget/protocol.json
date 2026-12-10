@@ -1,0 +1,123 @@
+{
+  "step": "18E",
+  "date": "2026-12-10",
+  "frozen_before_new_outcomes": true,
+  "goal": "Resolve how paired original-versus-chunk and static-oracle-versus-chunk cost gaps develop with training size in the four existing structurally modified systems",
+  "family": {
+    "A": "[[e,10],[0,2/3]]",
+    "B": "[beta,1]^T",
+    "C": "[1,0]",
+    "W": "I2",
+    "V": 1,
+    "exploration_input_variance": 1,
+    "H": 10
+  },
+  "structural_axis": {
+    "population_e": [
+      0,
+      0.3333333333333333
+    ],
+    "population_e_exact": [
+      "0",
+      "1/3"
+    ],
+    "population_beta": [
+      -1,
+      1
+    ],
+    "population_beta_exact": [
+      "-1",
+      "1"
+    ],
+    "interpretation": "CB=beta is the first Markov coefficient, not instantaneous output feedthrough. |beta|=1 is 100% of norm(B0) and 10% of baseline CAB=10; no claim of uniformly small relative B perturbation."
+  },
+  "learning_plants": [
+    {
+      "name": "zero_persistence_beta_minus1",
+      "e": 0,
+      "e_exact": "0",
+      "beta": -1
+    },
+    {
+      "name": "zero_persistence_beta_plus1",
+      "e": 0,
+      "e_exact": "0",
+      "beta": 1
+    },
+    {
+      "name": "persistence_beta_minus1",
+      "e": 0.3333333333333333,
+      "e_exact": "1/3",
+      "beta": -1
+    },
+    {
+      "name": "persistence_beta_plus1",
+      "e": 0.3333333333333333,
+      "e_exact": "1/3",
+      "beta": 1
+    }
+  ],
+  "N_transitions": [
+    256,
+    512,
+    1024,
+    2048,
+    4096,
+    8192,
+    16384,
+    32768,
+    65536
+  ],
+  "independent_replicates_per_plant": 200,
+  "seeds": {
+    "base": 2026110403,
+    "bit_generator": "PCG64",
+    "seed_sequence": "[base,learning_plant_index,replicate_index], zero-based",
+    "draw_order": "stationary x0 standard_normal(2); u standard_normal(65536); w standard_normal((65536,2)); v standard_normal(65537)"
+  },
+  "initial_state": "Stationary exploration covariance solves Sigma=A Sigma A^T+I+B B^T; Cholesky times independent standard Gaussian",
+  "training": "Reuse deterministic reconstruction of the same800 independent Step17B.3 max65536 trajectories. All ninebudgets are nested within each trajectory. Four systems and all controller definitions unchanged. Added prefixes are not independent replications.",
+  "windows": "t=1,...,N-H; M=N-H; targets[y_(t+1),...,y_(t+H)], future inputs[u_t,...,u_(t+H-1)]",
+  "current_features": "[y_t,future inputs]",
+  "memory_features": "[y_t,y_(t-1),u_(t-1),future inputs]",
+  "fitting": "Full unrestricted direct OLS, no intercept, no centering, no mask, no regularizer, no projection and no stability filtering. Invertible RMS scaling allowed for numerical conditioning.",
+  "population_fit": "Exact joint Gaussian regression under stationary exploration; explicitly retain Cov(y_t,u_(t-1))=CB=beta.",
+  "planner": "F=-(I+Gu^T Gu)^(-1)Gu^T Gz; original uncorrected H10 quadratic output/input planner",
+  "controllers": [
+    "original first action h1",
+    "first two actions h2 chunk",
+    "half original first gain h1",
+    "learned history predictor first action h1"
+  ],
+  "cost": "stationary E[y\u00b2+u\u00b2] per physical time; h2 phase average with reused planning observation noise; true plant used only evaluation and oracle comparisons",
+  "static_class": "all constant real gains k with A+B k C Schur. Compute full stable interval from affine Jury conditions. Exact rational static cost and Sturm isolation of every derivative root with rational interval cost enclosure give global infimum bounds. Old CB0 floor is not reused.",
+  "static_bound_tolerance": "target rational global cost bracket width <=1e-10; bound failure remains unresolved and fails any primary event requiring lower bound; never substitute grid or local optimizer. Use outward float conversion when comparing floating costs.",
+  "population_primary": "Report Delta=Joriginal-Jchunk, full-class Gamma bracket=[Jstatic_lower-Jchunk,Jstatic_upper-Jchunk], all four costs/stability, fixed-half comparison and memory comparison at all10cells; classifications apply to sampled points only.",
+  "learning_primary_events": {
+    "e0": "allfourstable and Jmemory<Jhalf<Jchunk<Joriginal",
+    "e1/3": "original,chunk,memory stable and Jmemory<Jchunk<Jstatic_lower; halfstability reported separately"
+  },
+  "learning_secondary": "All counts/200 descriptive: stable chunk beats original; stable half beats chunk; stable memory beats chunk; chunk below global static lower; chunk above global static upper; Gamma-unresolved. Keep Delta/Gamma classes separate from strict half-gain recipe.",
+  "stability": "Spectral radius below1 and abs(rho-1)>1e-10 is valid stable. rho>=1 gives cost+infinity. abs(rho-1)<=1e-10 is unresolved. Neither unstable nor unresolved enters conditional gap or cost summaries.",
+  "strict_gap_tolerance": "gap>1e-9*max(1,abs(relevantfinitecosts/bounds)); near ties unresolved, never change tolerance after outcomes",
+  "uncertainty": "Main plots are descriptive stable conditional paired median and25th/75thpercentiles, not confidence intervals. Every unstable/unresolved outcome remains in frequency denominators200. Primary ordering counts additionally have simultaneous95% ClopperPearson intervals over36system-budgetcells, Bonferroni tail .05/36/2. Original8cell intervals retained only in archive, not reused as36cell coverage.",
+  "summaries": "allrawcosts retained; stable-only medians/IQR and both-stable paired-gap summaries explicitly conditional; no finite unconditional mean if unstable",
+  "preserve": "Protocol and hashes, generatorcode, trajectoryhashes andseeds, everypredictor/plannermap andOLS moments, everycontrollercost/stability outcome, summaries, independentaudit. Regenerated rawarrays are reproducible fromchecked seeds andmatch archive hashes, avoid duplicating archivedrawdatasets.",
+  "validation": "Reproduce firstreplicate at both archivedbudgets in eachsystem before newprefixfits. Verify every regenerated maxtrajectory compressedarchive hash against oldmanifest. Compare all1600endpointcases G,F,XtX,XtY,YtY and controller costs/stability/events against archived results. Independent audit by separate script.",
+  "stop": "Exactly four prespecified systems, ninebudgets,200trajectories per system. No outcome-dependent systemsearch, no newcontroller or execution horizons. Archive adverse evidence and do not assume monotonic learning benefit.",
+  "learning_primary_measurements": [
+    "Delta_N=J_original,N-J_chunk,N among valid stable original and chunk",
+    "Gamma_N bounds=[J_static_lower-J_chunk,N,J_static_upper-J_chunk,N] among valid stable chunks",
+    "Controller stability and unresolved counts outof200",
+    "Previous primary ordering counts and half/history paired gaps for diagnostics"
+  ],
+  "archive_sha256": {
+    "protocol.json": "280c59d9c89a372e1c86861bdccc8fdd7381ba60d3bc36274baf6d039734b88e",
+    "fits.npz": "55ea7cab1b11585eccc1eb249b164dc1037bf4fea7afa1af27b02cdf3aa65fcc",
+    "controller_results.json": "efb250369f24dd346ed67c2bcdbb3c8d1cd3d425133b62667fb1e205e0efd798",
+    "seed_manifest.json": "f9c4adeefe3ec40e07ef24ba63f55b58a7128b2e161ad3cf85433772f1641303",
+    "generalized_control.py": "ba4655e491b19090f45a3d9a34a8a370c340f548f7839686d490e2263b8d295c",
+    "structural_study.py": "44d1b40cfb9ab483facdd01ecab5c53ea82cd429354e215c00f58da1e4b67684",
+    "static_results.json": "aa60f2ced2195eaf0e94edbe759027b71fffdb3f0e570abadb05409dbe16814d"
+  }
+}

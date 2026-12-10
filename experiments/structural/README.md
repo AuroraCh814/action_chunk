@@ -14,7 +14,7 @@ python plot_endpoint_costs.py
 python plot_orderings.py
 ```
 
-The supplementary plots show population gaps, endpoint costs, and how often the fitted controllers satisfy the prespecified cost orderings. The [paper figures](../../README.md#reproduce-the-table-and-figures) use the positive-coupling fits.
+The supplementary plots show population gaps, endpoint costs, and how often the fitted controllers satisfy the prespecified cost orderings. Figures 1 and 3 use the positive-coupling fits at 65,536 transitions. Figure 2 uses both signs and nine nested training sizes. [Paper figures](../../README.md#reproduce-the-table-and-figures)
 
 ## Refit and audit
 

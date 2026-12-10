@@ -9,11 +9,10 @@ from scipy.stats import t
 
 
 CONTROLLERS = {
-    "h1": "Replan every step",
+    "h1": "Original",
     "h2": "Two-action chunk",
     "half": "Half gain",
     "oracle": "Static oracle",
-    "history": "Learned history",
 }
 
 
@@ -39,7 +38,9 @@ def main():
         print(f"{'Controller':<20} {'Cost':>20} {'Cost minus chunk':>20}")
         for controller, label in CONTROLLERS.items():
             values = np.array([fit[controller] for fit in fits])
-            print(f"{label:<20} {estimate(values):>20} {estimate(values - chunk):>20}")
+            cost = f"{values[0]:.3f}" if controller == "oracle" else estimate(values)
+            gap = "0" if controller == "h2" else estimate(values - chunk)
+            print(f"{label:<20} {cost:>20} {gap:>20}")
         print()
 
 

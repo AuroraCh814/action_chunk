@@ -1,4 +1,4 @@
-"""Publication figures for Step18A.4, using evaluated learned controllers.
+"""Generate Figure 1 and Table 1 from the execution-length experiment.
 
 Style adapted from Chen Liu, figures4papers scientific-figure-making,
 commit b709de17da7e8f9a72e51a5de5bced924a01eeab, CC BY-NC 4.0.
@@ -19,8 +19,7 @@ import matplotlib.pyplot as plt
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT/'generated'/'figures'
-PALETTE = {'blue_main': '#0F4D92', 'red_strong': '#B64342', 'teal': '#42949E',
-           'violet': '#9A4D8E', 'neutral': '#767676'}
+PALETTE = {'blue_main': '#0F4D92', 'violet': '#9A4D8E'}
 
 
 @dataclass(frozen=True)
@@ -51,9 +50,7 @@ def finalize_figure(fig, name, formats=('pdf', 'png', 'svg'), rect=(0, 0, 1, .87
 
 
 def plot_horizons(cases):
-    fig = plt.figure(figsize=(11.4, 6.2))
-    grid = fig.add_gridspec(2, 2, height_ratios=[3.5, 1])
-    axes = [fig.add_subplot(grid[0, i]) for i in range(2)]
+    fig, axes = plt.subplots(1, 2, figsize=(11.4, 4.45))
     exported = []
     for case, ax in zip(cases, axes):
         horizons = case['horizons']
@@ -70,11 +67,9 @@ def plot_horizons(cases):
                     label='Prescribed learned controller', zorder=3)
         ax.scatter([2], [m[1]], s=90, facecolor='white',
                    edgecolor=PALETTE['blue_main'], linewidth=2, zorder=5)
-        oracle = case['benchmarks']['oracle']['mean']
-        hist = case['benchmarks']['history']
-        ax.axhline(oracle, color=PALETTE['violet'], ls='--', lw=2, label='Best static gain (oracle)')
-        ax.axhspan(hist['ci_low'], hist['ci_high'], color=PALETTE['teal'], alpha=.18, linewidth=0)
-        ax.axhline(hist['mean'], color=PALETTE['teal'], ls='-.', lw=2, label=r'Learned history, $h=1$')
+        oracle = case['benchmarks']['oracle']
+        ax.axhline(oracle['mean'], color=PALETTE['violet'], ls='--', lw=2,
+                   label='Best static gain (oracle)')
         ax.set_xlim(.75, 10.25)
         ax.set_xticks(h)
         ax.set_ylim([(135, 185), (170, 535)][case['case']])
@@ -89,41 +84,19 @@ def plot_horizons(cases):
             exported.append({'case': case['case'], 'e': case['e'], 'controller': 'prescribed',
                              'h': v['h'], 'mean': v['mean'], 'ci_low': v['ci_low'], 'ci_high': v['ci_high'],
                              'stable_count': v['stable_count']})
-        for name in ['oracle', 'history']:
-            v = case['benchmarks'][name]
-            exported.append({'case': case['case'], 'e': case['e'], 'controller': name, 'h': 1,
-                             'mean': v['mean'], 'ci_low': v['ci_low'], 'ci_high': v['ci_high'],
-                             'stable_count': v['stable_count']})
+        exported.append({'case': case['case'], 'e': case['e'], 'controller': 'oracle', 'h': 1,
+                         'mean': oracle['mean'], 'ci_low': oracle['ci_low'],
+                         'ci_high': oracle['ci_high'], 'stable_count': oracle['stable_count']})
     handles, labels = axes[0].get_legend_handles_labels()
     # Errorbar containers are returned last by Matplotlib, so impose semantic order.
-    order = [labels.index('Prescribed learned controller'), labels.index(
-        'Best static gain (oracle)'), labels.index(r'Learned history, $h=1$')]
+    order = [labels.index('Prescribed learned controller'), labels.index('Best static gain (oracle)')]
     fig.legend([handles[j] for j in order], [labels[j] for j in order], loc='upper center',
-               bbox_to_anchor=(.5, 1.0), ncol=3, columnspacing=1.5, handlelength=2.6)
-    gap_ax = fig.add_subplot(grid[1, :])
-    plot_oracle_gap(gap_ax, cases)
-    finalize_figure(fig, 'horizon_cost', rect=(0, 0, 1, .93))
+               bbox_to_anchor=(.5, 1.0), ncol=2, columnspacing=2, handlelength=2.6)
+    finalize_figure(fig, 'horizon_cost')
     with (OUT/'plotted_values.csv').open('w', newline='') as f:
         w = csv.DictWriter(f, fieldnames=list(exported[0]))
         w.writeheader()
         w.writerows(exported)
-
-
-def plot_oracle_gap(ax, cases):
-    """Paired static-oracle minus h=2 cost, as in panel (c) of Figure 2."""
-    ax.set(xlim=(-8.75, 8.75), ylim=(-.08, 1.0), yticks=[], xticks=[-8, -4, 0, 4, 8])
-    ax.spines['left'].set_visible(False)
-    ax.spines['bottom'].set_position(('data', 0))
-    ax.axvline(0, color=PALETTE['neutral'], linewidth=1, linestyle='--')
-    ax.set_title(r'(c) Static oracle cost minus chunk cost at $h=2$', pad=6)
-    for case, label in zip(cases, [r'$e=0$', r'$e=1/3$']):
-        gap = case['benchmarks']['oracle']['difference_from_chunk']
-        mean, half = gap['mean'], gap['ci_halfwidth']
-        ax.errorbar(mean, 0, xerr=half, fmt='s', color=PALETTE['blue_main'],
-                    markersize=5, linewidth=1.25, capsize=3, zorder=3)
-        ax.text(mean, .64, label, ha='center', va='center', fontsize=12)
-        ax.text(mean, .27, rf'${mean:+.3f} \pm {half:.3f}$',
-                ha='center', va='center', fontsize=12)
 
 
 def value_text(row, gap=False, latex=False, bold=False):
@@ -131,23 +104,20 @@ def value_text(row, gap=False, latex=False, bold=False):
     m = v['mean']
     half = v['ci_halfwidth']
     assert m is not None
-    if not gap and row['name'] == 'oracle':
-        body = f'{m:.3f}'
-    elif gap and row['name'] == 'h2':
+    if gap and row['name'] == 'h2':
         body = '0'
+    elif not gap and row['name'] == 'oracle':
+        body = f'{m:.3f}'
     else:
-        body = f'{m:+.3f}' if gap else f'{m:.3f}'
-    if not ((not gap and row['name'] == 'oracle') or (gap and row['name'] == 'h2')):
-        body += rf' \pm {half:.3f}'
+        body = rf'{m:.3f} \pm {half:.3f}'
     if latex:
         return r'\textbf{\boldmath$'+body+r'$}' if bold else '$'+body+'$'
     return r'$\mathbf{'+body+r'}$' if bold else '$'+body+'$'
 
 
 def calibration_table(cases):
-    keys = ['h1', 'h2', 'half', 'oracle', 'history']
-    labels = ['Original controller', 'Two action chunk',
-              'Half gain', 'Best static gain (oracle)', 'Learned history']
+    keys = ['h1', 'h2', 'half', 'oracle']
+    labels = ['Original', 'Two action chunk', 'Half gain', 'Static oracle']
     table = [{v['name']: v for v in c['calibration_table']} for c in cases]
     # A booktabs-style vector table, with an equivalent manuscript LaTeX fragment.
     fig, ax = plt.subplots(figsize=(11.4, 3.6))
@@ -161,12 +131,13 @@ def calibration_table(cases):
     ax.hlines(.835, .325, .638, color='#272727', linewidth=.65)
     ax.hlines(.835, .675, .99, color='#272727', linewidth=.65)
     ax.text(x[0], .77, 'Controller', ha='left', va='center', fontsize=12)
-    for j, label in [(1, 'Cost'), (2, r'$J-J_{h=2}$'), (3, 'Cost'), (4, r'$J-J_{h=2}$')]:
+    for j, label in [(1, 'Cost'), (2, r'$J-J_{\mathrm{chunk}}$'),
+                     (3, 'Cost'), (4, r'$J-J_{\mathrm{chunk}}$')]:
         ax.text(x[j], .77, label, ha='center', va='center', fontsize=12)
     ax.hlines(.705, 0, 1, color='#272727', linewidth=.9)
     latex_rows = []
     for row_index, (key, label) in enumerate(zip(keys, labels)):
-        y = .63-row_index*.112
+        y = .62-row_index*.14
         ax.text(x[0], y, label, ha='left', va='center', fontsize=11.7)
         cells = []
         for case_idx in [0, 1]:
@@ -183,26 +154,26 @@ def calibration_table(cases):
     fig.text(.02, .02, 'Means and pointwise 95% confidence half widths across 200 fitted models. Positive differences favor the chunk.',
              fontsize=9.5, ha='left', va='bottom')
     finalize_figure(fig, 'calibration_table', rect=(0, .04, 1, 1))
-    latex = r'''% Requires booktabs. Values evaluated from the fitted controllers in Step18A.4.
-\begin{table}[t]
+    latex = r'''% Requires booktabs. Values evaluated from the fixed-horizon experiment.
+\begin{table}[!ht]
 \centering
 \small
-\setlength{\tabcolsep}{5pt}
+\setlength{\tabcolsep}{4pt}
 \begin{tabular}{lrrrr}
 \toprule
  & \multicolumn{2}{c}{$e=0$} & \multicolumn{2}{c}{$e=1/3$} \\
 \cmidrule(lr){2-3}\cmidrule(lr){4-5}
-Controller & Cost & $J-J_{h=2}$ & Cost & $J-J_{h=2}$ \\
+Controller & Cost & $J-J_{\mathrm{chunk}}$ & Cost & $J-J_{\mathrm{chunk}}$ \\
 \midrule
 ''' + '\n'.join(latex_rows)+r'''
 \bottomrule
 \end{tabular}
-\caption{Calibration comparison for the prescribed two action controller. Entries give mean stationary cost per physical step and the paired difference from the chunk, together with approximate pointwise 95\% confidence half widths across 200 fitted predictors in each system. Positive differences favor the chunk. The static oracle is computed using the true system and has no fitting uncertainty, while its paired difference varies with the fitted chunk. Bold entries highlight the opposite calibration outcomes. The predictor horizon is $H=10$ and the training budget is 65,536 transitions.}
+\caption{Calibration at $\beta=1$. Entries are mean stationary costs per physical step or paired differences from the chunk, with pointwise 95\% $t$ interval half widths across 200 training datasets. Positive differences favor the chunk. The static oracle is fixed. All controllers are stable.}
 \label{tab:calibration_h2}
 \end{table}
 '''
     (OUT/'calibration_table.tex').write_text(latex)
-    (OUT/'horizon_caption.tex').write_text(r'''\caption{Execution length sensitivity at a fixed prediction horizon. The blue curve shows the stationary cost per physical step of the prescribed learned controller for every execution length $h=1,\ldots,10$, with $H=10$ and the fitted predictor held fixed within each comparison. The point $h=1$ is the original controller, and the highlighted point is the prescribed two action chunk. Reference lines show the best stable constant linear current observation gain, computed using the true system, and the learned history controller at $h=1$. Shading and error bars give approximate pointwise 95\% confidence intervals across 200 fitted predictors per system, each trained on 65,536 transitions. All tested controllers are stable. Costs are evaluated by the stationary covariance equations. Separate fresh matched rollouts are validated against finite time covariance expectations from the same initialization. The lower panel shows the paired static oracle minus two-action cost. The upper panels use different vertical scales.}
+    (OUT/'horizon_caption.tex').write_text(r'''\caption{Stationary cost versus execution length at $H=10$ and $\beta=1$, compared with the static oracle. The two systems use separate vertical scales. Bars give pointwise 95\% $t$ intervals for means across 200 fits per system.}
 ''')
 
 
